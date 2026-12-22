@@ -328,6 +328,7 @@ const PRESETS = {
 const LS = {
   theme: 'ytf_theme',
   saved: 'ytf_saved',
+  savedCopy: 'ytf_saved_copy',
   watched: 'ytf_watched',
   preset: 'ytf_preset',
   customPrompt: 'ytf_custom_prompt',
@@ -356,6 +357,32 @@ const state = {
   preset: localStorage.getItem(LS.preset) || 'brief',
   customPrompt: localStorage.getItem(LS.customPrompt) || PRESETS.brief.single
 };
+
+// Saved videos outlive the feed: keep a copy of each on this device
+let savedCopy = {};
+try { savedCopy = JSON.parse(localStorage.getItem(LS.savedCopy) || '{}') || {}; } catch {}
+function syncSaved() {
+  const inFeed = new Map(DATA.videos.map(v => [v.id, v]));
+  savedCopy = Object.fromEntries([...state.saved].map(i => [i, inFeed.get(i) || savedCopy[i]]).filter(x => x[1]));
+  try { localStorage.setItem(LS.savedCopy, JSON.stringify(savedCopy)); } catch {}
+  for (const [i, v] of Object.entries(savedCopy)) if (!inFeed.has(i)) DATA.videos.push({ ...v, gone: true });
+}
+syncSaved();
+
+// Coming back after an automatic reload: same tab, filters, open cards and position
+let backTo = 0;
+try {
+  const r = JSON.parse(sessionStorage.getItem('ytf_resume') || 'null');
+  sessionStorage.removeItem('ytf_resume');
+  if (r) {
+    backTo = r.y;
+    for (const k of ['view', 'topic', 'verdict', 'days', 'channelId', 'query']) state[k] = r[k];
+    state.open = new Set(r.open);
+    state.selected = new Set(r.selected);
+    document.getElementById('search').value = r.query;
+    document.querySelectorAll('.tabs button').forEach(b => b.classList.toggle('on', b.dataset.view === r.view));
+  }
+} catch {}
 
 // Theme
 function applyTheme(t) {
@@ -561,6 +588,7 @@ function getFilteredVideos() {
   const now = Date.now();
   let list = all.filter(v => {
     if (state.view === 'saved' && !state.saved.has(v.id)) return false;
+    if (v.gone && state.view !== 'saved') return false;
     if (state.hideWatched && state.watched.has(v.id) && state.view !== 'saved') return false;
     if (state.verdict !== 'all' && verdictOf(v) !== state.verdict) return false;
     if (state.channelId && v.channel_id !== state.channelId) return false;
@@ -617,7 +645,7 @@ document.getElementById('batch-clear').onclick = () => {
 
 function renderChannelsView(app) {
   const channels = (DATA && DATA.channels) || [];
-  const videos = (DATA && DATA.videos) || [];
+  const videos = ((DATA && DATA.videos) || []).filter(v => !v.gone);
   const counts = {};
   for (const v of videos) counts[v.channel_id] = (counts[v.channel_id] || 0) + 1;
 
@@ -647,12 +675,12 @@ function renderChannelsView(app) {
 function briefingHtml() {
   const b = DATA.briefing;
   if (!b) return '';
-  const recent = DATA.videos.filter(v => v.ai && (state.days === 0 || Date.now() - new Date(v.published) < state.days * 864e5));
+  const recent = DATA.videos.filter(v => v.ai && !v.gone && (state.days === 0 || Date.now() - new Date(v.published) < state.days * 864e5));
   const len = l => fmtHours(l.reduce((n, v) => n + v.duration_sec, 0));
   const watch = recent.filter(v => v.ai.verdict === 'watch');
   const title = new Map(DATA.videos.map(v => [v.id, v]));
   return `<section class="brief">
-    <div class="stat"><b>${recent.length} videos, ${len(recent)}</b> analysed → <b>${watch.length} to watch, ${len(watch)}</b></div>
+    <div class="stat"><b>${recent.length} videos, ${len(recent)}</b> analysed → <b>${watch.length} to watch, ${len(watch)}</b>${DATA.analyzed_utc ? ` · last summary ${esc(fmtAge(DATA.analyzed_utc))}` : ''}</div>
     <p>${esc(b.overview)}</p>
     ${b.themes.length ? `<details ${state.open.has('themes') ? 'open' : ''} id="themes"><summary>${b.themes.length} theme${b.themes.length === 1 ? '' : 's'} across the videos</summary>
       ${b.themes.map(t => `<div class="theme"><h3>${esc(t.title)}</h3><p>${esc(t.text)}</p>
@@ -815,6 +843,7 @@ function render() {
       if (state.saved.has(id)) state.saved.delete(id);
       else state.saved.add(id);
       saveSet(LS.saved, state.saved);
+      syncSaved();
       render();
     };
 
@@ -830,9 +859,15 @@ function render() {
 render();
 
 // A home-screen app stays open for days: load the newest build when it comes back to the front.
-const loadedAt = Date.now();
+if (backTo) window.scrollTo(0, backTo);
+let hiddenAt = Date.now();
 document.addEventListener('visibilitychange', () => {
-  if (!document.hidden && navigator.onLine && Date.now() - loadedAt > 30 * 60e3) location.reload();
+  if (document.hidden) { hiddenAt = Date.now(); return; }
+  if (!navigator.onLine || Date.now() - hiddenAt < 30 * 60e3) return;
+  try {
+    sessionStorage.setItem('ytf_resume', JSON.stringify({ ...state, open: [...state.open], selected: [...state.selected], saved: 0, watched: 0, y: scrollY }));
+  } catch {}
+  location.reload();
 });
 
 if ('serviceWorker' in navigator) {

@@ -249,6 +249,7 @@ def collect(write=True):
     now_utc = datetime.datetime.now(datetime.timezone.utc)
     raw_videos = []
     errors = []
+    failed = set()
 
     with ThreadPoolExecutor(max_workers=8) as ex:
         futs = {ex.submit(fetch_channel_rss, ch, max_per_ch): ch for ch in channels}
@@ -256,7 +257,16 @@ def collect(write=True):
             items, err = fut.result()
             if err:
                 errors.append(err)
+                failed.add(futs[fut]["id"])
             raw_videos.extend(items)
+
+    if write and channels and len(failed) == len(channels):
+        raise SystemExit("every channel failed, keeping the old feed: " + "; ".join(errors)[:500])
+    # A channel that did not answer keeps its videos from the last run
+    if failed and os.path.exists(FEED_PATH):
+        with open(FEED_PATH, encoding="utf-8") as f:
+            raw_videos += [{**v, "description": v.get("summary_snippet", "")}
+                           for v in json.load(f)["videos"] if v["channel_id"] in failed]
 
     # Deduplicate by video ID & filter by max_age_days
     dedup = {}

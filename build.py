@@ -172,21 +172,25 @@ def add_analysis(feed):
     order = {w["id"]: i for i, w in enumerate(b.get("watch", []))}
     skip, ranked = set(b.get("skip", [])), set(b.get("ranked", []))
 
+    def final(vid):
+        """The comparison of all recent videos overrules the single judgement."""
+        a = data["videos"][vid]
+        if vid in ranked:
+            return "watch" if vid in order else "skip" if vid in skip else "skim"
+        return a.get("final", a["verdict"])
+
     # Videos found by search are only worth showing once they are analysed and not a skip.
     for vid, v in data["found"].items():
         a = data["videos"].get(vid)
-        if a and vid not in have and vid not in skip and (a["verdict"] != "skip" or vid in order):
+        if a and vid not in have and final(vid) != "skip":
             feed["videos"].append({**v, "score": a["importance"], "topics": []})
 
     for v in feed["videos"]:
         a = data["videos"].get(v["id"])
         if not a:
             continue
-        verdict = a["verdict"]
-        if v["id"] in ranked:       # the comparison of all videos overrules the single judgement
-            verdict = "watch" if v["id"] in order else "skip" if v["id"] in skip else "skim"
         v["ai"] = {k: a[k] for k in ("importance", "reason", "tldr", "points", "best_parts", "new")}
-        v["ai"]["verdict"] = verdict
+        v["ai"]["verdict"] = final(v["id"])
         v["ai"]["redo"] = a.get("redo", False)
         v["duration_sec"] = a["duration_sec"]
         v["topics"] = a["topics"]
@@ -218,7 +222,7 @@ def main():
     add_analysis(feed)
 
     tpl = open(os.path.join(ROOT, "template.html"), encoding="utf-8").read()
-    html = tpl.replace("/*__DATA__*/null", json.dumps(feed, separators=(",", ":"), ensure_ascii=False).replace("</", "<\\/"))
+    html = tpl.replace("/*__DATA__*/null", json.dumps(feed, separators=(",", ":"), ensure_ascii=False).replace("<", "\\u003c"))
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
         f.write(html)
