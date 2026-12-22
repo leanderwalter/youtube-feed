@@ -345,7 +345,8 @@ def main():
         save(STATE, state)
 
     pool = {v["id"]: v for v in [*found.values(), *feed["videos"]]}
-    todo = [v for v in pool.values() if v["id"] not in done and age_days(v["published"]) <= s["analyze_days"]
+    # "redo" marks an analysis to be replaced; the old one stays visible until then
+    todo = [v for v in pool.values() if (v["id"] not in done or done[v["id"]].get("redo")) and age_days(v["published"]) <= s["analyze_days"]
             and tries.get(v["id"], 0) < MAX_TRIES]
     todo.sort(key=lambda v: v["published"], reverse=True)
     todo = todo[:args.limit or s["max_videos_per_run"]]

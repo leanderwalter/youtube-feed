@@ -675,7 +675,7 @@ function cardHtml(v) {
     </a>
     <div class="body">
       <div class="top-meta">
-        ${a ? `<span class="verdict ${verdict}">${verdict}</span>` : ''}
+        ${a ? `<span class="verdict ${verdict}">${verdict}</span>${a.redo ? '<span>provisional ·</span>' : ''}` : ''}
         <span class="ch-link" data-ch="${esc(v.channel_id)}">${esc(v.channel_name)}</span>
         <span>· ${esc(fmtAge(v.published))}</span>
         ${views ? `<span>· ${esc(views)}</span>` : ''}
@@ -695,7 +695,7 @@ function cardHtml(v) {
           ${a.best_parts.length ? `<h4>Best parts</h4>${a.best_parts.map(p => `<div class="pt">${at(p.start, fmtDur(p.start) || '0:00')}<span>${esc(p.label)} (${Math.max(1, Math.round((p.end - p.start) / 60))} min)</span></div>`).join('')}` : ''}
           <h4>Key points</h4>${a.points.map(p => `<div class="pt">${at(p.t, fmtDur(p.t) || '0:00')}<span>${esc(p.text)}</span></div>`).join('')}
           ${a.new ? `<h4>What is new</h4><p>${esc(a.new)}</p>` : ''}` : ''}
-        <h4>Score</h4><p>${a ? `Importance ${a.importance}/100 by Claude, from the transcript.` : ''}
+        <h4>Score</h4><p>${a ? `Importance ${a.importance}/100 by Claude, from the transcript.${a.redo ? ' Provisional: read from a machine-translated track, will be redone from the original.' : ''}` : ''}
           ${!a && bd ? `${v.score}/100 = Recency ${bd.recency} + Topics ${bd.topics} + Channel ${bd.channel} + Depth ${bd.depth} + Views ${bd.signal}` : ''}</p>
         ${tags ? `<h4>Topics</h4><div class="tags">${tags}</div>` : ''}
         <h4>Ask Gemini</h4>

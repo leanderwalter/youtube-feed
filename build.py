@@ -187,6 +187,7 @@ def add_analysis(feed):
             verdict = "watch" if v["id"] in order else "skip" if v["id"] in skip else "skim"
         v["ai"] = {k: a[k] for k in ("importance", "reason", "tldr", "points", "best_parts", "new")}
         v["ai"]["verdict"] = verdict
+        v["ai"]["redo"] = a.get("redo", False)
         v["duration_sec"] = a["duration_sec"]
         v["topics"] = a["topics"]
         v["topic_details"] = [{"id": t, "label": labels[t], "hits": [], "in_title": True} for t in a["topics"] if t in labels]
