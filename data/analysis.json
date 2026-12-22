@@ -1,0 +1,1886 @@
+{
+ "briefing": {
+  "created_utc": "2026-12-22T23:04:34Z",
+  "overview": "Micron meldet 87 % Bruttomarge und ausverkauftes HBM für 2027, räumt aber schwächere Nachfrage bei einigen Neoclouds und Risiken bei der Finanzierung von Rechenzentren ein. Nvidia will laut Jensen Huang in Zweifelsfällen Chips vermieten statt verkaufen, und Amazon rechtfertigt rund 220 Mrd. $ Capex mit Server-Break-even nach 2-3 Jahren. Bei Agenten geht der Streit vor allem darum, wie treu Kunden bleiben und was das für Software-Anbieter heißt.",
+  "ranked": [
+   "15eJEb6oV1c",
+   "1MBBvIXVrUQ",
+   "2AP6Cdi0Csk",
+   "5AC_gIAjrtg",
+   "5MY_uE3aTmk",
+   "6j05Rs-XxrA",
+   "6wnC6cTiHW0",
+   "82bDdAJ_UnI",
+   "BSh9_j5MtOA",
+   "DOG2lmRNMdA",
+   "IMz8Y8AfAt8",
+   "JEXN5KyWSNk",
+   "Jb9useQG_TE",
+   "K-7ml6dpVJo",
+   "RCHv_id4yJU",
+   "RW2ExRs1U3o",
+   "RtpUypVOF_I",
+   "SX1e13JPYvA",
+   "TjsCdOtPkcY",
+   "YYp8i_GjTSA",
+   "Ygv9N0p7CL8",
+   "YpNnUfXKhHI",
+   "ZEheHVY89Iw",
+   "c6005rsvdAg",
+   "cvQpGNXe4kw",
+   "mWmSEsssR9Y",
+   "pxkCeRGgvqM",
+   "s74HmD5gonE",
+   "twwbpWMRvv8",
+   "utTTa5vPlrw"
+  ],
+  "skip": [
+   "RtpUypVOF_I",
+   "DOG2lmRNMdA",
+   "JEXN5KyWSNk",
+   "s74HmD5gonE",
+   "82bDdAJ_UnI",
+   "utTTa5vPlrw",
+   "c6005rsvdAg"
+  ],
+  "themes": [
+   {
+    "ids": [
+     "1MBBvIXVrUQ",
+     "twwbpWMRvv8",
+     "TjsCdOtPkcY"
+    ],
+    "text": "Movva sieht bei neuen Mehrjahresverträgen noch keinen Preisverfall, aber häufige Lieferverzug und gefährdete kleine Anbieter, während er CoreWeave und Nebius für unterbewertet hält. Rory O'Driscoll sieht bisher ein Finanzierungs- und Bauverzugsrisiko statt eines Nachfrageproblems, Micron dagegen nennt auch schwächere Nachfrage bei einigen Neoclouds.",
+    "title": "Neoclouds: Nachfrage oder Finanzierung?"
+   },
+   {
+    "ids": [
+     "TjsCdOtPkcY",
+     "BSh9_j5MtOA",
+     "5MY_uE3aTmk",
+     "IMz8Y8AfAt8"
+    ],
+    "text": "Micron erwartet 2027/28 noch knapperes DRAM als 2026, und Lovable nennt DRAM schon heute als Engpass. Dagegen stehen Chamaths Frage, ob bessere KI-Software Hardware entwertet, und die Flapping-Airplanes-Gründer, die GPUs für stark untergenutzt halten und ein Abschwungrisiko ab Ende 2027 sehen.",
+    "title": "Bleibt Speicher und Compute knapp?"
+   },
+   {
+    "ids": [
+     "Ygv9N0p7CL8",
+     "K-7ml6dpVJo",
+     "YpNnUfXKhHI",
+     "twwbpWMRvv8"
+    ],
+    "text": "Lemkin erwartet, dass Agenten Anbieter schnell umgehen und die Net Retention deutlich sinkt. Scott Wu sieht sinkende Wechselkosten, hält die SaaS-Apokalypse aber für übertrieben, und laut Factorys Vertriebschef muss man Coding-Kunden täglich neu gewinnen.",
+    "title": "Wie treu sind Agenten-Kunden?"
+   },
+   {
+    "ids": [
+     "6wnC6cTiHW0",
+     "cvQpGNXe4kw",
+     "Jb9useQG_TE"
+    ],
+    "text": "Laut All-In liegen offene Modelle bei OpenRouter bei rund 80 % der Tokens, und die Hosts werfen Anthropic vor, sie per Regulierung abwürgen zu wollen. Jassy hält ein Verbot für einen schweren Fehler, und YC-Partner Friedman sieht durch bessere offene Modelle ein Comeback des Post-Trainings.",
+    "title": "Offene Modelle unter politischem Druck"
+   }
+  ],
+  "watch": [
+   {
+    "id": "TjsCdOtPkcY",
+    "why": "Harte Zahlen zu HBM-Verträgen, DRAM-Knappheit bis 2028 und ersten Schwachstellen bei Neoclouds, NAND und Rechenzentrumsfinanzierung."
+   },
+   {
+    "id": "1MBBvIXVrUQ",
+    "why": "Käufersicht auf GPU-Verträge, Lieferverzug und Brokerketten, dazu eine klare These zu CoreWeave und Nebius (Host-Fonds ist an Sail beteiligt)."
+   },
+   {
+    "id": "RW2ExRs1U3o",
+    "why": "Huang erklärt, wann Nvidia Chips vermieten statt verkaufen will, was Geschäftsmodell und Verhältnis zu den Clouds verändern könnte."
+   },
+   {
+    "id": "cvQpGNXe4kw",
+    "why": "Jassys Amortisationsrechnung für den AI-Capex: Break-even nach 2-3 Jahren bei 5-6 Jahren Nutzungsdauer."
+   }
+  ]
+ },
+ "found": {
+  "15eJEb6oV1c": {
+   "channel_category": "",
+   "channel_id": "UCJlL9eLc58XPdjKpniHQSAQ",
+   "channel_name": "Chris Barber",
+   "found_by": "AI lab researcher interview",
+   "id": "15eJEb6oV1c",
+   "published": "2026-12-15T17:23:23Z",
+   "summary_snippet": "I filmed a mini-series on the future of the AI data industry. For the first episode I interviewed Daanish Khazi, co-founder and CEO of Paper Instruments. I’m a small investor in Paper Instruments. 00:00 Teaser 00:12 Will labs spend more or ",
+   "thumb": "https://i.ytimg.com/vi/15eJEb6oV1c/hqdefault.jpg",
+   "title": "Which RL tasks will AI labs still pay for? (with Daanish Khazi)",
+   "url": "https://www.youtube.com/watch?v=15eJEb6oV1c",
+   "views": 5846
+  },
+  "1MBBvIXVrUQ": {
+   "channel_category": "",
+   "channel_id": "UCUl-s_Vp-Kkk_XVyDylNwLA",
+   "channel_name": "Unsupervised Learning: With Jacob Effron",
+   "found_by": "AI data center compute interview",
+   "id": "1MBBvIXVrUQ",
+   "published": "2026-12-17T14:00:11Z",
+   "summary_snippet": "Neil Movva, founder of Sail Research, argues that AI's next winners won't outbid the frontier labs for the same megawatts. They'll use different ones. Neil spends his days buying GPU capacity around the world and selling inference by the to",
+   "thumb": "https://i.ytimg.com/vi/1MBBvIXVrUQ/hqdefault.jpg",
+   "title": "The State of Compute: Neoclouds, GPU Deals, & Inference with Sail CEO Neil Movva",
+   "url": "https://www.youtube.com/watch?v=1MBBvIXVrUQ",
+   "views": 16635
+  },
+  "TjsCdOtPkcY": {
+   "channel_category": "",
+   "channel_id": "UCOM5EvpYpMU7RmoFgFqDlDQ",
+   "channel_name": "Insider Trading",
+   "found_by": "Micron HBM memory",
+   "id": "TjsCdOtPkcY",
+   "published": "2026-12-17T22:51:26Z",
+   "summary_snippet": "Micron Technology, Inc. (MU) Q1 2027 earnings call 1:43 Overview 2:32 The Strategic Importance of Memory 3:20 Technology and Product Leadership 5:46 Strategic Customer Agreements Update 7:04 Data Center Overview 8:16 Data Center HBM 9:34 Da",
+   "thumb": "https://i.ytimg.com/vi/TjsCdOtPkcY/hqdefault.jpg",
+   "title": "Micron (MU) Earnings Call Q1 2027",
+   "url": "https://www.youtube.com/watch?v=TjsCdOtPkcY",
+   "views": 314
+  }
+ },
+ "videos": {
+  "15eJEb6oV1c": {
+   "analyzed_utc": "2026-12-22T21:10:46Z",
+   "best_parts": [
+    {
+     "end": 1735,
+     "label": "Warum Task-Pipelines und Curriculum der Burggraben sind",
+     "start": 1474
+    },
+    {
+     "end": 450,
+     "label": "Monopsonie-Risiko und Zukunft der Datenanbieter",
+     "start": 326
+    },
+    {
+     "end": 3270,
+     "label": "Ausstieg der Labs, Überlebenswege, Compute-Infrastruktur",
+     "start": 2961
+    }
+   ],
+   "duration_sec": 3274,
+   "importance": 66,
+   "new": "Die These, dass der Vorsprung im Post-Training vor allem in nicht offengelegten synthetischen Task-Pipelines liegt und Labs wohl über 99% der Tasks selbst bauen.",
+   "points": [
+    {
+     "t": 0,
+     "text": "Khazi glaubt, dass der externe Markt für Frontier-Tasks in fünf Jahren nicht mehr existiert. Für zwei Jahre tippt er auf seitwärts: weniger Volumen, teurere Tasks, mehr Nischenanbieter."
+    },
+    {
+     "t": 978,
+     "text": "Task-Erstellung wird laut ihm immer inferenzlastiger. Ein 200-Token-Prompt kann Millionen Tokens kosten, Benchmarks mit Frontier-Modellen sind teuer. Kleine Startups mit 500k Kapital werden dadurch verdrängt."
+    },
+    {
+     "t": 1509,
+     "text": "Post-Training-Algorithmen differenzieren laut ihm kaum noch. Entscheidend ist das Curriculum. US-Labs der zweiten Reihe (N-2) holen DeepSeek oder Z.ai trotz offener Rezepte nicht ein, vermutlich wegen der Task-Pipelines."
+    },
+    {
+     "t": 1675,
+     "text": "Er schätzt, dass OpenAI und Anthropic über 99% ihrer Trainings-Tasks intern erzeugen. Er nennt das ausdrücklich eine grobe Vermutung."
+    },
+    {
+     "t": 1345,
+     "text": "Enterprises können mit RL-Tasks oder Post-Training-Diensten noch nichts anfangen; er erwartet das in 3-5 Jahren. Heute funktioniert eher das Ausrollen von Agents, wie bei Cognition."
+    },
+    {
+     "t": 449,
+     "text": "Rohdaten wie Firmenlaufwerke oder CAD sind gefragt, verlieren aber schnell an Grenznutzen. Die Ausgaben könnten noch etwa 18 Monate steigen und in fünf Jahren nahe null liegen."
+    },
+    {
+     "t": 3148,
+     "text": "Am investierbarsten findet er Infrastruktur mit knappen Ressourcen, besonders Inference-Anbieter mit gesichertem Compute und guter Software. Compute bleibt laut ihm dauerhaft knapp."
+    }
+   ],
+   "published": "2026-12-15T17:23:23Z",
+   "reason": "Praxisnahe Argumente zum Datenmarkt der AI Labs und zu RL-Tasks, aber viele Schätzungen, offene Antworten und wenig harte Zahlen.",
+   "tldr": "Daanish Khazi erwartet, dass Frontier Labs in fünf Jahren kaum noch Tasks extern kaufen, weil Datenarbeit und Training ins selbe Haus gehören. Den Vorsprung sieht er vor allem in den Pipelines für synthetische Tasks und im Daten-Curriculum, weniger in Post-Training-Algorithmen. Datenfirmen sollten Gewinne mitnehmen, eigene Modelle trainieren oder Enterprise-Kunden suchen, wobei Enterprise laut ihm noch 3-5 Jahre braucht.",
+   "topics": [
+    "ai-labs",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "1MBBvIXVrUQ": {
+   "analyzed_utc": "2026-12-22T21:10:33Z",
+   "best_parts": [
+    {
+     "end": 520,
+     "label": "GPU-Preise, Broker und Lieferverzug",
+     "start": 188
+    },
+    {
+     "end": 1100,
+     "label": "Nvidias Zuteilung und Preispolitik",
+     "start": 909
+    },
+    {
+     "end": 2990,
+     "label": "CoreWeave, Nebius und Inference als Commodity",
+     "start": 2800
+    }
+   ],
+   "duration_sec": 4105,
+   "importance": 76,
+   "new": "Neu sind die Einblicke aus Käufersicht: unter 20 % Abschlusschance je angebotenem Cluster, bis zu fünf Brokerschichten und fest eingeplante Lieferverzögerungen.",
+   "points": [
+    {
+     "t": 188,
+     "text": "Movva sieht noch keinen Preisrückgang bei neuen Dreijahresverträgen. Er erwartet aber mehr Notverkäufe. Gerüchteweise stehen in Malaysia 10.000 GB300 ohne Käufer."
+    },
+    {
+     "t": 459,
+     "text": "Sail kalkuliert bei fast jedem Cluster 2–3 Monate Verzug ein. Manche Neolabs warteten 6–12 Monate. Notkapazität, etwa bei SpaceX, koste dann das Zwei- bis Dreifache."
+    },
+    {
+     "t": 909,
+     "text": "Laut Movva geht vielleicht nur die Hälfte des Angebots an die großen Konzentrierten wie OpenAI und Anthropic. Nvidia verteilt bewusst an kleine Clouds. Er glaubt, Nvidia könnte auch zum doppelten Preis alles verkaufen."
+    },
+    {
+     "t": 1158,
+     "text": "Cerebras habe enorme Speicherbandbreite, aber nur rund 50 GB pro Wafer. Die Bandbreite nach außen sei schwach. Große Modelle bräuchten 50 und mehr Wafer."
+    },
+    {
+     "t": 1574,
+     "text": "Nvidias Vorteil ist laut Movva auch die Finanzierbarkeit. Alternativen wie OpenAIs Jalapeño seien für Kreditgeber riskant. 2028 werde Sails Inference mehrheitlich nicht auf Nvidia laufen, beim Training bleibe Nvidia vorn."
+    },
+    {
+     "t": 2800,
+     "text": "CoreWeave und Nebius seien unterbewertet, denn Rechenzentrumsbau sei keine Commodity. Kleineren Neoclouds drohen steigende Kapitalkosten und Ausfälle schwacher Kunden."
+    },
+    {
+     "t": 3769,
+     "text": "Laut OpenRouter-Report fiel der Token-Anteil der Frontier Labs von über 70 % auf 30 %. Beim Umsatz halten sie weiter rund 70 %."
+    }
+   ],
+   "published": "2026-12-17T14:00:11Z",
+   "reason": "Ein Inference-Gründer, der selbst Compute einkauft, liefert konkrete Insider-Details zu GPU-Markt, Nvidia, Chips und Neoclouds samt Nebius.",
+   "redo": true,
+   "tldr": "Neil Movva (CEO von Sail, Redpoint-Portfoliofirma, der Host arbeitet bei Redpoint) sieht bei neuen Mehrjahresverträgen für Compute noch keinen Preisverfall, aber häufige Lieferverzögerungen und einen chaotischen Brokermarkt. Nvidia halte laut ihm viele kleine Neoclouds bewusst am Leben. CoreWeave und Nebius hält er für unterbewertet, kleinere Anbieter für gefährdet.",
+   "topics": [
+    "semiconductors",
+    "nebius",
+    "ai-labs",
+    "tech-investing",
+    "micron"
+   ],
+   "verdict": "watch"
+  },
+  "2AP6Cdi0Csk": {
+   "analyzed_utc": "2026-12-22T21:10:39Z",
+   "best_parts": [
+    {
+     "end": 3399,
+     "label": "Agents im Labor, Nvidia-Modell, Dyno Phi",
+     "start": 3070
+    },
+    {
+     "end": 6130,
+     "label": "Evals für Anthropic und OpenAI",
+     "start": 5755
+    },
+    {
+     "end": 377,
+     "label": "Wie Leap eine Versuchsrunde ersetzt",
+     "start": 124
+    }
+   ],
+   "duration_sec": 6946,
+   "importance": 46,
+   "new": "Neu ist vor allem Sinais Aussage, dass Frontier-Modelle in Dynos ML-Designtest inzwischen alle menschlichen Kandidaten übertreffen und die Fähigkeiten eher unterschätzt werden.",
+   "points": [
+    {
+     "t": 167,
+     "text": "Leap überspringt laut Dyno die Entdeckungsrunde im Affen (ca. 1 Jahr, bis 1 Mio. Dollar). Etwa die Hälfte von rund 20 Vorschlägen übertrifft alles zuvor Gesehene."
+    },
+    {
+     "t": 539,
+     "text": "Geschäftsmodell: Dyno liefert nur die Transportschicht für Gentherapien. Die Wirkstoff-Fracht kommt von vielen Partnern."
+    },
+    {
+     "t": 1241,
+     "text": "Multiplexing ist laut den Gründern die „GPU für Biologie“: Eine Laborkraft erzeugt Daten, für die man sonst ein Lagerhaus voller Roboter bräuchte, inklusive wertvoller Negativbeispiele."
+    },
+    {
+     "t": 3111,
+     "text": "Agents ersetzen bei Dyno bisher keine Experten. Sie machen Experten produktiver, sodass Dyno eher mehr einstellen will. Biologen starten über Dyno Phi selbst Hunderte Design-Experimente."
+    },
+    {
+     "t": 3236,
+     "text": "Mit Nvidia entstand Dyno Psi-1, ein Open-Weight-Modell für Proteindesign. Wette: kleine, billig nachtrainierbare Modelle, neu angepasst binnen 24 Stunden, statt teurer Skalierung."
+    },
+    {
+     "t": 4846,
+     "text": "Dyno startete 2018 mit klarer Kundennachfrage. Nach drei Jahren gab es vier Partnerschaften mit großen Pharmafirmen. Noch ist kein aktuelles Capsid in der Klinik."
+    },
+    {
+     "t": 5965,
+     "text": "Dyno baut Evals für Anthropic und OpenAI. Beim internen ML-Designtest lagen Agents anfangs etwa im 70.–80. Perzentil. Opus 5.5 schlägt laut Sinai inzwischen alle menschlichen Kandidaten."
+    }
+   ],
+   "published": "2026-12-17T02:10:23+00:00",
+   "reason": "Gute Gründerstimme mit konkreten Einblicken zu Agents und Modell-Evals, aber überwiegend Gentherapie und damit abseits deiner Kernthemen.",
+   "redo": true,
+   "tldr": "Dyno Therapeutics (Adrian Veres, Sam Sinai) entwirft mit ML virale Hüllen (AAV-Capsids), die Gentherapien gezielt in Organe wie das Gehirn bringen. Hunderttausende Varianten werden per Barcode gleichzeitig in einem Affen getestet. Laut den Gründern kann ihr System Leap eine Entdeckungsrunde ersetzen, die etwa ein Jahr und bis zu 1 Mio. Dollar kostet.",
+   "topics": [
+    "ai-labs"
+   ],
+   "verdict": "skim"
+  },
+  "5AC_gIAjrtg": {
+   "analyzed_utc": "2026-12-22T21:10:12Z",
+   "best_parts": [
+    {
+     "end": 1530,
+     "label": "Teamwork Graph, Token-Ersparnis, Agenten-Gedächtnis",
+     "start": 1321
+    },
+    {
+     "end": 2192,
+     "label": "SDLC-Index-Daten und Entwickler-Engpässe",
+     "start": 1943
+    },
+    {
+     "end": 2814,
+     "label": "Kritik an Dark Factories, Review-Frage",
+     "start": 2732
+    }
+   ],
+   "duration_sec": 3338,
+   "importance": 48,
+   "new": "Konkret sind vor allem die Angaben zur Token-Ersparnis durch den Teamwork Graph und die von DX gemessenen sinkenden Token-Ausgaben bei Unternehmen.",
+   "points": [
+    {
+     "t": 410,
+     "text": "Atlassian setzt auf Zusammenarbeit von Menschen und Agenten in mehreren Modi: Pairing, Delegieren an Agenten, Frage-Antwort und autonome Loops. Alles soll in Jira, Confluence, Loom und Trello sichtbar sein."
+    },
+    {
+     "t": 1321,
+     "text": "Der Teamwork Graph, vor acht Jahren begonnen, hat laut Cannon-Brookes über 250 Mrd. Objekte und Verbindungen. Rund 1.000 Leute arbeiten inzwischen daran."
+    },
+    {
+     "t": 1445,
+     "text": "Mit dem Graph verbrauchen Agenten bei vergleichbaren Aufgaben laut Atlassian 20–30 % weniger Tokens, teils über 40 %, bei besseren und schnelleren Antworten."
+    },
+    {
+     "t": 1943,
+     "text": "Der neue SDLC-Index von DX (Daten von über 300.000 Engineers) zeigt sinkende Token-Ausgaben und im Oktober eine Veränderung bei der Code-Überlebensrate. Ein Monat sei noch kein Trend."
+    },
+    {
+     "t": 2108,
+     "text": "Engpässe sind laut Cannon-Brookes CI-Wartezeiten durch mehr Pull Requests und die Pflege der Entwicklungsumgebungen. Atlassian hat rund 10.000 Leute in Forschung und Entwicklung."
+    },
+    {
+     "t": 2732,
+     "text": "Nicht jede Änderung braucht ein Review, aber manche schon. Dass Software-Fabriken Technik von allein bauen, hält er für Unsinn, der schlecht enden werde."
+    },
+    {
+     "t": 2977,
+     "text": "Er selbst hat über Nacht schon ein paar tausend Dollar mit Agenten-Läufen verbraucht. Sein Rat: erst klein testen, dann skalieren, und Fehler im Team teilen."
+    }
+   ],
+   "published": "2026-12-18T15:00:26+00:00",
+   "reason": "Ein CEO liefert konkrete Einblicke zu Agenten, Kontext-Graph und Token-Kosten, aber vieles ist Eigenwerbung und wenig davon ändert eine Investment-Sicht.",
+   "redo": true,
+   "tldr": "Atlassian-CEO Mike Cannon-Brookes sieht den Teamwork Graph mit über 250 Mrd. Objekten und Verbindungen als Kern der KI-Strategie: Er spare Agenten laut ihm 20–30 %, teils über 40 % Tokens. Vollautonome „Dark Factories“ hält er für Unsinn, weil Menschen weiter entscheiden müssen, was geprüft wird.",
+   "topics": [
+    "ai-labs",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "5MY_uE3aTmk": {
+   "analyzed_utc": "2026-12-22T21:10:18Z",
+   "best_parts": [
+    {
+     "end": 1660,
+     "label": "Chamath: Macht KI-Software die Hardware austauschbar?",
+     "start": 1430
+    },
+    {
+     "end": 2115,
+     "label": "Sacks: Wie viel Exportkontrollen wirklich bringen",
+     "start": 1906
+    }
+   ],
+   "duration_sec": 4660,
+   "importance": 46,
+   "new": "Interessant ist Chamaths These, dass rekursive Selbstverbesserung der KI die Bewertung von Nvidia und Memory-Aktien infrage stellen könnte; belegt wird sie nur mit einem Anthropic-Chart.",
+   "points": [
+    {
+     "t": 105,
+     "text": "Senatorin Warren zitiert Berichte: In 18 Monaten seien Chips und Hardware für mindestens 1,2 Milliarden Dollar nach China geschmuggelt worden. Lutnick entgegnet, seine Behörde BIS habe das selbst aufgedeckt."
+    },
+    {
+     "t": 660,
+     "text": "Sacks: Biden habe H800- und H20-Lieferungen nach China erlaubt. Erst die Trump-Regierung habe die Lücke beim Fernzugriff auf Chips geschlossen."
+    },
+    {
+     "t": 1283,
+     "text": "Friedberg: China werde bei Chips bald aufholen, etwa durch Scannen und Nachbauen moderner Designs. Exportkontrollen verlören dadurch an Bedeutung."
+    },
+    {
+     "t": 1450,
+     "text": "Chamath: Der Markt frage, ob Nvidia überhöhte Gewinne erzielt. Macht Software die Hardware austauschbarer, fallen Chip- und Memory-Aktien deutlich; sonst erholen sie sich."
+    },
+    {
+     "t": 1574,
+     "text": "Chamath zeigt ein Anthropic-Chart zur rekursiven Selbstverbesserung: Arbeit, die im März 31 Tage brauchte, sei im Oktober in 3,8 Stunden erledigt worden."
+    },
+    {
+     "t": 1948,
+     "text": "Sacks zitiert Ryan Fedasiuk (AEI), selbst Befürworter von Exportkontrollen: Der Vorsprung halte nur 2-3 Jahre, bis 2030 sei China bei Chips autark."
+    },
+    {
+     "t": 2090,
+     "text": "Die Hosts sehen Infrastruktur als Engpass der USA. Laut Runde wurden bei den Midterms 40 von 41 Rechenzentrumsprojekten gestoppt."
+    }
+   ],
+   "published": "2026-12-19T00:54:45+00:00",
+   "reason": "Rund 20 Minuten zu Chips, Exportkontrollen und KI-Selbstverbesserung lohnen sich; der Rest ist politischer Schlagabtausch, Amazon-Lieferfahrer und Buffetts Testament.",
+   "redo": true,
+   "tldr": "Die All-In-Hosts verteidigen Lutnick und Nvidia nach der Senatsanhörung zum Chipschmuggel. Chamath sieht für Chip- und Memory-Aktien die Schlüsselfrage, ob immer bessere KI-Software die Hardware weniger wichtig macht. Sacks meint, Exportkontrollen verschaffen nur etwa 2-3 Jahre Vorsprung, entscheidend seien eigene Compute-Kapazität, Energie und Rechenzentren.",
+   "topics": [
+    "semiconductors",
+    "ai-labs",
+    "micron",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "6j05Rs-XxrA": {
+   "analyzed_utc": "2026-12-22T21:10:47Z",
+   "best_parts": [
+    {
+     "end": 500,
+     "label": "Wachstumslatte, Burggräben, Kapitalwettlauf Harvey gegen Legora",
+     "start": 81
+    },
+    {
+     "end": 660,
+     "label": "Kritik an Tranchen-Runden",
+     "start": 522
+    },
+    {
+     "end": 2775,
+     "label": "Wie Creandum den Lovable-Deal gewann",
+     "start": 2571
+    }
+   ],
+   "duration_sec": 3751,
+   "importance": 42,
+   "new": "Am konkretesten ist die Lovable-Anekdote: etwa 1,5 Mio. ARR beim Angebot und laut den Gesprächspartnern rund 20 Mio. beim Abschluss.",
+   "points": [
+    {
+     "t": 81,
+     "text": "Specht: In der Frühphase reicht Verdreifachen nicht mehr. Gefragt sind 0 auf 5 oder 10 Mio. ARR. Bei 50 auf 150 Mio. wäre Verdreifachen noch sehr gut."
+    },
+    {
+     "t": 207,
+     "text": "Burggräben werden laut Specht kleiner. Distribution, Marke und Kapital werden Teil des Vorteils. Geld hilft vor allem bei Vertrieb und im Kampf um Talente."
+    },
+    {
+     "t": 416,
+     "text": "Harvey und Legora werben massiv im Sport, etwa bei US Open und Chelsea. Specht sieht darin billiges Kapital, die Gefahr eines Werbekriegs und wahrscheinlich die Nähe zu einer Marktspitze."
+    },
+    {
+     "t": 582,
+     "text": "Tranchen-Runden wirken auf Specht wie ein Ponzi-Schema: ein Mischpreis, anders verpackt. Er bevorzugt schnelle Folgerunden und sagt, Investoren seien das Konzept zunehmend leid."
+    },
+    {
+     "t": 834,
+     "text": "Creandum lehnte die große Seed-Runde des KI-Chip-Startups Olix wegen Beteiligungsquote und Preis ab. Specht nennt das sein größtes Bedauern. Später stieg der Fonds teurer in der Series A ein."
+    },
+    {
+     "t": 1123,
+     "text": "Trade Republic war keine heiße Runde. Creandum ordnete den Cap Table neu, kam auf fast 20 % Anteil. Die Firma ist laut Specht heute 14 Mrd. Dollar wert."
+    },
+    {
+     "t": 2448,
+     "text": "Creandum hält 750 Mio. Fondsgröße für richtig für Top-Renditen. Ziel sind zweistellige Anteile und mindestens 5- bis 10-fache Rendite je Investment. Tickets liegen meist bei 10 bis 20 Mio."
+    }
+   ],
+   "published": "2026-12-14T15:02:17+00:00",
+   "reason": "Einige brauchbare Aussagen zu Wachstumslatte, Tranchen-Runden und KI-Kapitalwettlauf, sonst viel VC-Alltag und Eigenwerbung von Creandum.",
+   "redo": true,
+   "tldr": "Peter Specht (GP bei Creandum) sagt, dass in der Frühphase Verdreifachen nicht mehr reicht: Investoren wollen 0 auf 5 oder 10 Mio. ARR sehen. Tranchen-Runden hält er für eine Art Ponzi-Schema, und bei Harvey gegen Legora sieht er Zeichen für billiges Kapital und eine mögliche Marktspitze. Der Rest dreht sich um Fondsstrategie und Deal-Anekdoten zu Olix, Trade Republic und Lovable.",
+   "topics": [
+    "tech-investing",
+    "ai-labs"
+   ],
+   "verdict": "skim"
+  },
+  "6wnC6cTiHW0": {
+   "analyzed_utc": "2026-12-22T21:11:05Z",
+   "best_parts": [
+    {
+     "end": 660,
+     "label": "Offene Modelle: Marktanteile, Kosten, Routing",
+     "start": 288
+    },
+    {
+     "end": 3420,
+     "label": "Compute-Schwellen und Nvidias Eigentumsmodell",
+     "start": 3145
+    },
+    {
+     "end": 4290,
+     "label": "Zinsen, SoftBank-CDS, Finanzierungsstress im AI-Bau",
+     "start": 3943
+    }
+   ],
+   "duration_sec": 5066,
+   "importance": 63,
+   "new": "Neu ist vor allem, dass Nvidia laut Huangs Aussage Eigentümer der an regionale Clouds gelieferten Systeme bleiben will.",
+   "points": [
+    {
+     "t": 288,
+     "text": "OpenRouter: Der Token-Anteil offener Modelle stieg seit Anfang 2025 von etwa 20 % auf 80 %. Ihr Ausgabenanteil wuchs laut Jason Calacanis im letzten Jahr von rund 8 % auf 29 %."
+    },
+    {
+     "t": 372,
+     "text": "Friedberg hat die Anthropic-Ausgaben nach eigener Schätzung um 30 bis 40 % pro Monat gesenkt. Sein Team nutzt eigene Hardware, GCP und zunehmend Gemini, auch wegen weniger Verweigerungen."
+    },
+    {
+     "t": 578,
+     "text": "Chamath: Kontextabhängiges Model-Routing spart Fortune-500-Kunden 70 bis 80 % der Kosten. Er erwartet, dass offene Modelle nächstes Jahr über 50 % der Ausgaben erreichen."
+    },
+    {
+     "t": 1889,
+     "text": "David Sacks: Anthropic habe mit Lobbying, Spenden und Personalwechseln Washington vereinnahmt. Offene Modelle würden schrittweise eingeschränkt, etwa indem sie nur auf zugelassenen Clouds laufen dürfen."
+    },
+    {
+     "t": 3165,
+     "text": "Sacks: Anthropics Schwelle (10^25 FLOPs plus 500 Mio. Dollar Umsatz) sei veraltet und viel zu niedrig. Die Frontier liege mit GPT Astra bereits bei 10^27."
+    },
+    {
+     "t": 3306,
+     "text": "Jensen Huang sagte vor dem Geheimdienstausschuss laut den Hosts: Bei regionalen Clouds will Nvidia Eigentümer der Systeme bleiben, um Standort und Nutzer jedes Systems zu kennen."
+    },
+    {
+     "t": 4187,
+     "text": "Laut den Hosts pausiert NScale ein Multi-GW-Projekt für Anthropic mangels Geld, SoftBanks CDS steigen stark, und OpenAI musste seine letzte Finanzierungsrunde kürzen. Voll finanziert seien nur wenige, etwa SpaceX und Google."
+    }
+   ],
+   "published": "2026-12-12T02:02:43+00:00",
+   "reason": "Nützliche Zahlen zu offenen Modellen und AI-Finanzierungsstress, aber viel parteiische Regulierungsdebatte, Politik und Geplänkel.",
+   "redo": true,
+   "tldr": "Laut OpenRouter liegen offene Modelle, vor allem aus China, jetzt bei rund 80 % der Tokens, und ihr Ausgabenanteil steigt stark. Die All-In-Hosts werfen Anthropic vor, Washington zu vereinnahmen und offene Modelle per Regulierung abzuwürgen. Dazu warnen sie vor Finanzierungsstress im AI-Sektor nach der Zinserhöhung der Fed.",
+   "topics": [
+    "ai-labs",
+    "semiconductors",
+    "nebius",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "82bDdAJ_UnI": {
+   "analyzed_utc": "2026-12-22T21:10:54Z",
+   "best_parts": [],
+   "duration_sec": 1334,
+   "importance": 22,
+   "new": "",
+   "points": [
+    {
+     "t": 81,
+     "text": "Die Kurchatov-Programmierer suchten Anfang der 1980er ein portables Betriebssystem, weil ihre Software an die veraltete BESM-6 gebunden war."
+    },
+    {
+     "t": 337,
+     "text": "1984 stellten sie DEMOS vor, eine auf UNIX V7 basierende Variante, die zur dominanten sowjetischen UNIX-Version wurde."
+    },
+    {
+     "t": 465,
+     "text": "1989 gründeten die Entwickler die Kooperative DEMOS, nachdem ein Vertriebspartner für die Software Geld nahm, ohne sie zu bezahlen."
+    },
+    {
+     "t": 768,
+     "text": "Am 28. August 1990 entstand über UUCP und die finnische UNIX-Nutzergruppe die erste sowjetische Verbindung ins internationale Netz."
+    },
+    {
+     "t": 945,
+     "text": "Relcom war kostenpflichtig, etwa 20.000 Rubel pro Jahr, und erreichte binnen eines Jahres 70 Städte mit über 400 Organisationen."
+    },
+    {
+     "t": 1076,
+     "text": "Beim Putsch 1991 verbreitete Relcom Berichte und Jelzins Erklärungen. Am 21. August liefen über 13.000 Nachrichten zwischen Finnland und der Sowjetunion."
+    }
+   ],
+   "published": "2026-12-10T23:00:06+00:00",
+   "reason": "Gut erzählte Technikgeschichte über Sowjet-UNIX und Relcom, aber ohne Bezug zu AI, Halbleitern, Cloud, Memory oder Tech-Investing.",
+   "tldr": "Programmierer am Kurchatov-Institut bauten mit DEMOS eine sowjetische UNIX-Variante und gründeten 1989 eine Kooperative. Deren E-Mail-Netz Relcom ging 1990 über Finnland ins Ausland und blieb beim Putsch im August 1991 ein wichtiger Kommunikationskanal.",
+   "topics": [],
+   "verdict": "skip"
+  },
+  "BSh9_j5MtOA": {
+   "analyzed_utc": "2026-12-22T21:11:01Z",
+   "best_parts": [
+    {
+     "end": 1411,
+     "label": "Token-Pricing, Margen und weggeworfene Harness-Arbeit",
+     "start": 1284
+    },
+    {
+     "end": 1785,
+     "label": "Modell-Routing, Bauen für heute, DRAM-Engpass",
+     "start": 1621
+    },
+    {
+     "end": 1947,
+     "label": "Vite-Rewrite in Rust und interne Forks",
+     "start": 1785
+    }
+   ],
+   "duration_sec": 2186,
+   "importance": 55,
+   "new": "Lovable hat Vite in Rust neu geschrieben (erster Stand laut Hedin in etwa einer Woche), um bei sehr vielen Sandboxes RAM zu sparen, und nennt DRAM als aktuellen Engpass.",
+   "points": [
+    {
+     "t": 41,
+     "text": "Laut Host: 13 Mrd. Dollar Bewertung, über 600 Mio. Dollar annualisierter Umsatz, mehr als 70 Mio. Projekte und über 1 Mrd. Besuche pro Monat."
+    },
+    {
+     "t": 666,
+     "text": "Hedin: Rund 100 Agenten können parallel am selben Problem arbeiten, verschiedene Lösungen erkunden und sie zu einer zusammenführen."
+    },
+    {
+     "t": 707,
+     "text": "Skalierung hängt laut Hedin an der Verifizierbarkeit. Build-Fehler sind leicht zu prüfen, echter Geschäftsnutzen sehr schwer. 80 % der Nutzer wollen Wert schaffen und Geld verdienen."
+    },
+    {
+     "t": 1326,
+     "text": "Früher kostete jede Nachricht ein Credit. Ausführlichere neue Modelle drückten die Bruttomarge, teils mit hohen Verlusten. Heute rechnet Lovable nach Tokenverbrauch ab."
+    },
+    {
+     "t": 1369,
+     "text": "Lovable musste viel Harness-Optimierung wegwerfen, weil sie bei neuen Modellgenerationen wertlos wurde. Heute zählt schnelle Anpassung an jedes Modell."
+    },
+    {
+     "t": 1621,
+     "text": "Ein eigener Router schickt einfache Aufgaben an kleinere, teils feinabgestimmte Open-Source-Modelle. Das ist schneller und billiger. Bei Unsicherheit geht die Anfrage an das beste Modell."
+    },
+    {
+     "t": 1744,
+     "text": "Hedin rät, für die heutigen Modelle zu bauen. Beim Skalieren der Agenten-Sandboxes sei derzeit die verfügbare DRAM-Menge der Engpass, nicht die Architektur."
+    }
+   ],
+   "published": "2026-12-10T21:50:44+00:00",
+   "reason": "Der Lovable-CTO liefert brauchbare Einblicke in Agentenbau, Pricing und Modell-Routing, aber vieles bleibt allgemein oder werblich und ohne Margen- oder Kostenzahlen.",
+   "redo": true,
+   "tldr": "Fabian Hedin, CTO und Mitgründer von Lovable, beschreibt den Weg vom einfachen Code-Generator zu einer Plattform mit Multi-Agenten, Hosting, Datenbank und Payments. Laut Intro wird Lovable mit 13 Mrd. Dollar bewertet, hat über 600 Mio. Dollar annualisierten Umsatz und über 70 Mio. erstellte Projekte. Als Nächstes will Lovable ganze Geschäftsfunktionen abdecken, etwa Marketing, Vertrieb, Support und Bankkonto.",
+   "topics": [
+    "ai-labs",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "DOG2lmRNMdA": {
+   "analyzed_utc": "2026-12-22T21:10:11Z",
+   "best_parts": [],
+   "duration_sec": 1160,
+   "importance": 18,
+   "new": "Für diesen Viewer kaum etwas: Neu sein könnte, dass Japan zwischen 1990 und 2010 rund 93% seiner Geothermie-Ausrüstung exportierte.",
+   "points": [
+    {
+     "t": 0,
+     "text": "Laut Video hat nur die USA und Indonesien mehr Geothermie-Potenzial. Japan hat 525 MW installiert, etwa 2% des Potenzials."
+    },
+    {
+     "t": 660,
+     "text": "Über 70% der Ressourcen liegen in Nationalparks. Nach 1996 kam über zwei Jahrzehnte kein neues System hinzu."
+    },
+    {
+     "t": 700,
+     "text": "Geothermie kostet 3-4 Mio. Dollar je MW, ein Gas-Kombikraftwerk etwa 1-1,2 Mio. Bohrungen kommen teuer dazu."
+    },
+    {
+     "t": 784,
+     "text": "Das Kraftwerk Yamagawa brauchte von der ersten Untersuchung 1977 bis zum Vollbetrieb 1995 fast zwei Jahrzehnte."
+    },
+    {
+     "t": 866,
+     "text": "Das Quellengesetz verlangt für jedes neue Förderbohrloch Genehmigungen von Grundbesitzern und Lokalregierung. Das begünstigt die Onsen-Betreiber."
+    },
+    {
+     "t": 1072,
+     "text": "Japan wird sein Ziel für 2030 laut Sprecher wohl verfehlen. In den nächsten zwei Jahren sind nur etwa zwei Projekte mit 15 und 5 MW zu erwarten."
+    },
+    {
+     "t": 1116,
+     "text": "Als mögliche Zukunft nennt er kleine Binärkraftwerke unter 100 kW, die Onsen-Betreiber selbst besitzen."
+    }
+   ],
+   "published": "2026-12-20T23:00:39+00:00",
+   "reason": "Solide Erklärung zur Geothermie in Japan, aber ohne Bezug zu AI, Halbleitern, Neoclouds, Memory oder Tech-Investing.",
+   "tldr": "Japan hat das drittgrößte Geothermie-Potenzial der Welt, nutzt mit 525 MW aber nur etwa 2% davon. Als Gründe nennt Asianometry die Lage in Nationalparks, hohe Kosten, lange Bauzeiten und den Widerstand der Onsen-Betreiber, die um ihre Quellen fürchten.",
+   "topics": [],
+   "verdict": "skip"
+  },
+  "IMz8Y8AfAt8": {
+   "analyzed_utc": "2026-12-22T21:11:17Z",
+   "best_parts": [
+    {
+     "end": 2660,
+     "label": "Mega Kernels, Co-Design, TPU und Netzwerk",
+     "start": 1875
+    },
+    {
+     "end": 3840,
+     "label": "CoreWeave, Jevons und Compute-Zyklus",
+     "start": 3575
+    }
+   ],
+   "duration_sec": 5566,
+   "importance": 66,
+   "new": "Am interessantesten ist die konkrete Erklärung, wie Mega Kernels brachliegende GPU-Leistung nutzen und neue Modellarchitekturen ermöglichen sollen; messbare Benchmarks dazu nennen die Gründer nicht.",
+   "points": [
+    {
+     "t": 1987,
+     "text": "Mega Kernels führen die ganze Workload als einen Kernel aus. So lassen sich rechen- und speicherlastige Schritte verzahnen, Daten vorladen und Netzwerkoperationen nahe am NVLink planen (auf der B200 etwa 1 µs gespart)."
+    },
+    {
+     "t": 2399,
+     "text": "Laut den Gründern verkauft Nvidia rund 500 Mrd. Dollar GPUs pro Jahr. Schon 10 % mehr Leistung wären 50 Mrd. Dollar Wert. Kimis Modelle seien schlecht auf Hardware ausgelegt, DeepSeek deutlich besser."
+    },
+    {
+     "t": 2647,
+     "text": "Ein rail-optimiertes Netzwerk statt Fat Tree hätte in ihrem Rechenzentrum etwa zwei Drittel der Netzwerkkosten gespart. Sie wählten trotzdem Fat Tree, auch wegen Finanzierung und Wiederverkauf."
+    },
+    {
+     "t": 1410,
+     "text": "Datenargument: Frontier-Pretraining nutzt 100 Billionen bis 1 Billiarde Token, ein Mensch sieht nur etwa 1 bis 10 Milliarden Wörter. Beim Rechenaufwand sehen sie dagegen keinen klaren Rückstand gegenüber dem Gehirn."
+    },
+    {
+     "t": 3590,
+     "text": "Zur Frage, ob Effizienz CoreWeave schadet: Die Gründer sagen nein. Nach dem Jevons-Paradox öffne jede Effizienzschwelle neue Märkte und erhöhe die Compute-Nachfrage."
+    },
+    {
+     "t": 3674,
+     "text": "Sie sind long Compute, aber nicht extrem gehebelt. Halbleiter blieben zyklisch. Die 2025 angestoßene Kapazität komme ab H2 2027 in großen Mengen, ein „Winter“ Ende 2027 oder Anfang 2028 sei denkbar."
+    },
+    {
+     "t": 2810,
+     "text": "DeepSeeks Vorsprung sei nicht Open Source, sondern das tiefe Co-Design von Systemen und Modellarchitektur. Wer in den USA nur offene Modelle baut, um das „amerikanische DeepSeek“ zu sein, missverstehe das."
+    }
+   ],
+   "published": "2026-12-10T13:00:07+00:00",
+   "reason": "Starke Passagen zu GPU-Kerneln, Effizienz und Compute-Zyklus von Praktikern, aber viel Gründerbiografie, Eigenwerbung und Sponsoring.",
+   "redo": true,
+   "tldr": "Die Gründer von Flapping Airplanes (23 Leute) wollen KI daten- und compute-effizienter machen, mit eigenem Rechenzentrum, eigenen GPU-„Mega Kernels“ und eigenen Modellen. Sie halten GPUs für stark untergenutzt und erwarten durch Co-Design große Effizienzgewinne. Beim Compute sind sie long, sehen aber ein Abschwungrisiko ab Ende 2027.",
+   "topics": [
+    "ai-labs",
+    "semiconductors",
+    "nebius",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "JEXN5KyWSNk": {
+   "analyzed_utc": "2026-12-22T21:10:17Z",
+   "best_parts": [],
+   "duration_sec": 4679,
+   "importance": 32,
+   "new": "Neu sind höchstens die persönlichen Fehlentscheidungen, etwa die mehrfache Absage an Hugging Face in der Frühphase.",
+   "points": [
+    {
+     "t": 288,
+     "text": "Lando schreibt meist 25.000 bis 50.000 Dollar. Dazu kommen rund 100 Erstchecks pro Jahr an sehr junge Gründer und vereinzelt Checks bis in den siebenstelligen Bereich."
+    },
+    {
+     "t": 905,
+     "text": "Er verpasste eine Runde bei rund 25 Mio. Dollar Bewertung, laut Titel wohl Etched, weil sein Team auf einem niedrigeren Preis bestand. Die Übersetzung nennt fälschlich Milliarden."
+    },
+    {
+     "t": 1896,
+     "text": "Hugging Face lehnte er mehrfach ab. Das Produkt war anfangs eine Tamagotchi-artige Chat-App, und er achtete zu sehr auf das Produkt statt auf die Gründer."
+    },
+    {
+     "t": 2799,
+     "text": "Lando meint, viele Startups schönen Umsatzzahlen, etwa indem sie Bruttowarenwert als Umsatz ausgeben oder einzelne Tage oder Wochen hochrechnen."
+    },
+    {
+     "t": 3126,
+     "text": "Seine Verlustquote schätzt er auf etwa 20 %. Manche Gründer geben bei Misserfolg noch rund 40 % des Kapitals zurück."
+    },
+    {
+     "t": 3706,
+     "text": "Pre-Seed-Fonds mit etwa 50 Mio. Dollar lohnen sich laut Lando kaum. Attraktiv seien entweder Milliardenfonds mit hohen Gebühren oder das Investieren von eigenem Geld."
+    },
+    {
+     "t": 4036,
+     "text": "Bei Firmen, die Milliarden einsammeln, verkauft er oft einen Teil seiner Anteile, etwa die Hälfte, um neue Investments zu finanzieren."
+    }
+   ],
+   "published": "2026-12-19T15:00:04+00:00",
+   "reason": "Meist bekannte Angel-Weisheiten und Anekdoten zum Frühphasen-Investing, kaum Substanz zu AI Labs, Chips, Neoclouds oder Memory.",
+   "redo": true,
+   "tldr": "Ed Lando (Pareto) zieht bei Harry Stebbings zehn Lehren aus über 1.100 Investments: Gründer zählen mehr als die erste Idee, Glück ist wohl der wichtigste Faktor, und kluge Leute kennen andere kluge Leute. Er schreibt rund 100 frühe Checks pro Jahr, schätzt seine Verlustquote auf etwa 20 % und hält klassische Pre-Seed-Fonds für wirtschaftlich unattraktiv.",
+   "topics": [
+    "tech-investing"
+   ],
+   "verdict": "skip"
+  },
+  "Jb9useQG_TE": {
+   "analyzed_utc": "2026-12-22T21:10:16Z",
+   "best_parts": [
+    {
+     "end": 3230,
+     "label": "Wachstumstempo, Gründerprofile und kleine Teams",
+     "start": 2775
+    },
+    {
+     "end": 1990,
+     "label": "Open-Source-Post-Training und Datenverkauf an Labs",
+     "start": 1407
+    }
+   ],
+   "duration_sec": 4116,
+   "importance": 56,
+   "new": "Am interessantesten sind YCs interne Zahlen: über 4 Mio. Zeilen Code in neun Monaten und 0 auf 2 Mio. $ ARR in drei Monaten als häufiger Fall.",
+   "points": [
+    {
+     "t": 2818,
+     "text": "Friedman: Firmen im YC-Batch Sommer 2026 gingen routinemäßig in drei Monaten von 0 auf 2 Mio. $ ARR. Früher galt 1 Mio. $ nach zwei Jahren als Idealpfad."
+    },
+    {
+     "t": 3148,
+     "text": "Viele YC-Firmen haben rund 10 Mio. $ ARR und eine große Series A mit nur vier Leuten. Er sieht weniger Ingenieure, aber weiter viele Vertriebler, teils zwei je Ingenieur."
+    },
+    {
+     "t": 1653,
+     "text": "Post-Training lohnt sich laut Friedman wieder: Offene Modelle wie GLM und DeepSeek sind nah an der Frontier. Mit wenig Geld übertrifft man sie im eigenen Anwendungsfall."
+    },
+    {
+     "t": 1903,
+     "text": "Rund 12 YC-Firmen kamen durch Verkauf von Daten und RL-Umgebungen an AI Labs in 1–2 Jahren auf zweistellige Millionenumsätze. Ob das dauerhaft ist, weiß er nicht."
+    },
+    {
+     "t": 2195,
+     "text": "YC baute mit Together AI und anderen Partnern ein GPU-Cluster für seine Startups. Die Kapazität war sofort ausgebucht, deshalb wurde es nicht wie geplant ausgeweitet."
+    },
+    {
+     "t": 3602,
+     "text": "Die Sorge um Moats hält Friedman für übertrieben. Bei Stripe oder Dropbox waren sie früh nicht sichtbar, und skalierte SaaS-Firmen hätten viele verborgene Schutzmechanismen."
+    },
+    {
+     "t": 3685,
+     "text": "Der Hard-Tech-Anteil im YC-Batch stieg von historisch 5–10 % auf über 20 %, getrieben durch mehr Kapital, Robotik, Verteidigung und Raumfahrt."
+    }
+   ],
+   "published": "2026-12-21T16:00:18+00:00",
+   "reason": "Es gibt gute YC-Zahlen aus erster Hand zu Wachstum, Teamgrößen und Post-Training, aber viel YC-Eigenwerbung und wenig Tiefe bei Chips oder Compute.",
+   "redo": true,
+   "tldr": "YC-Partner Jared Friedman sagt, YC habe seit Jahresbeginn über 4 Mio. Zeilen Code geschrieben, nach weniger als 1 Mio. von 2007 bis 2025. Laut ihm gehen Batch-Firmen inzwischen routinemäßig in drei Monaten von 0 auf 2 Mio. $ ARR, und manche erreichen rund 10 Mio. $ ARR mit nur vier Leuten. Er sieht außerdem ein Comeback des Post-Trainings, weil Open-Source-Modelle viel besser geworden sind.",
+   "topics": [
+    "ai-labs",
+    "tech-investing",
+    "semiconductors"
+   ],
+   "verdict": "skim"
+  },
+  "K-7ml6dpVJo": {
+   "analyzed_utc": "2026-12-22T21:11:00Z",
+   "best_parts": [
+    {
+     "end": 590,
+     "label": "Citi, Modellwahl und SaaS-Apokalypse",
+     "start": 291
+    },
+    {
+     "end": 1330,
+     "label": "Intelligenz-Sättigung und Bremsen der Adoption",
+     "start": 1165
+    },
+    {
+     "end": 2875,
+     "label": "Cognitions Umsatz und drei mögliche Ausgänge",
+     "start": 2797
+    }
+   ],
+   "duration_sec": 2912,
+   "importance": 56,
+   "new": "Neu sind vor allem die konkreten Umsatzdaten von Cognition: von null auf 1 Mrd. Dollar in knapp zwei Jahren, inzwischen über 1,3 Mrd.",
+   "points": [
+    {
+     "t": 2797,
+     "text": "Wu: erster Umsatz am 20.9.2024, 1 Mrd. Dollar am 16.9.2026 überschritten, inzwischen über 1,3 Mrd. Die Umsatzbasis (etwa Run-Rate) erklärt er nicht."
+    },
+    {
+     "t": 334,
+     "text": "Laut Wu sagte Citi-Chefin Jane Fraser im Earnings Call, Citi habe 2026 die Outsourcing-Ausgaben um 30 % gesenkt, weil mehr intern entwickelt wird. Citi ist Großkunde von Devin."
+    },
+    {
+     "t": 352,
+     "text": "Devin ist modellunabhängig: Modelle von OpenAI, Anthropic und Google, dazu eigene nachtrainierte und offene Modelle. Man wägt Verhalten, Codestil, Preis und Tempo ab."
+    },
+    {
+     "t": 496,
+     "text": "Wu: Große Software mit 20 Mio. Entwicklerstunden selbst nachzubauen lohnt auch bei 10-facher Produktivität oft nicht. Aber Migration wird viel leichter, das erhöht den Preisdruck."
+    },
+    {
+     "t": 1165,
+     "text": "„Intelligenz-Sättigung“: Kunden fragen zunehmend, welches Modellniveau eine Aufgabe braucht. Bei Trading oder Wirkstoffforschung bringt mehr Intelligenz laut Wu weiterhin viel."
+    },
+    {
+     "t": 1666,
+     "text": "Prognose Wu: Ende nächsten Jahres ist das wertvollste Unternehmen der Welt wahrscheinlich ein KI-Labor. Er sieht Bewertungen über 10 Billionen Dollar rasch möglich."
+    },
+    {
+     "t": 2190,
+     "text": "Im Gespräch heißt es: Weil Agenten ihren Code in eigenen Umgebungen testen, werden CPUs ein relativ großer Kostenblock neben den GPUs für Sprachmodelle."
+    }
+   ],
+   "published": "2026-12-12T02:05:05+00:00",
+   "reason": "Ein paar harte Zahlen und Thesen eines Agenten-Gründers, aber viel Allgemeines zu Sicherheit, Zukunft, Fröschen und Poker.",
+   "redo": true,
+   "tldr": "Cognition-CEO Scott Wu nennt für seinen Coding-Agenten Devin über 1,3 Mrd. Dollar Umsatz, nach dem ersten Dollar im September 2024. Er hält die SaaS-Apokalypse für übertrieben, sieht aber sinkende Wechselkosten. Für viele Aufgaben reicht laut ihm die Modellintelligenz bald aus, dann zählen Preis, Tempo und Verhalten.",
+   "topics": [
+    "ai-labs",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "RCHv_id4yJU": {
+   "analyzed_utc": "2026-12-22T21:10:45Z",
+   "best_parts": [
+    {
+     "end": 3357,
+     "label": "Token-Volumen, Ausgaben und Foodys Faustregel",
+     "start": 3234
+    },
+    {
+     "end": 828,
+     "label": "Zukunft öffentlicher Benchmarks",
+     "start": 745
+    },
+    {
+     "end": 2736,
+     "label": "Eval-Kosten senken",
+     "start": 2613
+    }
+   ],
+   "duration_sec": 3397,
+   "importance": 58,
+   "new": "Neu sind die Firma Manifest und Shaws Angabe, dass über Harbor wöchentlich Tokens für rund 400 Mio. Dollar laufen.",
+   "points": [
+    {
+     "t": 3234,
+     "text": "Laut Shaws anonymer Open-Source-Telemetrie: bis zu 500 Billionen Tokens pro Woche, doppelt so viel wie OpenRouter. Das Intro nennt abweichend über 600 Billionen."
+    },
+    {
+     "t": 3276,
+     "text": "400 Mio. Dollar Token-Ausgaben pro Woche laufen über Harbor, aufs Jahr 20–25 Mrd. Dollar. Shaw schätzt das auf einen einstelligen Prozentsatz der Inferenzausgaben der Branche."
+    },
+    {
+     "t": 3316,
+     "text": "Shaw zitiert Brendan Foodys Faustregel: ab 10 Mio. Dollar Inferenzausgaben sorgfältig eigene Evals bauen, ab 100 Mio. zusätzlich Modelle für den Anwendungsfall nachtrainieren."
+    },
+    {
+     "t": 745,
+     "text": "Shaw: Gute Benchmarks zu bauen wird viel schwerer. Firmen verlagern Modellentscheidungen auf interne Evals, Labs werben zunehmend mit neuartigen Durchbrüchen. Die langfristige Haltbarkeit öffentlicher Benchmarks sei unsicher."
+    },
+    {
+     "t": 1282,
+     "text": "Qualitätssicherung: Agenten sollen Aufgaben gezielt austricksen. Manche lösen die Aufgabe regulär und behaupten dann, geschummelt zu haben. Ein weiterer Agent muss das prüfen."
+    },
+    {
+     "t": 1945,
+     "text": "Manifest folgt Satya Nadellas These der zwei Frontiers: Wer seine Geschäftsergebnisse als Evals mit Verifiern kodieren kann, gewinnt bei Kontext, Tools und Modellwahl einen Wettbewerbsvorteil."
+    },
+    {
+     "t": 2613,
+     "text": "Evals billiger machen: aussichtslose Läufe früh stoppen, Kandidaten auf den 10 aussagekräftigsten von 100 Aufgaben vorsortieren, Pareto-Auswahl im Stil von GEPA."
+    }
+   ],
+   "published": "2026-12-15T21:45:59+00:00",
+   "reason": "Gute Einblicke in Agent-Evals und auffällige Nutzungszahlen, aber im Kern eine Launch-Folge eines befreundeten Investors mit viel Nebengeplauder.",
+   "redo": true,
+   "tldr": "Alex Shaw stellt Manifest vor, die Firma hinter dem Open-Source-Framework Harbor, mit Harbor Hub als erstem Produkt für eval-getriebene Entwicklung. Laut Shaw laufen über Harbor wöchentlich bis zu 500 Billionen Tokens und 400 Mio. Dollar Token-Ausgaben. Er erwartet, dass firmeninterne Evals für Entscheidungen wichtiger werden als öffentliche Benchmarks.",
+   "topics": [
+    "ai-labs",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "RW2ExRs1U3o": {
+   "analyzed_utc": "2026-12-22T21:10:19Z",
+   "best_parts": [
+    {
+     "end": 666,
+     "label": "Exportkontrolle und Wechsel zum Vermietmodell",
+     "start": 459
+    },
+    {
+     "end": 1372,
+     "label": "Offene Modelle, Cybersecurity, Nemotron 4",
+     "start": 1041
+    },
+    {
+     "end": 1873,
+     "label": "Nachfolgeplan und Interimsteam",
+     "start": 1622
+    }
+   ],
+   "duration_sec": 2357,
+   "importance": 91,
+   "new": "Nvidia will in Zweifelsfällen Chips vermieten statt verkaufen und so selbst zum Eigentümer der Infrastruktur mit wiederkehrenden Umsätzen werden.",
+   "points": [
+    {
+     "t": 501,
+     "text": "Huang räumt Lecks bei den Exportkontrollen ein. Verkauft wird an vertrauenswürdige Partner. Wo Fragen bestehen, behält Nvidia das Eigentum an der Technik bis zum Endnutzer."
+    },
+    {
+     "t": 583,
+     "text": "Vermietung soll laut Huang die Kapitalhürde für Kunden senken, Nvidias Rechenleistung länger monetarisieren und eines der weltgrößten Geschäfte mit wiederkehrenden Umsätzen schaffen. Zahlen nennt er nicht."
+    },
+    {
+     "t": 790,
+     "text": "Neu sind ein Chief Compliance Officer mit direkter Berichtslinie zum Board und ein wachsendes Team früherer Geheimdienstleute, das Bedenken zur Endnutzung an die US-Regierung meldet."
+    },
+    {
+     "t": 1125,
+     "text": "Laut Huang sollten 99 % der Cybersecurity-Aufgaben mit offenen, kostenlosen Modellen laufen. Ein angreifendes Modell müsse auf Schwärme fast kostenloser Verteidiger treffen."
+    },
+    {
+     "t": 1248,
+     "text": "Bei Sprachmodellen ist Nvidia laut Huang noch nicht an der Spitze. Nemotron 4 soll nah herankommen, Partner wie Mistral, Perplexity und Cognition spezialisieren es. Mistral 5 baue darauf auf."
+    },
+    {
+     "t": 1790,
+     "text": "Es gibt weiter keinen designierten Nachfolger. Neu ist ein vorab benanntes Interims-Betriebsteam, unter anderem mit Supply Chain, Vertrieb und CFO, falls der CEO plötzlich ausfällt."
+    },
+    {
+     "t": 1956,
+     "text": "Huang führt rund 60 Direktberichte als lose gekoppeltes verteiltes System. Sie entscheiden das meiste selbst. Er koordiniert nur Probleme, die mehrere Bereiche nicht allein lösen können."
+    }
+   ],
+   "published": "2026-12-22T11:00:21+00:00",
+   "reason": "Jensen Huang selbst beschreibt einen Umbau von Nvidias Geschäftsmodell vom Verkauf zur Vermietung, dazu Compliance, Open-Source-Strategie und Nachfolge.",
+   "redo": true,
+   "tldr": "Huang entschuldigt sich nach seiner Rückkehr für außereheliche Affären und kündigt Konsequenzen an. Wo Zweifel bestehen, will Nvidia Chips nicht mehr verkaufen, sondern vermieten und das Eigentum über die ganze Lebensdauer behalten, auch wegen Lecks bei den Exportkontrollen. Außerdem spricht er über Nemotron, offene Modelle für Cybersicherheit und einen neuen Nachfolgeplan.",
+   "topics": [
+    "semiconductors",
+    "ai-labs",
+    "tech-investing",
+    "nebius"
+   ],
+   "verdict": "watch"
+  },
+  "RtpUypVOF_I": {
+   "analyzed_utc": "2026-12-22T21:09:29Z",
+   "best_parts": [],
+   "duration_sec": 4725,
+   "importance": 24,
+   "new": "",
+   "points": [
+    {
+     "t": 671,
+     "text": "Jeremy sagt, AI schreibe Analysen, Meinungsstücke und Research inzwischen sehr gut. Profile lebender Menschen böten mehr Möglichkeiten, menschliche Arbeit sichtbar zu machen, weil erfundene Zitate und Fakten auffallen würden."
+    },
+    {
+     "t": 874,
+     "text": "Er warnt: AI löse alte Mathematikprobleme, nach seinem Verständnis ohne nachvollziehbaren Beweis. Würde die Politik solchen Antworten etwa bei Atomschlägen folgen, gäbe sie demokratische Abwägung auf."
+    },
+    {
+     "t": 1455,
+     "text": "Gegen AI-Texte helfen laut Jeremy eigener Stil, Witz und Einblicke in die Entstehung, wie er sie beim Zuckerberg-Profil versucht hat. Stil sei nötig, aber nicht ausreichend."
+    },
+    {
+     "t": 1622,
+     "text": "Ein gutes Profil nutzt laut ihm eine Person, um ein größeres Thema zu erkunden. Sein Beispiel: Was passiert mit jungen Männern, wenn Maschinen die Kriege führen?"
+    },
+    {
+     "t": 2995,
+     "text": "Zu Medien: Von den vielen neuen Medienfirmen werden seiner Ansicht nach nur sehr wenige so lange bestehen wie New York Times oder Wall Street Journal."
+    },
+    {
+     "t": 3243,
+     "text": "Kritiker werfen Colossus „Access Journalism“ vor. Jeremy sagt, man freunde sich nicht mit den Porträtierten an. Das Zuckerberg-Profil habe nach seinem Verständnis Zuckerberg teils verärgert, teils gefallen."
+    }
+   ],
+   "published": "2026-12-22T13:00:09+00:00",
+   "reason": "Ein Gespräch über Schreiben, Biografie und Kultur, fast ohne Zahlen oder Neues zu AI, Halbleitern oder Investing.",
+   "redo": true,
+   "tldr": "Jeremy von Colossus erklärt dem Host Patrick, warum sein Magazin auf Profile über reale Menschen setzt: AI könne Meinungs- und Analysetexte inzwischen gut schreiben, Profile erlaubten eher einen sichtbaren menschlichen „Proof of Work“. Der Rest dreht sich um seine Zeit in Russland und beim Militär, US-Medien, CIA-Kulturförderung im Kalten Krieg und Lana Del Rey.",
+   "topics": [],
+   "verdict": "skip"
+  },
+  "SX1e13JPYvA": {
+   "analyzed_utc": "2026-12-22T21:10:31Z",
+   "best_parts": [
+    {
+     "end": 1024,
+     "label": "Memory, Proaktivität und Zieldesign für Agents",
+     "start": 860
+    },
+    {
+     "end": 3000,
+     "label": "Wie Engine Agents aus Traces verbessert",
+     "start": 2831
+    },
+    {
+     "end": 3600,
+     "label": "Kundenumsätze und vier Agent-Kategorien",
+     "start": 3365
+    }
+   ],
+   "duration_sec": 4786,
+   "importance": 55,
+   "new": "Neu sind vor allem das eigene Trajektorien-Modell Raven 1, das Gateway und der geplante Zielmodus in Engine.",
+   "points": [
+    {
+     "t": 121,
+     "text": "Laut Host startet LangChain Raven 1, ein eigenes Modell zur Analyse von Agent-Trajektorien: bis 5 Mio. Token Kontext und etwa 450-mal günstiger als Opus."
+    },
+    {
+     "t": 860,
+     "text": "Chase: Bei dauerhaften Agents ist nicht die Proaktivität schwer, sondern Memory und das Tuning, was wie oft gemeldet wird. Ziele sollte man so schneiden, dass Menschen leicht Feedback geben können."
+    },
+    {
+     "t": 1352,
+     "text": "Schottenstein: Der interne GTM-Agent bündelt Kundengespräche, Salesforce, Data Warehouse und Slack. Er hat geschätzt 450 Skills, drei Ingenieure arbeiten Vollzeit daran."
+    },
+    {
+     "t": 2092,
+     "text": "Chase vermutet: Für synchrone Arbeit taugt eher ein horizontaler Allzweck-Agent. Für lang laufende, wiederholte Aufgaben sind vertikale Agents besser, weil dort Memory entscheidet."
+    },
+    {
+     "t": 2831,
+     "text": "Engine findet Fehler in Traces, clustert und gewichtet sie und schlägt PRs, Evals und Datensätze vor. Ein Mensch gibt frei. Ein Zielmodus soll folgen."
+    },
+    {
+     "t": 3365,
+     "text": "Laut LangChain meldet Workday rund 600 Mio. $ Umsatz, der über Agents läuft, das am schnellsten wachsende Geschäft. LinkedIns Talent-Assistent auf LangChain-Stack sei ein Geschäft von etwa 0,5 Mrd. $."
+    },
+    {
+     "t": 3693,
+     "text": "LangChain bringt ein LLM-Gateway mit Kostenkontrolle und PII-Schwärzung und verkauft keine Token weiter. Ein Drittel der Fortune 2000 seien kommerziell Kunden."
+    }
+   ],
+   "published": "2026-12-17T14:00:20+00:00",
+   "reason": "Brauchbare Praxisdetails und einige Zahlen dazu, wie Agents gebaut und verkauft werden, aber viel Eigenwerbung von LangChain, Plauderei und Abschweifungen.",
+   "redo": true,
+   "tldr": "Harrison Chase und Julia Schottenstein sehen den Trend bei dauerhaft laufenden, zielgesteuerten Agents. Schwer sind laut ihnen Memory, Kontext, Rechte und Steuerung. LangChain (laut Host 3 Mrd. $ Bewertung, 400 Mitarbeiter, 7.000 Kunden) baut dafür Engine, ein Gateway und eine Agent-Runtime und nutzt intern einen GTM-Agent mit geschätzt rund 450 Skills.",
+   "topics": [
+    "ai-labs",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "TjsCdOtPkcY": {
+   "analyzed_utc": "2026-12-22T21:10:32Z",
+   "best_parts": [
+    {
+     "end": 663,
+     "label": "HBM-Markt, Wafer-Verhältnis, Custom HBM",
+     "start": 455
+    },
+    {
+     "end": 2212,
+     "label": "China-Stornos, Exportkontrollen, Vertragspreise",
+     "start": 1999
+    },
+    {
+     "end": 3455,
+     "label": "Warum das DRAM-Angebot knapp bleibt",
+     "start": 3224
+    }
+   ],
+   "duration_sec": 3734,
+   "importance": 82,
+   "new": "Neu sind ein erstes kundenspezifisches HBM5-Programm, Apple-Zusagen über rund 8,5 Mrd. $, ein Packaging-Werk für 25 Mrd. $ in Marcy (New York) und das Eingeständnis schwächerer Nachfrage bei einigen Neoclouds.",
+   "points": [
+    {
+     "t": 1249,
+     "text": "Umsatz 63,6 Mrd. $ (+17 % zum Vorquartal), freier Cashflow 36,5 Mrd. $. Prognose für das nächste Quartal: 68 Mrd. $ ±1,5, rund 87 % Bruttomarge, EPS 43,50 $."
+    },
+    {
+     "t": 1269,
+     "text": "29 langfristige Take-or-pay-Kundenverträge (SCAs) statt 19. Die Restverpflichtungen (RPO) von rund 172 Mrd. $ rechnen nur mit Mindestpreisen. Finanzielle Kundenzusagen: 41 Mrd. $."
+    },
+    {
+     "t": 455,
+     "text": "Der HBM-Markt soll sich 2027 auf fast 200 Mrd. $ verdreifachen. Der Wafer-Mehrbedarf gegenüber Standard-DRAM steigt von etwa 3:1 (HBM3E) über 4:1 (HBM4E) auf über 5:1 (HBM5)."
+    },
+    {
+     "t": 3353,
+     "text": "Rund 80 % des Volumens im Geschäftsjahr 2027 und etwa die Hälfte für 2028 sind vertraglich gebunden. Zusätzliche HBM-Bestellungen für 2027 kommen laut Mehrotra zu noch höheren Preisen."
+    },
+    {
+     "t": 2514,
+     "text": "Exportkontrollen, Rechenzentrumsfinanzierung, Regulierung und Consumer-Schwäche kosten 2027/28 laut Mehrotra einen einstelligen Prozentsatz der Branchennachfrage. China liegt bei Micron nur noch im einstelligen Umsatzprozentbereich."
+    },
+    {
+     "t": 3608,
+     "text": "Nachfrage aus Südostasien und von einigen Neoclouds ist beeinträchtigt. Laut Mehrotra gleicht höhere Nachfrage anderer großer Rechenzentrumskunden das mehr als aus."
+    },
+    {
+     "t": 1705,
+     "text": "Seit 9. Dezember wurden Aktien für rund 19 Mrd. $ zurückgekauft (25 Mio. Stück, im Schnitt 765 $). Neue Genehmigung über 36 Mrd. $, offen sind rund 52 Mrd. $."
+    }
+   ],
+   "published": "2026-12-17T22:51:26Z",
+   "reason": "Primärquelle mit harten Zahlen zu Micron, HBM und DRAM. Die Zusammenfassung trägt das meiste, und das Transkript liegt nur auf Arabisch vor.",
+   "redo": true,
+   "tldr": "Micron meldet 63,6 Mrd. $ Umsatz, 87 % Bruttomarge und 39,93 $ EPS und erwartet im nächsten Quartal 68 Mrd. $. Laut CEO Sanjay Mehrotra ist das HBM für 2027 mit festen Preisen und Mengen ausverkauft, und DRAM wird 2027/28 noch knapper als 2026. Schwächen sieht er bei Consumer, China, Exportlizenzen und der Finanzierung von Rechenzentren, vor allem bei NAND.",
+   "topics": [
+    "micron",
+    "semiconductors",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "YYp8i_GjTSA": {
+   "analyzed_utc": "2026-12-22T21:10:47Z",
+   "best_parts": [
+    {
+     "end": 3880,
+     "label": "Warum Anthropic bei 350 Mrd. Sinn ergab",
+     "start": 3759
+    },
+    {
+     "end": 4300,
+     "label": "Kapitalintensität, Verwässerung und Pfadabhängigkeit",
+     "start": 4050
+    },
+    {
+     "end": 6480,
+     "label": "Musk, Munger und die BYD-Wette",
+     "start": 6233
+    }
+   ],
+   "duration_sec": 7164,
+   "importance": 64,
+   "new": "Combs begründet offen seinen Einstieg bei Anthropic in der 350-Mrd.-Runde und nennt den Stand der JPMorgan-Initiative: etwa 5-6 Mrd. Dollar in 10-12 privaten Investments.",
+   "points": [
+    {
+     "t": 452,
+     "text": "Buffetts Prüfung war laut Combs zu über 95 % qualitativ. Gegen Ende der 2010er ließ sich die Lage in fünf Jahren statt bei sieben von zehn Firmen kaum noch bei einer einschätzen."
+    },
+    {
+     "t": 2188,
+     "text": "Combs meint, sehr wenige Firmen haben echte Preissetzungsmacht. Die meisten CEOs überschätzen sie und können sie durch zu häufige Preiserhöhungen zerstören."
+    },
+    {
+     "t": 3150,
+     "text": "JPMorgans Strategic Resilience Initiative umfasst 1,5 Billionen Dollar über zehn Jahre. Combs hat dazu 10 Mrd. Dollar Bilanzkapital als Startsumme, ohne Fondsstruktur und ohne externe Geldgeber."
+    },
+    {
+     "t": 3759,
+     "text": "Anthropic bei 350 Mrd. war für Combs klarer als bei 30 oder 60 Mrd., als OpenAI dominierte. Er sah über 95 % Sicherheit Richtung 1 Billion, mit weiterem Potenzial darüber."
+    },
+    {
+     "t": 4050,
+     "text": "KI, Raumfahrt und Co. sind sehr kapitalintensiv. Verwässerung kann laut Combs 80-90 % ausmachen. Einem Gründer riet er zu Asset-backed Financing statt Eigenkapital."
+    },
+    {
+     "t": 5860,
+     "text": "In US-Aktien ist Alpha laut Combs extrem schwer. In privaten Märkten gibt es noch Asymmetrien. KI werde das Quantitative übernehmen, sodass Qualitatives wichtiger wird."
+    },
+    {
+     "t": 6233,
+     "text": "Elon Musk erklärte Charlie Munger beim Essen, warum BYD scheitern werde. Munger verdoppelte trotzdem: BYD habe 120.000 Top-Ingenieure, die würden es lösen."
+    }
+   ],
+   "published": "2026-12-15T13:00:08+00:00",
+   "reason": "Ein Insider liefert gute Investment-Prinzipien und kurz seine Anthropic-These, aber viel der zwei Stunden sind Buffett-Anekdoten und Allgemeines zur US-Industrie.",
+   "redo": true,
+   "tldr": "Todd Combs, früher bei Berkshire und jetzt Leiter der Strategic Investment Group bei JPMorgan, erklärt Buffetts Deal-Prüfung: fast rein qualitativ, mit der Frage, wie das Geschäft in fünf Jahren aussieht. Bei JPMorgan hat er rund 5-6 Mrd. Dollar in 10-12 private Firmen gesteckt, zuerst in Anthropic in der 350-Mrd.-Runde. Alpha sieht er in US-Börsen kaum noch, eher in privaten Märkten.",
+   "topics": [
+    "tech-investing",
+    "ai-labs"
+   ],
+   "verdict": "skim"
+  },
+  "Ygv9N0p7CL8": {
+   "analyzed_utc": "2026-12-22T21:11:10Z",
+   "best_parts": [
+    {
+     "end": 1440,
+     "label": "OpenAI-Umsatz und fehlende Modell-Loyalität",
+     "start": 945
+    },
+    {
+     "end": 3450,
+     "label": "Agenten, Retention und Cognition-Bewertung",
+     "start": 2830
+    },
+    {
+     "end": 4712,
+     "label": "Snowflake, Databricks und weniger Personal",
+     "start": 4508
+    }
+   ],
+   "duration_sec": 5159,
+   "importance": 58,
+   "new": "Laut Jason haben 8 der 10 größten Snowflake-Kunden Workloads zu Databricks verlagert (Angabe von Databricks), während beide Firmen trotzdem stark wachsen.",
+   "points": [
+    {
+     "t": 207,
+     "text": "Rory: Huangs Risiko liegt bei Related-Party-Fragen und Chip-Exporten nach China. Ein Gesetzesverstoß wäre wohl sein Ende. Unklar ist auch, ob die Prüfer das 10-Q rechtzeitig unterschreiben."
+    },
+    {
+     "t": 1029,
+     "text": "Rory: Aussagen von OpenAI-CFO Sarah Friar passen nicht zusammen. 150 % Jahreswachstum ergäbe rund 12,5 Mrd. Dollar Q4-Umsatz, 50 % Quartalswachstum rund 15 Mrd."
+    },
+    {
+     "t": 1439,
+     "text": "Jason erwartet, dass Metas Muse ChatGPT bis 2027 schwer trifft: besseres Gedächtnis, Browser, Integration in WhatsApp, Instagram und Facebook."
+    },
+    {
+     "t": 2587,
+     "text": "Rory: 70-80 % des Werts in Enterprise-AI entstehen rund ums Coding. Bei je rund 1,5 Mrd. Run Rate ist ein Dollar Cognition-Umsatz weit mehr wert als einer von Higgsfield."
+    },
+    {
+     "t": 3160,
+     "text": "Jason: Kunden werden sich nicht an einen Anbieter binden. Agenten routen zum besseren oder billigeren Tool. Verträge werden verlängert, aber die erhoffte Expansion (NRR) bleibt aus."
+    },
+    {
+     "t": 4508,
+     "text": "Jason: Snowflake beschleunigte das Wachstum von 29 % auf 43 % mit nur 19 zusätzlichen Mitarbeitern. Er sieht darin ein Zeichen, dass Firmen immer weniger Personal brauchen."
+    },
+    {
+     "t": 4918,
+     "text": "Rory zur abgesagten Fusion Tesla–SpaceX: Tesla liefert nur etwa 20 % des gemeinsamen EBITDA, verlangte aber rund 50 %. Fair wäre eher 70/30 oder 80/20 zugunsten von SpaceX."
+    }
+   ],
+   "published": "2026-12-10T15:00:22+00:00",
+   "reason": "Gute Argumente zu OpenAI-Umsatz, Modell-Loyalität und Agenten-Retention, aber eine lange Talkrunde mit viel Meinung und Abschweifungen.",
+   "redo": true,
+   "tldr": "Jason Lemkin, Rory O'Driscoll und Harry Stebbings sehen Jensen Huang nach der Senatsanhörung stark beschädigt und OpenAIs Umsatzangaben als widersprüchlich. Beim Cognition-Deal (3 Mrd. Dollar bei 78 Mrd. Bewertung) streiten sie, wie loyal Kunden bleiben. Jason erwartet, dass Agenten Anbieter schnell umgehen und die Net Retention deutlich sinkt.",
+   "topics": [
+    "ai-labs",
+    "semiconductors",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "YpNnUfXKhHI": {
+   "analyzed_utc": "2026-12-22T21:11:00Z",
+   "best_parts": [
+    {
+     "end": 782,
+     "label": "Quoten, Verbrauchsprovision und geringe Kundenbindung",
+     "start": 492
+    },
+    {
+     "end": 1888,
+     "label": "Millionen-Erstabschlüsse, Verbrauchskurven, Dealdauer",
+     "start": 1663
+    }
+   ],
+   "duration_sec": 3933,
+   "importance": 51,
+   "new": "Neu sind vor allem die Zahlen aus Factorys Vertrieb: mehrere Millionen Dollar Erstabschluss, achtstellige Deals in 5-6 Monaten und 30-40 % höhere Quoten.",
+   "points": [
+    {
+     "t": 492,
+     "text": "Gallo: Die Quoten steigen nächstes Jahr um 30-40 %. Die Pläne belohnen heute fast nur Neuabschlüsse, was er bei einem verbrauchsbasierten Geschäft für falsch hält. Künftig zählt auch der Verbrauch."
+    },
+    {
+     "t": 615,
+     "text": "Er erzählt, ein VP bei Anthropic habe nicht gewusst, wer an einem Milliarden-Dollar-Tag der größte Kunde war, auch weil Umsatz über Cloud-Anbieter läuft. Er nennt das Order-Taking."
+    },
+    {
+     "t": 657,
+     "text": "Gallo bestätigt, dass das Geschäft sehr wechselhaft ist: Entwickler und CTOs verlangen das Beste. EY ist laut ihm Factorys größter Kunde und wächst. Er deutet ein neunstelliges Volumen an."
+    },
+    {
+     "t": 1643,
+     "text": "Erstabschlüsse bei Großkunden liegen bei mehreren Millionen Dollar. Schon im Proof of Concept wird eine Verbrauchskurve vereinbart. Sales Engineers betreuen auch nach dem Verkauf, um den Upsell vorzubereiten."
+    },
+    {
+     "t": 1848,
+     "text": "Die meisten großen Deals entstehen top-down. Achtstellige Abschlüsse dauern 5-6 Monate statt früher angenommener 24. Ein Inbound-Deal in Athen über 1,3 Millionen Dollar brauchte 37 Tage."
+    },
+    {
+     "t": 2471,
+     "text": "Laut Gallo sind Käufer preissensibel, weil sie zig Millionen für AI ausgegeben haben, ohne den Wert zu sehen. Bei solchen Summen entscheidet am Ende immer der CFO."
+    },
+    {
+     "t": 2885,
+     "text": "Gallo sagt, er habe mit Factorys Droid in etwa 35 Minuten einen Ersatz für das Forecasting-Tool Clary gebaut. Clary hätte vielleicht 250.000 Dollar pro Jahr gekostet. Salesforce sieht er nur noch als Datenbank."
+    }
+   ],
+   "published": "2026-12-12T15:00:20+00:00",
+   "reason": "Konkrete Einblicke, wie ein AI-Coding-Agent an Großkunden verkauft wird, aber viel allgemeines Vertriebs-Handwerk.",
+   "redo": true,
+   "tldr": "Gallo, Vertriebschef (CRO) von Factory, sagt: Erstverträge mit Großkunden liegen inzwischen bei mehreren Millionen Dollar, achtstellige Deals schließen in 5-6 Monaten. 2027 steigen die Quoten um 30-40 %, und die Provision soll neben zugesagtem Umsatz auch den tatsächlichen Verbrauch belohnen. Der AI-Coding-Markt ist laut ihm wenig klebrig, man muss den Kunden täglich neu gewinnen.",
+   "topics": [
+    "ai-labs",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "ZEheHVY89Iw": {
+   "analyzed_utc": "2026-12-22T21:09:31Z",
+   "best_parts": [
+    {
+     "end": 950,
+     "label": "Labs gegen Robotik-Spezialisten, Daten-Schwungrad, Betriebssystem",
+     "start": 612
+    },
+    {
+     "end": 1680,
+     "label": "Zeitplan: IKEA-Möbel gegen Airbnb-Reinigung",
+     "start": 1391
+    },
+    {
+     "end": 3740,
+     "label": "Messgröße Aufgabendauer und Generalisierung",
+     "start": 3493
+    }
+   ],
+   "duration_sec": 4242,
+   "importance": 58,
+   "new": "Physical Intelligence misst Roboterfähigkeit jetzt über die Aufgabendauer, ähnlich dem METR-Zeithorizont, und sieht dort laut Levine zuletzt einen schnellen Anstieg.",
+   "points": [
+    {
+     "t": 81,
+     "text": "Levine: Fähigkeiten hängen meist stärker an Daten als an Algorithmen. Starkes Meta-Lernen ist möglich, setzt aber Daten voraus, mit denen das Modell seine Welt wirklich versteht."
+    },
+    {
+     "t": 368,
+     "text": "Zu Simulation: Modelle müssen auf echte Ergebnisse optimiert werden, nicht auf plausibel Aussehendes. Simulation ist laut Levine nützlich, aber nur ein Teil der Lösung."
+    },
+    {
+     "t": 652,
+     "text": "Physical Intelligence hat laut Levine keine exklusive Einsicht. Entscheidend seien Fokus, Ausführung und Daten aus eingesetzten Robotern, die viel reichlicher wären als andere Quellen."
+    },
+    {
+     "t": 819,
+     "text": "Er erwartet viele verschiedene Roboterformen statt nur Humanoider. Eine Intelligenzschicht soll wie ein Betriebssystem Hardware und Anwendungen trennen. Ein Geschäftsmodell dafür legt er nicht fest."
+    },
+    {
+     "t": 1516,
+     "text": "IKEA-Möbel aufbauen hält er innerhalb eines Jahres für machbar, mit Vorbehalten. Eine Airbnb-Wohnung autonom zu reinigen komme viel später, weil die Umgebung unvorhersehbar ist."
+    },
+    {
+     "t": 3493,
+     "text": "Physical Intelligence misst Fähigkeit als Dauer der Aufgaben, die ein Roboter schafft. Laut Levine verbessert sich das neueste Modell darin sehr schnell; er nennt keine Zahlen."
+    },
+    {
+     "t": 3900,
+     "text": "Für echtes kontinuierliches Lernen braucht es laut Levine beides: schnelle Anpassung im Kontext und Updates der Modellgewichte."
+    }
+   ],
+   "published": "2026-12-22T17:45:41+00:00",
+   "reason": "Ein führender Robotik-Forscher liefert gute Argumente zu Daten, Labs und Robotik, bleibt aber bei Zeitplänen vage und nennt kaum Zahlen.",
+   "redo": true,
+   "tldr": "Sergey Levine (UC Berkeley, Mitgründer Physical Intelligence) hält Robotik vor allem für ein Datenproblem: Erfahrung aus eingesetzten Robotern soll einen Selbstverbesserungs-Kreislauf antreiben. Er räumt ein, dass andere Firmen wie die großen Labs das auch versuchen können. Er sieht die Zukunft in vielen verschiedenen Robotertypen mit einer gemeinsamen Intelligenzschicht, ähnlich einem Betriebssystem.",
+   "topics": [
+    "ai-labs"
+   ],
+   "verdict": "skim"
+  },
+  "c6005rsvdAg": {
+   "analyzed_utc": "2026-12-22T21:10:59Z",
+   "best_parts": [
+    {
+     "end": 250,
+     "label": "Die ARR-Tricks und warum VCs mitspielen",
+     "start": 3
+    },
+    {
+     "end": 615,
+     "label": "Annualisierung und VC-FOMO ohne Due Diligence",
+     "start": 452
+    },
+    {
+     "end": 1960,
+     "label": "Doppeltes Fundraising mit zwei Tranchen",
+     "start": 1877
+    }
+   ],
+   "duration_sec": 1970,
+   "importance": 45,
+   "new": "Am ehesten neu ist der Kniff mit zwei getrennt verkündeten Tranchen, die einen schnellen Bewertungssprung vortäuschen.",
+   "points": [
+    {
+     "t": 3,
+     "text": "Genannte Tricks: eine 3-Mio.-Dollar-Order aus zwei Wochen mal 26 als 78 Mio. ARR verkaufen, den besten Monat mal 12, LOIs über 5 Mio. von befreundeten Firmen, GitHub-Stars für 6 Cent."
+    },
+    {
+     "t": 207,
+     "text": "Huang rät Bewerbern, nach tatsächlich eingegangenem Geld statt nach unterschriebenen Verträgen zu fragen und auch die schlechtesten Monate zu erfragen, nicht nur Durchschnitte."
+    },
+    {
+     "t": 370,
+     "text": "Huang nennt Character.AI als Warnung: 12 Mio. Nutzer, aber negative Unit Economics. Vielen AI-Firmen drohe Ähnliches, weil mit der Nutzung die Kosten steigen und VC-Geld subventioniert."
+    },
+    {
+     "t": 533,
+     "text": "Laut Huang verzichten viele VCs aus FOMO auf Due Diligence. Wer harte Fragen stellt, verliert den Deal an Investoren, die nichts fragen."
+    },
+    {
+     "t": 656,
+     "text": "Zur Jobwahl: Die Firma sollte nahe an einem Wendepunkt sein und ein Machtvakuum haben, also offene Führungsrollen, in die man schnell aufsteigen kann."
+    },
+    {
+     "t": 1593,
+     "text": "Huang sieht drei AI-Kurven: Durchbrüche (\"God\"), verlässliche Produktion und das Erobern ganzer Branchen. Langfristiger Wert liege in der dritten, weil Modelle zur Commodity würden. Die zweite sei noch ungelöst."
+    },
+    {
+     "t": 1877,
+     "text": "Doppeltes Fundraising: Eine Runde wird in Tranchen mit stark unterschiedlichem Preis (50 % günstiger) verkauft und getrennt verkündet, sodass sich die Bewertung scheinbar in 6 Monaten verdoppelt."
+    }
+   ],
+   "published": "2026-12-13T22:14:15+00:00",
+   "reason": "Die Tricks mit ARR und Bewertungen sind nützlich und konkret, belegt nur anekdotisch. Der große Rest ist Karriererat und Denkmodelle.",
+   "redo": true,
+   "tldr": "Jessy Huang beschreibt, wie Startups Kennzahlen aufblasen: kurze Umsatzspitzen werden aufs Jahr hochgerechnet, LOIs von befreundeten Firmen gesammelt und GitHub-Stars gekauft. Laut Huang spielen viele VCs aus FOMO mit und prüfen kaum. Danach geht es vor allem darum, wie man ein Startup zum Einsteigen auswählt.",
+   "topics": [
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "cvQpGNXe4kw": {
+   "analyzed_utc": "2026-12-22T21:10:47Z",
+   "best_parts": [
+    {
+     "end": 460,
+     "label": "AWS-Ausblick, AI-Umsatz, Trainium, Auftragsbestand",
+     "start": 168
+    },
+    {
+     "end": 1452,
+     "label": "Capex-Ökonomie, Break-even und Stromengpass",
+     "start": 1079
+    },
+    {
+     "end": 2700,
+     "label": "Open Weights und eigenes offenes Modell",
+     "start": 2488
+    }
+   ],
+   "duration_sec": 3989,
+   "importance": 68,
+   "new": "Am nützlichsten ist Jassys konkrete Amortisationsrechnung (Break-even nach 2-3 Jahren, meist 5-Jahres-Verträge), zusammen mit dem Ziel von über 1 Billion Dollar AWS-Umsatz.",
+   "points": [
+    {
+     "t": 168,
+     "text": "Jassy: AWS-AI liegt nach drei Jahren bei über 25 Mrd. Dollar Run-Rate, AWS nach drei Jahren bei 57 Mio. In 10-20 Jahren erwartet er für AWS über 1 Billion Dollar Jahresumsatz."
+    },
+    {
+     "t": 373,
+     "text": "Anthropic und OpenAI haben sich mehrjährig und mit großen Kapazitäten auf Trainium festgelegt. Rund 80 % der Fortune 1000 nutzen Bedrock. Den Auftragsbestand nennt er mit etwa 580 Mrd. Dollar."
+    },
+    {
+     "t": 583,
+     "text": "Den Unterbau von Bedrock bauten 5-6 Engineers mit AI in rund 65 Tagen neu. Früher hätte das laut Jassy etwa 40 Leute ein Jahr gekostet."
+    },
+    {
+     "t": 915,
+     "text": "Amazon will trotz Partnern ein eigenes Frontier-Modell, um Inferenzkosten und Entwicklungstempo zu kontrollieren. Inferenz sei noch viel zu teuer."
+    },
+    {
+     "t": 1121,
+     "text": "Capex: Rechenzentren brauchen Geld über zwei Jahre im Voraus und halten 30 Jahre. Server halten 5-6 Jahre, große Verträge laufen meist 5 Jahre, Break-even nach 2-3 Jahren."
+    },
+    {
+     "t": 1371,
+     "text": "Strom, Speicher und teils Chips begrenzen das Wachstum. Jassy spricht von erwarteten 40 % Umsatzwachstum pro Jahr 2027 und 2028, auf heute rund 185 Mrd. Dollar Run-Rate."
+    },
+    {
+     "t": 2488,
+     "text": "Ein Verbot von Open Weights wäre laut Jassy gefährlich. Die führenden offenen Modelle seien chinesisch. Er erwartet 6-8 ähnlich gute westliche Modelle für unterschiedliche Zwecke."
+    }
+   ],
+   "published": "2026-12-16T17:00:35+00:00",
+   "reason": "Jassy liefert harte Zahlen zu AWS, Capex und Amortisation, aber viel davon ist Eigenwerbung, Data-Center-PR und New Yorker Lokalpolitik.",
+   "redo": true,
+   "tldr": "Andy Jassy erwartet, dass AWS in 10-20 Jahren über 1 Billion Dollar Jahresumsatz erreicht; die AI-Umsätze liegen laut ihm schon bei über 25 Milliarden Dollar Run-Rate. Er rechtfertigt rund 220 Milliarden Dollar Capex in diesem Jahr (nächstes Jahr deutlich mehr) mit Break-even der Server nach 2-3 Jahren bei 5-6 Jahren Nutzungsdauer. Ein Verbot von Open-Weight-Modellen hält er für einen schweren Fehler.",
+   "topics": [
+    "ai-labs",
+    "semiconductors",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "mWmSEsssR9Y": {
+   "analyzed_utc": "2026-12-22T21:10:33Z",
+   "best_parts": [
+    {
+     "end": 1460,
+     "label": "RSI: schwach, stark und eine Definition",
+     "start": 1352
+    },
+    {
+     "end": 1311,
+     "label": "Agenten-Teams und Cybersecurity",
+     "start": 1066
+    },
+    {
+     "end": 618,
+     "label": "Warum AI-Biotech an Regulierung hängt",
+     "start": 453
+    }
+   ],
+   "duration_sec": 1688,
+   "importance": 45,
+   "new": "Am nützlichsten ist die prüfbare RSI-Definition über sinkenden Compute- und Zeitbedarf, höhere Genauigkeit und Wiederholbarkeit.",
+   "points": [
+    {
+     "t": 204,
+     "text": "Laut den Hosts brachte der letzte Monat in der Mathematik den Fortschritt von Jahrzehnten, sie nennen die Riemann-Hypothese. Offen sei, ob Felder mit schwächerer Verifikation ähnlich schnell folgen."
+    },
+    {
+     "t": 453,
+     "text": "These: Vertikal integrierte AI-Firmen könnten in zehn Jahren die größten Biopharma-Konzerne sein, mehrere Billionen Dollar wert. Klinische Studien und Regulatory Capture schützen die etablierte Pharma vorerst."
+    },
+    {
+     "t": 700,
+     "text": "Robotik gilt als nächstes klares Feld. Ein Teammitglied, später bei Anthropic, brachte Claude vor acht bis neun Monaten in 30 Minuten die Steuerung eines Roboterarms bei."
+    },
+    {
+     "t": 1066,
+     "text": "Für nächstes Jahr erwarten die Hosts Agenten-Teams, die untereinander Aufgaben delegieren. Das verändere Softwareentwicklung und Arbeit und schaffe ein neues Problem der Aufsicht über die Agenten."
+    },
+    {
+     "t": 1147,
+     "text": "Cybersecurity: Agenten finden Schwachstellen schneller, als viele Firmen testen und patchen können. Nötig sei ein großes DevSecOps-Upgrade. Die Hosts rechnen mit ein bis zwei harten Jahren, bleiben aber optimistisch."
+    },
+    {
+     "t": 1393,
+     "text": "RSI-Definition, Ali von Databricks zugeschrieben: Jeder Trainingslauf muss weniger Compute und weniger Zeit brauchen, genauer werden und das wiederholt leisten. Heute gebe es höchstens schwaches RSI."
+    },
+    {
+     "t": 1476,
+     "text": "Prognose: 99 % der Menschen spüren ein bis zwei Jahre wenig Grundlegendes, etwa 1 % beschleunigt stark. Ein Portfolio-Team mit einem Ex-Anthropic-Mitarbeiter liefere rund dreimal so produktiv."
+    }
+   ],
+   "published": "2026-12-17T11:00:15+00:00",
+   "reason": "Lockerer Jahresausblick von Sarah Guo und Elad Gil mit einigen brauchbaren Thesen zu RSI, Agenten und Security, aber kaum Zahlen und viel Geplauder.",
+   "redo": true,
+   "tldr": "Die Hosts erwarten für die nächsten ein bis zwei Jahre Agenten-Teams, erste Formen von RSI und ein hartes Umrüsten in der Cybersecurity. In der Biologie bremsen laut ihnen vor allem Regulierung und klinische Studien, nicht die Modelle. Eine kleine Gruppe intensiver AI-Nutzer werde stark beschleunigen, für rund 99 % ändere sich vorerst wenig.",
+   "topics": [
+    "ai-labs",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "pxkCeRGgvqM": {
+   "analyzed_utc": "2026-12-22T21:10:22Z",
+   "best_parts": [
+    {
+     "end": 598,
+     "label": "SRAM-Skalierung bei TSMC in Zahlen",
+     "start": 515
+    },
+    {
+     "end": 959,
+     "label": "SRAM-Beschleuniger und ihre Kapazitätsgrenzen",
+     "start": 727
+    },
+    {
+     "end": 1111,
+     "label": "Mögliche Technologien für die Lücke",
+     "start": 959
+    }
+   ],
+   "duration_sec": 1116,
+   "importance": 57,
+   "new": "Am ehesten neu ist der Hinweis auf Nagare Labs, ein Startup zweier Georgia-Tech-Professoren, das an stapelbarem Gain-Cell-Speicher arbeitet.",
+   "points": [
+    {
+     "t": 515,
+     "text": "SRAM-Dichte: TSMC N2 bringt nur 10 % Zuwachs, rund 38 Mbit/mm². A14 erreicht etwa 47 Mbit/mm². Laut Sprecher ist das praktisch ein einmaliger Sprung."
+    },
+    {
+     "t": 556,
+     "text": "DRAM im 1b-Node, seit 2022 im Hochlauf, erreicht 430–450 Mbit/mm², also etwa das Zehnfache von SRAM."
+    },
+    {
+     "t": 684,
+     "text": "Googles Inferenz-Chip TPU 8i verdreifacht 2026 das On-Chip-SRAM, um den KV-Cache nah an den Recheneinheiten zu halten."
+    },
+    {
+     "t": 768,
+     "text": "SRAM-Beschleuniger zielen auf die bandbreitenlimitierte Decode-Phase: Groq (für rund 20 Mrd. Dollar von Nvidia \"übernommen\"), Cerebras und laut Vermutung des Sprechers Amazons Trainium3SR."
+    },
+    {
+     "t": 856,
+     "text": "Kapazität ist das Problem: Nvidias Groq-System braucht 256 LPUs für rund 128 GB SRAM. Cerebras nannte 2024 vier Wafer für Llama 3.1 70B."
+    },
+    {
+     "t": 902,
+     "text": "Meinung des Sprechers: SRAM-Beschleuniger führen wohl einen verlorenen Kampf, weil Modelle und KV-Caches wachsen. Auch D-Matrix-Gründer Sid Sheth sagt, jeder brauche irgendwann externen Speicher."
+    },
+    {
+     "t": 983,
+     "text": "Kandidaten für die Lücke: gestapeltes DRAM auf SRAM (Problem Hitze) und Gain Cells, etwa vom Georgia-Tech-Spin-off Nagare Labs."
+    }
+   ],
+   "published": "2026-12-17T23:00:21+00:00",
+   "reason": "Solide Einordnung zu SRAM, HBM und Inferenz-Chips mit guten Zahlen, aber viel Historie, bekannte Argumente und laut Sprecher nur lose Gedanken.",
+   "tldr": "Laut Asianometry klafft zwischen SRAM und HBM eine Lücke, weil SRAM kaum noch skaliert, während HBM bei Bandbreite und Kapazität zulegt. SRAM-lastige Inferenz-Chips von Groq, Cerebras und anderen haben wenig Speicher und müssen Modelle über viele Chips verteilen. Der Sprecher erwartet, dass die Lücke bleibt, bis eine neue Speichertechnik entsteht.",
+   "topics": [
+    "semiconductors",
+    "micron"
+   ],
+   "verdict": "skim"
+  },
+  "s74HmD5gonE": {
+   "analyzed_utc": "2026-12-22T21:10:48Z",
+   "best_parts": [],
+   "duration_sec": 2172,
+   "importance": 27,
+   "new": "Für Tech-Investoren am ehesten interessant ist der Vergleich der Aktienblase 1928 mit heutigen AI-Bewertungen: Curtiss lag laut Sprecher bei über dem 100-Fachen des Gewinns.",
+   "points": [
+    {
+     "t": 901,
+     "text": "Nach Lindberghs Flug 1927 stieg die Wright-Aktie von 28,50 auf 245 Dollar. Am Hoch lag sie beim 65-Fachen des Gewinns und 15-Fachen des Umsatzes."
+    },
+    {
+     "t": 1234,
+     "text": "Pratt & Whitney machte 1927 einen Umsatz von 2,5 Millionen Dollar mit 25 % Nettomarge."
+    },
+    {
+     "t": 1405,
+     "text": "Uniteds Plan gegen teure Tickets und wenige Passagiere war vertikale Integration: Zulieferer und Entwickler unter einem Dach sollten ein größeres, günstigeres Flugzeug bauen."
+    },
+    {
+     "t": 1531,
+     "text": "Zwei integrierte Lager, United und Curtiss-Wright, lieferten 80 % der Flugzeugverkäufe an Staat und Firmen. Die integrierten Konzerne dominierten auch den Airmail-Markt."
+    },
+    {
+     "t": 1911,
+     "text": "Argument für die Trennung: Schwesterfirmen wie Pratt & Whitney konnten United Airlines günstigere Preise geben, was den Wettbewerb verzerrte und die Regulierung erschwerte."
+    },
+    {
+     "t": 2040,
+     "text": "Nach der Spaltung stand Boeing schwach da: 200.000 Dollar Verlust im ersten Quartal 1934, während die östliche Sparte 400.000 Dollar Gewinn machte."
+    }
+   ],
+   "published": "2026-12-13T23:00:10+00:00",
+   "reason": "Gut erzählte Luftfahrtgeschichte von 1903 bis 1934, aber ohne Bezug zu AI, Chips, Memory oder Neoclouds und nur mit dünnen Lehren für Tech-Investing.",
+   "tldr": "United Aircraft and Transport vereinte ab 1929 Boeing, Pratt & Whitney und Airlines in einem Konzern. Nach dem Air-Mail-Skandal verbot die US-Regierung 1934 Airmail-Verträge für Airlines mit Verbindung zum Flugzeugbau. Der Konzern zerfiel in United Airlines, Boeing und United Aircraft (später United Technologies).",
+   "topics": [],
+   "verdict": "skip"
+  },
+  "twwbpWMRvv8": {
+   "analyzed_utc": "2026-12-22T21:10:32Z",
+   "best_parts": [
+    {
+     "end": 655,
+     "label": "Agentenkrieg: Plattformsperren und Systems of Record",
+     "start": 82
+    },
+    {
+     "end": 1125,
+     "label": "CoreWeave, Nebius: Finanzierungsrisiko statt Nachfrageproblem",
+     "start": 943
+    },
+    {
+     "end": 2800,
+     "label": "Exa-Marktgröße und Wetten auf LLM-Ausgaben",
+     "start": 2383
+    }
+   ],
+   "duration_sec": 4974,
+   "importance": 62,
+   "new": "Am nützlichsten ist Rorys Trennung beim Neocloud-Risiko: Die Kapitalkosten hängen stark davon ab, ob ein Hyperscaler absichert (rund 8 % statt 15 %).",
+   "points": [
+    {
+     "t": 122,
+     "text": "Plattformen machen dicht: WhatsApp sperrt Instinct, Amazon sperrt Meta. Google drosselt laut Runde Gmail-Zugriffe und will ab 1. Februar nur 30 Tage Daten über eigenes MCP freigeben."
+    },
+    {
+     "t": 411,
+     "text": "Jason: Horizontale Agenten werden 2027 dominieren. Anbieter von Systems of Record verlieren Nutzung, auch ohne Kündigung. Wer die Agenten aussperrt, verliert nur langsamer."
+    },
+    {
+     "t": 1025,
+     "text": "Rory: Unbesicherte CoreWeave-Anleihen rentieren bei rund 15 %. Mit Absicherung durch einen Hyperscaler sinken die Kapitalkosten auf rund 8 %. Die Nachfrage sei da, das Risiko liege in Finanzierung und Verzug."
+    },
+    {
+     "t": 1149,
+     "text": "OpenAI liegt laut Harry im 4. Quartal 42 % unter dem Ziel für Business-Produkte. Rory: Anthropic ist rund 1,6-mal so groß. Die Runde hielte eine Übernahme durch Microsoft für sinnvoll, aber unwahrscheinlich."
+    },
+    {
+     "t": 2424,
+     "text": "Rory zu Exa (7 Mrd. $ Bewertung, über 100 Mio. $ ARR): Entscheidend ist der Anteil der Agentensuche an den LLM-API-Ausgaben. Bei 1 % wäre es mittelgroß, bei 10 % außergewöhnlich."
+    },
+    {
+     "t": 2796,
+     "text": "Jason will 2027 nichts mehr finanzieren, was auf menschliche Nutzer ausgelegt ist. Solche Software vergrößere den Markt nicht, sondern verschiebe höchstens Anteile. Er setzt auf Infrastruktur für Agenten."
+    },
+    {
+     "t": 3582,
+     "text": "Jason erwartet, dass Firmen höhere Sicherheitsbudgets und KI 2027 über zusätzlichen Stellenabbau bezahlen. CrowdStrike und andere Sicherheitsexperten seien wegen der Hackerwelle völlig ausgebucht."
+    }
+   ],
+   "published": "2026-12-17T15:00:36+00:00",
+   "reason": "Gute Argumente zu Agenten-Plattformrisiko und Neocloud-Finanzierung, aber viel Meinung, Plauderei und Nebenthemen auf 82 Minuten.",
+   "redo": true,
+   "tldr": "Harry Stebbings, Jason Lemkin und Rory O'Driscoll sehen horizontale Agenten wie Meta Muse als Bedrohung für Systems of Record, während Plattformen den Zugriff sperren. Die Sorge um CoreWeave und Nebius ist laut Rory bisher ein Finanzierungs- und Bauverzugsrisiko, kein Nachfrageproblem. Dazu kommen OpenAI, Nvidia, ein Vergleich von ClickHouse, Rogo und Exa, Cyberangriffe und Adobe.",
+   "topics": [
+    "ai-labs",
+    "nebius",
+    "semiconductors",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "utTTa5vPlrw": {
+   "analyzed_utc": "2026-12-22T21:09:34Z",
+   "best_parts": [
+    {
+     "end": 3020,
+     "label": "Überraschungen: Mag 7, Agenten, SaaS-Krise",
+     "start": 2751
+    },
+    {
+     "end": 2590,
+     "label": "Muse, eigener Vertriebs-Agent, Build vs. Buy",
+     "start": 2247
+    }
+   ],
+   "duration_sec": 3236,
+   "importance": 44,
+   "new": "Am ehesten überraschend ist Lemkins Praxisbericht, dass sein selbstgebauter Agent besser sei als fast alle gekauften B2B-Produkte.",
+   "points": [
+    {
+     "t": 204,
+     "text": "O'Driscoll kürt Dario Amodei zum Gründer des Jahres: Anthropic sei von Platz zwei aus jetzt profitabel, börsennotiert, am schnellsten wachsend und über 2 Billionen Dollar wert."
+    },
+    {
+     "t": 82,
+     "text": "Lemkin lobt Alex Karp: Palantir sei von 13% Wachstum (Q2 2023) auf fast 100% beschleunigt, weil Karp die Firma früh auf KI neu ausgerichtet habe."
+    },
+    {
+     "t": 902,
+     "text": "Lemkin nennt Snowflake als Comeback: Wachstum von 29% auf 45% im Jahresverlauf bei 8 Milliarden Dollar Umsatz. 30 bis 40% der Unternehmen nutzten Snowflake und Databricks parallel."
+    },
+    {
+     "t": 1479,
+     "text": "O'Driscoll hält Sparks Lead in Anthropics Series C für die mutigste Wette: 400-Millionen-Runde, 75-Millionen-Scheck, noch ohne Umsatz."
+    },
+    {
+     "t": 2341,
+     "text": "Lemkins selbstgebauter Vertriebs-Agent 10K kostete 1.600 Stunden, macht eigenständig Outbound und Decks und schloss an diesem Morgen weitgehend allein ein 75.000-Dollar-Sponsoring ab. Gekaufte B2B-KI-Produkte findet er mittelmäßig."
+    },
+    {
+     "t": 2751,
+     "text": "O'Driscoll: Nur drei der Mag 7 schlugen den S&P. Apple war mit 23% seit Jahresbeginn am besten, Nvidia am schlechtesten, fast umgekehrt zur KI-Exposition."
+    },
+    {
+     "t": 2874,
+     "text": "Lemkin: Autonome Agenten wurden weit schneller gut als gedacht. Viele Software-Marktführer seien „walking dead“, Adobe erwarte nahezu 0% Wachstum. Er investiert 2027 in keine menschenzentrierte Software."
+    }
+   ],
+   "published": "2026-12-22T15:00:09+00:00",
+   "reason": "Unterhaltsame Jahresrückblick-Show mit viel Meinung und Geplänkel; nützlich sind nur die Passagen zu Agenten, Anthropic-Investoren, Mag 7 und SaaS.",
+   "tldr": "Jason Lemkin, Rory O'Driscoll und Harry Stebbings vergeben ihre Preise für 2026, unter anderem an Dario Amodei, Alex Karp und Spark für das frühe Anthropic-Investment. Am gehaltvollsten ist Lemkins These, dass autonome Agenten viel schneller gut wurden als erwartet und viele SaaS-Firmen „walking dead“ sind. Laut O'Driscoll lief unter den Mag 7 ausgerechnet Apple am besten und Nvidia am schlechtesten.",
+   "topics": [
+    "ai-labs",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  }
+ }
+}
