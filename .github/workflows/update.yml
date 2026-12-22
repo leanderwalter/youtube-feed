@@ -4,16 +4,25 @@ on:
   schedule:
     # Every 4 hours (00:15, 04:15, 08:15, 12:15, 16:15, 20:15 UTC)
     - cron: '15 */4 * * *'
+  push:
+    # New analysis from the Mac job, or a change to the page itself
+    branches: [main]
+    paths: [data/analysis.json, channels.json, template.html, build.py, 'collect/**']
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: update
 
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # a queued run must build on the newest state, not on the commit that started it
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -25,5 +34,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/feed.json data/durations.json docs/index.html
-          git diff --cached --quiet || (git commit -m "Update YouTube feed" && git push)
+          git add data/feed.json data/durations.json docs
+          git diff --cached --quiet && exit 0
+          git commit -m "Update YouTube feed"
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done
+          exit 1

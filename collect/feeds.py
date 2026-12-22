@@ -224,7 +224,8 @@ def score_video(video, now_utc, topics):
     }
 
 
-def collect():
+def collect(write=True):
+    """Collect and rank all channels; write=False only returns the feed (used by analyze.py)."""
     with open(CONFIG_PATH, encoding="utf-8") as f:
         cfg = json.load(f)
 
@@ -288,8 +289,9 @@ def collect():
             trimmed.setdefault(k, v)
         durations_cache = trimmed
 
-    with open(DURATIONS_PATH, "w", encoding="utf-8") as f:
-        json.dump(durations_cache, f, indent=2, sort_keys=True)
+    if write:
+        with open(DURATIONS_PATH, "w", encoding="utf-8") as f:
+            json.dump(durations_cache, f, indent=2, sort_keys=True)
 
     scored = []
     skipped_short = 0
@@ -329,8 +331,9 @@ def collect():
         "videos": scored,
     }
 
-    with open(FEED_PATH, "w", encoding="utf-8") as f:
-        json.dump(payload, f, indent=2, ensure_ascii=False)
+    if write:
+        with open(FEED_PATH, "w", encoding="utf-8") as f:
+            json.dump(payload, f, indent=2, ensure_ascii=False)
 
     print(
         f"Collected {len(scored)} videos from {len(channels)} channels "
@@ -339,6 +342,7 @@ def collect():
     if errors:
         for e in errors:
             print("  WARN:", e)
+    return payload
 
 
 if __name__ == "__main__":

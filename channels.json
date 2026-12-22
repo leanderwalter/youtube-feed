@@ -3,8 +3,22 @@
     "max_age_days": 45,
     "min_duration_sec": 180,
     "max_videos_per_channel": 15,
-    "fetch_durations_limit": 0
+    "fetch_durations_limit": 0,
+    "analyze_days": 14,
+    "max_videos_per_run": 15,
+    "max_watch": 5,
+    "max_search_videos_per_day": 3,
+    "model": "sonnet",
+    "summary_language": "German",
+    "interests": "AI labs and frontier models (OpenAI, Anthropic, Google DeepMind, xAI, open-weight models), AI agents and how they are built and sold; semiconductors and AI hardware (Nvidia, TSMC, ASML, Broadcom, custom chips, packaging, power); neoclouds and GPU rental, above all Nebius and CoreWeave; memory, above all Micron, HBM and DRAM pricing; tech investing: business models, capex, valuations, earnings, and how strong founders build companies. Wants facts, numbers and arguments that change a view, not news recaps."
   },
+  "searches": [
+    "Nebius",
+    "Micron HBM memory",
+    "AI data center compute interview",
+    "semiconductor supply chain analysis",
+    "AI lab researcher interview"
+  ],
   "topics": [
     {
       "id": "ai-labs",

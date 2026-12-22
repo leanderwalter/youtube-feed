@@ -1,37 +1,38 @@
 # YouTube Feed
 
-Mobile-first PWA that curates the most interesting new long-form YouTube videos across your favorite channels — **with zero API costs** and **1-tap Gemini summary prompts**.
+An app for phone and laptop that has already watched the new videos: every new long video from my channels is read (transcript), summarised in German and sorted into **Watch / Skim / Skip**.
 
-## Highlights
+**App:** https://leanderwalter.github.io/youtube-feed/
 
-- **0 € API Costs:** Uses YouTube's public `UULF` long-form playlist RSS feeds (automatically excluding YouTube Shorts) with fallback to `channel_id` RSS feeds + cached video duration lookup.
-- **Transparent Ranking (0–100):** Scores every video by recency, topic match (*AI Labs*, *Semiconductors*, *Nebius & Neoclouds*, *Micron & Memory*, *Tech & Investing*), channel priority weight, long-form depth, and view signal — tap any score badge to see the exact breakdown.
-- **Ready for Gemini (No API Key):**
-  - **1-Tap `Copy for Gemini`** copies a structured summary prompt + direct YouTube URL to your clipboard.
-  - **1-Tap `Gemini ↗`** copies the prompt + URL and opens `gemini.google.com/app` so you just paste & send.
-  - **Multi-Select Batch Prompt** lets you select multiple videos and generate a comparative digest prompt at once.
-  - Switchable prompt presets (*Executive Brief*, *AI & Investing*, *Deep Dive*, *Custom*).
-- **Automated Updates:** GitHub Actions refreshes `data/feed.json` and rebuilds `docs/index.html` every 4 hours.
+## What it shows
 
-## Importing Subscriptions (Google Takeout or Handles)
+- **Briefing** – what happened across the last 14 days of videos, and how many hours that leaves to watch.
+- **Watch** (at most 5) – worth the full time. **Skim** – summary, key points and the best parts, each opening the video at that second. **Skip** – with the reason.
+- **Found by search** – up to 3 videos a day from outside the channels, taken from the search terms in `channels.json` and filtered strictly.
+- Search over titles and summaries, topics, saved and done videos (kept per device), and prompts for Gemini.
 
-To import your YouTube subscriptions from Google Takeout (`subscriptions.csv`) or a text file of `@handles`:
+## How it works
+
+1. **GitHub Action** (every 4 hours, and after each new analysis): `collect/feeds.py` reads the YouTube RSS feeds, `build.py` renders `docs/`, GitHub Pages serves it.
+2. **Mac job** (launchd, 07:00, 12:30, 18:30; made up after sleep): `run_mac.sh` → `analyze.py` fetches the transcripts of new videos, `claude -p` judges each one, then compares all recent ones with each other, and `data/analysis.json` is pushed. That starts the Action.
+
+The analysis runs on the Mac because YouTube tends to block transcripts for data centres, and because Claude runs on the subscription there: no API key, no API costs. Transcripts stay on the Mac. YouTube also blocks a home connection that asks too fast, so requests are 15 seconds apart; blocked videos wait for the next run.
+
+## Settings: `channels.json`
+
+`channels` (with weights), `topics`, `searches`, and under `settings`: `interests` (what counts as important, the most effective knob), `summary_language`, `max_watch`, `model`.
+Import subscriptions from Google Takeout: `python3 tools/import_takeout.py subscriptions.csv`.
+
+## Mac setup
 
 ```bash
-python3 tools/import_takeout.py path/to/subscriptions.csv
-./run.sh
+python3 -m venv .venv && .venv/bin/pip install -r requirements-mac.txt
+cp com.leander.youtube-feed.plist ~/Library/LaunchAgents/
+launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.leander.youtube-feed.plist
 ```
 
-Note: `subscriptions.csv` is listed in `.gitignore` so raw export files are never committed.
+Run now: `launchctl kickstart gui/$(id -u)/com.leander.youtube-feed`. Log: `data/mac.log`. Preview: `./run.sh && python3 -m http.server -d docs 8080`.
 
-## Local Build & Preview
+## Add to home screen
 
-```bash
-chmod +x run.sh
-./run.sh
-python3 -m http.server -d docs 8080
-```
-
-## Add to Home Screen (PWA)
-
-Open the hosted GitHub Pages URL on your phone → iOS Safari: Share → *Add to Home Screen*; Android Chrome: Menu → *Install app*.
+iPhone: open the app link in Safari → Share → *Add to Home Screen*. Android and laptop (Chrome): menu → *Install app*. Mac Safari: File → *Add to Dock*.

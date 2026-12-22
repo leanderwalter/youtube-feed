@@ -145,20 +145,10 @@ button,input,textarea,select{font:inherit;color:inherit}
   background:rgba(12,12,15,.88);color:#fff;
   font-size:.72rem;line-height:1;padding:.22rem .34rem;letter-spacing:.02em;
 }
-.rank-badge{
-  position:absolute;left:5px;top:5px;
-  background:rgba(12,12,15,.84);color:#fff;
-  font-size:.7rem;line-height:1;padding:.2rem .34rem;
-}
 
 .body{min-width:0;display:flex;flex-direction:column;gap:.36rem}
 .top-meta{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap;font-size:.78rem;color:var(--muted)}
 .ch-link{color:var(--ink);border-bottom:1px dotted var(--rule);cursor:pointer}
-.score-btn{
-  margin-left:auto;border:1px solid var(--rule);background:var(--paper);color:var(--ink);
-  padding:.14rem .42rem;font-size:.74rem;cursor:pointer;
-}
-.score-btn.hi{border-color:var(--ink);background:var(--ink);color:var(--paper)}
 .title{font-size:1.12rem;line-height:1.25;letter-spacing:-.01em}
 .title a:hover{text-decoration:underline}
 .snippet{font-size:.84rem;color:var(--muted);line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -166,16 +156,45 @@ button,input,textarea,select{font:inherit;color:inherit}
 .tag{font-size:.72rem;color:var(--muted);border:1px solid var(--hair);padding:.12rem .38rem;background:var(--wash)}
 .tag.hit{border-color:var(--rule);color:var(--ink)}
 
-.breakdown{
-  display:none;font-size:.76rem;color:var(--muted);
-  border-top:1px dotted var(--rule);padding-top:.35rem;margin-top:.15rem;
-}
-.breakdown.open{display:block}
 
 .actions{display:flex;align-items:center;gap:.38rem;flex-wrap:wrap;margin-top:.25rem}
 .actions .btn{min-height:34px;padding:.34rem .58rem;font-size:.78rem}
 .actions .btn.copied{border-color:var(--ok);background:var(--ok);color:#fff}
 .actions .icon-btn{min-width:34px;justify-content:center;padding:.34rem .45rem}
+
+/* Claude's verdicts */
+.brief{border:1px solid var(--ink);padding:.8rem .9rem;margin:.2rem 0 .4rem}
+.brief .stat{font-size:.8rem;color:var(--muted);margin-bottom:.4rem}
+.brief .stat b{font-weight:normal;color:var(--ink)}
+.brief p{line-height:1.42}
+.brief details{margin-top:.55rem;border-top:1px dotted var(--rule);padding-top:.5rem}
+.brief summary,.sec>summary{cursor:pointer}
+.brief summary{font-size:.84rem;color:var(--muted);min-height:28px}
+.theme{margin-top:.6rem}
+.theme h3{font-style:italic}
+.theme p{font-size:.93rem}
+.theme .refs{display:flex;flex-direction:column;gap:.15rem;margin-top:.25rem;font-size:.82rem;color:var(--muted)}
+.theme .refs button{all:unset;cursor:pointer;text-decoration:underline;text-decoration-color:var(--rule);padding:.2rem 0}
+.theme .refs button:focus-visible{outline:2px solid var(--ink)}
+.sec{margin-top:1.1rem}
+.sec-h{display:flex;align-items:baseline;gap:.5rem;border-bottom:1px solid var(--ink);padding-bottom:.25rem}
+.sec-h h2{font-size:1.15rem;text-transform:uppercase;letter-spacing:.03em}
+.sec-h span{font-size:.8rem;color:var(--muted)}
+.verdict{font-size:.7rem;line-height:1;text-transform:uppercase;letter-spacing:.06em;border:1px solid var(--rule);color:var(--muted);padding:.2rem .36rem}
+.verdict.watch{background:var(--accent);border-color:var(--accent);color:#fff}
+.verdict.skim{border-color:var(--ink);color:var(--ink)}
+html[data-theme="dark"] .verdict.watch{color:#0e0e10}
+.reason{font-size:.92rem;line-height:1.36}
+.tldr{font-size:.92rem;line-height:1.42;color:var(--muted)}
+.more{display:none;border-top:1px dotted var(--rule);padding-top:.55rem;margin-top:.2rem;font-size:.92rem}
+.more.open{display:block}
+.more h4{font:inherit;font-size:.76rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:.7rem 0 .15rem}
+.more h4:first-child{margin-top:0}
+.pt{display:grid;grid-template-columns:3.7rem minmax(0,1fr);gap:.4rem;padding:.24rem 0;line-height:1.38}
+.pt a{color:var(--accent);text-decoration:underline;text-decoration-color:transparent}
+.pt a:hover{text-decoration-color:currentColor}
+.card.skip{grid-template-columns:120px minmax(0,1fr)}
+.card.skip .title{font-size:1rem}
 
 /* Channels Directory View */
 .ch-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;margin-top:.6rem}
@@ -209,15 +228,23 @@ button,input,textarea,select{font:inherit;color:inherit}
 .toast{
   position:fixed;left:50%;top:1rem;transform:translateX(-50%) translateY(-140%);
   z-index:50;background:var(--ink);color:var(--paper);
-  padding:.48rem .85rem;font-size:.82rem;transition:transform .2s ease;
+  padding:.48rem .85rem;font-size:.82rem;transition:transform .2s ease,visibility .2s;visibility:hidden;
   pointer-events:none;white-space:nowrap;max-width:92vw;overflow:hidden;text-overflow:ellipsis;
 }
-.toast.show{transform:translateX(-50%) translateY(0)}
+.toast.show{transform:translateX(-50%) translateY(0);visibility:visible}
 
 @media(max-width:680px){
+  html{scroll-padding-top:7rem}
   body{padding:.85rem .85rem 5.5rem}
   .mast h1{font-size:1.45rem}
-  .card{grid-template-columns:1fr;gap:.55rem}
+  .card,.card.skip{grid-template-columns:104px minmax(0,1fr);gap:.3rem .7rem}
+  .card.watch{grid-template-columns:1fr}
+  .card:not(.watch) .body{display:contents}
+  .card:not(.watch) .thumb-wrap{grid-row:1/3;align-self:start}
+  .card:not(.watch) .top-meta{grid-column:2;gap:.15rem .4rem}
+  .card:not(.watch) .title{grid-column:2;font-size:1.02rem}
+  .card:not(.watch) .body>:nth-child(n+3){grid-column:1/-1}
+  .actions .btn{min-height:40px}
   .search-wrap{max-width:none;width:100%}
   .ch-grid{grid-template-columns:1fr}
 }
@@ -245,7 +272,7 @@ button,input,textarea,select{font:inherit;color:inherit}
       <button type="button" data-view="channels">Channels</button>
     </div>
     <div class="search-wrap">
-      <input id="search" type="search" placeholder="Search title, channel, topic…" autocomplete="off">
+      <input id="search" type="search" placeholder="Search titles and summaries…" autocomplete="off">
     </div>
   </div>
 </div>
@@ -317,6 +344,8 @@ function saveSet(key, set) {
 const state = {
   view: 'top',
   topic: 'all',
+  verdict: 'all',
+  open: new Set(),
   days: 14,
   channelId: null,
   query: '',
@@ -394,6 +423,19 @@ function fmtDur(sec) {
   if (h > 0) return `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
   return `${m}:${String(s).padStart(2, '0')}`;
 }
+
+function fmtHours(sec) {
+  const m = Math.round(sec / 60);
+  return m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, '0')}`;
+}
+
+const verdictOf = v => v.ai ? v.ai.verdict : 'new';
+const SECTIONS = [
+  ['watch', 'Watch', 'worth the full time'],
+  ['skim', 'Skim', 'read the points, jump to the best parts'],
+  ['new', 'Not analysed yet', 'ranked by topic and date only'],
+  ['skip', 'Skip', 'nothing you would miss']
+];
 
 function fmtViews(n) {
   if (!n) return '';
@@ -478,7 +520,12 @@ document.getElementById('search').oninput = e => {
 function renderFilters() {
   const bar = document.getElementById('filter-bar');
   const topics = (DATA && DATA.topics) || [];
-  let html = `<button type="button" class="pill ${state.topic === 'all' ? 'on' : ''}" data-topic="all">All Topics</button>`;
+  let html = '';
+  for (const [k, lbl] of [['all', 'Everything'], ['watch', 'Watch'], ['skim', 'Skim'], ['skip', 'Skip']]) {
+    html += `<button type="button" class="pill ${state.verdict === k ? 'on' : ''}" data-verdict="${k}">${lbl}</button>`;
+  }
+  html += `<span class="sep">|</span>`;
+  html += `<button type="button" class="pill ${state.topic === 'all' ? 'on' : ''}" data-topic="all">All Topics</button>`;
   for (const t of topics) {
     html += `<button type="button" class="pill ${state.topic === t.id ? 'on' : ''}" data-topic="${esc(t.id)}">${esc(t.label)}</button>`;
   }
@@ -489,7 +536,12 @@ function renderFilters() {
   }
   html += `<span class="sep">|</span>`;
   html += `<button type="button" class="pill ${state.hideWatched ? 'on' : ''}" id="toggle-watched">Hide watched</button>`;
+  const scrolled = bar.scrollLeft;
   bar.innerHTML = html;
+  bar.scrollLeft = scrolled;
+  bar.querySelectorAll('[data-verdict]').forEach(b => {
+    b.onclick = () => { state.verdict = b.dataset.verdict; render(); };
+  });
 
   bar.querySelectorAll('[data-topic]').forEach(b => {
     b.onclick = () => { state.topic = b.dataset.topic; render(); };
@@ -510,6 +562,7 @@ function getFilteredVideos() {
   let list = all.filter(v => {
     if (state.view === 'saved' && !state.saved.has(v.id)) return false;
     if (state.hideWatched && state.watched.has(v.id) && state.view !== 'saved') return false;
+    if (state.verdict !== 'all' && verdictOf(v) !== state.verdict) return false;
     if (state.channelId && v.channel_id !== state.channelId) return false;
     if (state.topic !== 'all' && !(v.topics || []).includes(state.topic)) return false;
     if (state.days > 0 && state.view !== 'saved') {
@@ -517,7 +570,7 @@ function getFilteredVideos() {
       if (ageDays > state.days) return false;
     }
     if (state.query) {
-      const hay = `${v.title} ${v.channel_name} ${v.channel_category} ${(v.summary_snippet || '')} ${(v.topic_details || []).map(x => x.label + ' ' + x.hits.join(' ')).join(' ')}`.toLowerCase();
+      const hay = `${v.title} ${v.channel_name} ${v.channel_category} ${(v.summary_snippet || '')} ${v.ai ? [v.ai.reason, v.ai.tldr, v.ai.new, ...v.ai.points.map(p => p.text)].join(' ') : ''} ${(v.topic_details || []).map(x => x.label + ' ' + x.hits.join(' ')).join(' ')}`.toLowerCase();
       if (!hay.includes(state.query)) return false;
     }
     return true;
@@ -526,7 +579,9 @@ function getFilteredVideos() {
   if (state.view === 'latest') {
     list.sort((a, b) => (b.published || '').localeCompare(a.published || ''));
   } else {
-    list.sort((a, b) => (b.score - a.score) || (b.published || '').localeCompare(a.published || ''));
+    const worth = v => v.ai ? v.ai.importance : v.score;
+    const rank = v => v.ai && v.ai.rank != null ? v.ai.rank : 99;
+    list.sort((a, b) => (rank(a) - rank(b)) || (worth(b) - worth(a)) || (b.published || '').localeCompare(a.published || ''));
   }
   return list;
 }
@@ -589,6 +644,71 @@ function renderChannelsView(app) {
   });
 }
 
+function briefingHtml() {
+  const b = DATA.briefing;
+  if (!b) return '';
+  const recent = DATA.videos.filter(v => v.ai && (state.days === 0 || Date.now() - new Date(v.published) < state.days * 864e5));
+  const len = l => fmtHours(l.reduce((n, v) => n + v.duration_sec, 0));
+  const watch = recent.filter(v => v.ai.verdict === 'watch');
+  const title = new Map(DATA.videos.map(v => [v.id, v]));
+  return `<section class="brief">
+    <div class="stat"><b>${recent.length} videos, ${len(recent)}</b> analysed → <b>${watch.length} to watch, ${len(watch)}</b></div>
+    <p>${esc(b.overview)}</p>
+    ${b.themes.length ? `<details ${state.open.has('themes') ? 'open' : ''} id="themes"><summary>${b.themes.length} theme${b.themes.length === 1 ? '' : 's'} across the videos</summary>
+      ${b.themes.map(t => `<div class="theme"><h3>${esc(t.title)}</h3><p>${esc(t.text)}</p>
+        <div class="refs">${t.ids.filter(i => title.has(i)).map(i => `<button type="button" data-goto="${esc(i)}">${esc(title.get(i).channel_name)}: ${esc(title.get(i).title)}</button>`).join('')}</div></div>`).join('')}
+    </details>` : ''}
+  </section>`;
+}
+
+function cardHtml(v) {
+  const a = v.ai, id = esc(v.id), url = esc(v.url), bd = v.breakdown;
+  const isSaved = state.saved.has(v.id), isWatched = state.watched.has(v.id), isSel = state.selected.has(v.id);
+  const isOpen = state.open.has(v.id), verdict = verdictOf(v), dur = fmtDur(v.duration_sec), views = fmtViews(v.views);
+  const at = (t, label) => `<a href="${url}&t=${Number(t)}s" target="_blank" rel="noopener">${label}</a>`;
+  const tags = (v.topic_details || []).map(t => `<span class="tag">${esc(t.label)}</span>`).join('')
+    + (v.found_by ? `<span class="tag">Found by search: ${esc(v.found_by)}</span>` : '');
+  return `<article class="card ${verdict} ${isWatched ? 'watched' : ''} ${isSel ? 'selected' : ''}" data-id="${id}">
+    <a class="thumb-wrap" href="${url}" target="_blank" rel="noopener" tabindex="-1">
+      <img src="${esc(v.thumb)}" alt="" loading="lazy">
+      ${dur ? `<span class="dur">${dur}</span>` : ''}
+    </a>
+    <div class="body">
+      <div class="top-meta">
+        ${a ? `<span class="verdict ${verdict}">${verdict}</span>` : ''}
+        <span class="ch-link" data-ch="${esc(v.channel_id)}">${esc(v.channel_name)}</span>
+        <span>· ${esc(fmtAge(v.published))}</span>
+        ${views ? `<span>· ${esc(views)}</span>` : ''}
+      </div>
+      <h2 class="title"><a href="${url}" target="_blank" rel="noopener">${esc(v.title)}</a></h2>
+      ${a ? `<p class="reason">${esc(a.reason)}</p>` : v.summary_snippet ? `<p class="snippet">${esc(v.summary_snippet)}</p>` : ''}
+      ${a && verdict !== 'skip' ? `<p class="tldr">${esc(a.tldr)}</p>` : ''}
+      <div class="actions">
+        <button type="button" class="btn ${isOpen ? 'on' : a ? 'pri' : ''}" data-act="more" aria-expanded="${isOpen}">${isOpen ? 'Close' : a ? 'Key points' : 'Details'}</button>
+        <a class="btn" href="${url}" target="_blank" rel="noopener">Watch ↗</a>
+        <button type="button" class="btn subtle icon-btn ${isSaved ? 'on' : ''}" data-act="save" title="Save for later" aria-label="Save for later">${isSaved ? '★' : '☆'}</button>
+        <button type="button" class="btn subtle icon-btn ${isWatched ? 'on' : ''}" data-act="watch" title="Mark as done" aria-label="Mark as done">✓</button>
+      </div>
+      <div class="more ${isOpen ? 'open' : ''}">
+        ${a ? `
+          ${verdict === 'skip' ? `<h4>Summary</h4><p>${esc(a.tldr)}</p>` : ''}
+          ${a.best_parts.length ? `<h4>Best parts</h4>${a.best_parts.map(p => `<div class="pt">${at(p.start, fmtDur(p.start) || '0:00')}<span>${esc(p.label)} (${Math.max(1, Math.round((p.end - p.start) / 60))} min)</span></div>`).join('')}` : ''}
+          <h4>Key points</h4>${a.points.map(p => `<div class="pt">${at(p.t, fmtDur(p.t) || '0:00')}<span>${esc(p.text)}</span></div>`).join('')}
+          ${a.new ? `<h4>What is new</h4><p>${esc(a.new)}</p>` : ''}` : ''}
+        <h4>Score</h4><p>${a ? `Importance ${a.importance}/100 by Claude, from the transcript.` : ''}
+          ${!a && bd ? `${v.score}/100 = Recency ${bd.recency} + Topics ${bd.topics} + Channel ${bd.channel} + Depth ${bd.depth} + Views ${bd.signal}` : ''}</p>
+        ${tags ? `<h4>Topics</h4><div class="tags">${tags}</div>` : ''}
+        <h4>Ask Gemini</h4>
+        <div class="actions">
+          <button type="button" class="btn subtle" data-act="copy">Copy for Gemini</button>
+          <button type="button" class="btn subtle" data-act="gemini">Gemini ↗</button>
+          <button type="button" class="btn subtle ${isSel ? 'on' : ''}" data-act="sel" title="Collect several videos for one prompt">${isSel ? '☑ Selected' : '☐ Select'}</button>
+        </div>
+      </div>
+    </div>
+  </article>`;
+}
+
 function render() {
   renderFilters();
   updateBatchBar();
@@ -616,53 +736,44 @@ function render() {
   }
 
   if (!list.length) {
-    app.innerHTML = `<div class="empty">No videos match the current filters. Try widening the time window (30d / All time) or clearing filters.</div>`;
+    app.innerHTML = `<div class="empty">No videos match the current filters. Try a longer time window or clear the filters.${state.query ? `<br><br><a class="btn" href="https://www.youtube.com/results?search_query=${encodeURIComponent(state.query)}" target="_blank" rel="noopener">Search YouTube ↗</a>` : ''}</div>`;
     return;
   }
 
   const vidMap = new Map(list.map(v => [v.id, v]));
 
-  app.innerHTML = `<div class="feed">${list.map((v, idx) => {
-    const isSaved = state.saved.has(v.id);
-    const isWatched = state.watched.has(v.id);
-    const isSel = state.selected.has(v.id);
-    const dur = fmtDur(v.duration_sec);
-    const views = fmtViews(v.views);
-    const bd = v.breakdown || {};
-    const tags = (v.topic_details || []).map(t =>
-      `<span class="tag ${t.in_title ? 'hit' : ''}" title="${esc((t.hits || []).join(', '))}">${esc(t.label)}</span>`
-    ).join('');
+  if (state.view === 'top') {
+    const plain = state.verdict === 'all' && state.topic === 'all' && !state.query && !state.channelId;
+    app.innerHTML = (plain ? briefingHtml() : '') + SECTIONS.map(([key, title, sub]) => {
+      const vids = list.filter(v => verdictOf(v) === key);
+      if (!vids.length) return '';
+      const secs = vids.reduce((n, v) => n + (v.duration_sec || 0), 0);
+      const head = `<h2>${title}</h2><span>${vids.length}${secs ? ' · ' + fmtHours(secs) : ''} · ${sub}</span>`;
+      const cards = `<div class="feed">${vids.map(cardHtml).join('')}</div>`;
+      return key === 'skip' && plain
+        ? `<details class="sec" ${state.open.has('skip') ? 'open' : ''}><summary class="sec-h">${head}</summary>${cards}</details>`
+        : `<section class="sec"><div class="sec-h">${head}</div>${cards}</section>`;
+    }).join('');
+    const d = app.querySelector('details.sec');
+    if (d) d.ontoggle = () => { d.open ? state.open.add('skip') : state.open.delete('skip'); };
+    app.querySelectorAll('[data-goto]').forEach(b => {
+      b.onclick = () => {
+        const id = b.dataset.goto;
+        state.open.add(id);
+        const v = DATA.videos.find(x => x.id === id);
+        if (v && verdictOf(v) === 'skip') state.open.add('skip');
+        render();
+        const el = app.querySelector(`.card[data-id="${CSS.escape(id)}"]`);
+        if (el) el.scrollIntoView({ block: 'start' });
+        else showToast('Hidden by the current filters');
+      };
+    });
+  } else {
+    app.innerHTML = `<div class="feed">${list.map(cardHtml).join('')}</div>`;
+  }
 
-    return `<article class="card ${isWatched ? 'watched' : ''} ${isSel ? 'selected' : ''}" data-id="${esc(v.id)}">
-      <a class="thumb-wrap" href="${esc(v.url)}" target="_blank" rel="noopener">
-        <img src="${esc(v.thumb)}" alt="" loading="lazy">
-        ${state.view === 'top' && idx < 10 ? `<span class="rank-badge">#${idx + 1}</span>` : ''}
-        ${dur ? `<span class="dur">${esc(dur)}</span>` : ''}
-      </a>
-      <div class="body">
-        <div class="top-meta">
-          <span class="ch-link" data-ch="${esc(v.channel_id)}">${esc(v.channel_name)}</span>
-          <span>· ${esc(fmtAge(v.published))}</span>
-          ${views ? `<span>· ${esc(views)}</span>` : ''}
-          <button type="button" class="score-btn ${v.score >= 70 ? 'hi' : ''}" data-act="bd" title="Score breakdown">Score ${v.score}</button>
-        </div>
-        <h2 class="title"><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a></h2>
-        ${tags ? `<div class="tags">${tags}</div>` : ''}
-        ${v.summary_snippet ? `<p class="snippet">${esc(v.summary_snippet)}</p>` : ''}
-        <div class="breakdown">
-          Score ${v.score}/100 = Recency ${bd.recency ?? 0} + Topics ${bd.topics ?? 0} + Channel ${bd.channel ?? 0} + Depth ${bd.depth ?? 0} + Views ${bd.signal ?? 0}
-        </div>
-        <div class="actions">
-          <button type="button" class="btn pri" data-act="copy">Copy for Gemini</button>
-          <button type="button" class="btn" data-act="gemini">Gemini ↗</button>
-          <a class="btn subtle" href="${esc(v.url)}" target="_blank" rel="noopener">Watch ↗</a>
-          <button type="button" class="btn subtle icon-btn ${isSel ? 'on' : ''}" data-act="sel" title="Multi-Select für Sammel-Prompt">${isSel ? '☑' : '☐'}</button>
-          <button type="button" class="btn subtle icon-btn ${isSaved ? 'on' : ''}" data-act="save" title="Merken">${isSaved ? '★' : '☆'}</button>
-          <button type="button" class="btn subtle icon-btn ${isWatched ? 'on' : ''}" data-act="watch" title="Als gesehen markieren">✓</button>
-        </div>
-      </div>
-    </article>`;
-  }).join('')}</div>`;
+  const themes = document.getElementById('themes');
+  if (themes) themes.ontoggle = () => { themes.open ? state.open.add('themes') : state.open.delete('themes'); };
 
   app.querySelectorAll('.ch-link').forEach(el => {
     el.onclick = () => { state.channelId = el.dataset.ch; render(); };
@@ -673,8 +784,10 @@ function render() {
     const v = vidMap.get(id);
     if (!v) return;
 
-    card.querySelector('[data-act="bd"]').onclick = () => {
-      card.querySelector('.breakdown').classList.toggle('open');
+    card.querySelector('[data-act="more"]').onclick = () => {
+      if (state.open.has(id)) state.open.delete(id);
+      else state.open.add(id);
+      render();
     };
 
     card.querySelector('[data-act="copy"]').onclick = async e => {
@@ -715,6 +828,12 @@ function render() {
 }
 
 render();
+
+// A home-screen app stays open for days: load the newest build when it comes back to the front.
+const loadedAt = Date.now();
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden && navigator.onLine && Date.now() - loadedAt > 30 * 60e3) location.reload();
+});
 
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.leander.youtube-feed</string>
+  <key>ProgramArguments</key>
+  <array><string>/bin/bash</string><string>/Users/leanderwalter/youtube-feed/run_mac.sh</string></array>
+  <key>EnvironmentVariables</key>
+  <dict><key>PATH</key><string>/Users/leanderwalter/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string></dict>
+  <!-- A run missed while the Mac sleeps is made up when it wakes. -->
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>7</integer><key>Minute</key><integer>0</integer></dict>
+    <dict><key>Hour</key><integer>12</integer><key>Minute</key><integer>30</integer></dict>
+    <dict><key>Hour</key><integer>18</integer><key>Minute</key><integer>30</integer></dict>
+  </array>
+</dict>
+</plist>

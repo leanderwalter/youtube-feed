@@ -1,7 +1,8 @@
 {
   "name": "YouTube Feed",
   "short_name": "YT Feed",
-  "description": "Curated zero-API-cost YouTube feed with 1-tap Gemini summary prompts.",
+  "description": "New videos from my channels, already watched: what to watch, skim or skip.",
+  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

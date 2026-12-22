@@ -125,7 +125,8 @@ def write_pwa_assets():
     manifest = {
         "name": "YouTube Feed",
         "short_name": "YT Feed",
-        "description": "Curated zero-API-cost YouTube feed with 1-tap Gemini summary prompts.",
+        "description": "New videos from my channels, already watched: what to watch, skim or skip.",
+        "id": "./",
         "start_url": "./",
         "scope": "./",
         "display": "standalone",
@@ -140,7 +141,7 @@ def write_pwa_assets():
         json.dump(manifest, f, indent=2)
 
     sw = """// Network-first so fresh GitHub Actions feed builds load immediately; cached copy offline.
-const C = 'yt-feed-v1';
+const C = 'yt-feed-v2';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon.svg', './app-icon-192.png', './app-icon-512.png', './app-touch-icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== C).map(x => caches.delete(x))))); self.clients.claim(); });
@@ -158,6 +159,48 @@ self.addEventListener('fetch', e => {
         f.write(sw)
 
 
+def add_analysis(feed):
+    """Merge data/analysis.json (written by analyze.py on the Mac) into the feed."""
+    path = os.path.join(DATA, "analysis.json")
+    if not os.path.exists(path):
+        return
+    with open(path, encoding="utf-8") as f:
+        data = json.load(f)
+    labels = {t["id"]: t["label"] for t in feed["topics"]}
+    have = {v["id"] for v in feed["videos"]}
+    b = data.get("briefing") or {}
+    order = {w["id"]: i for i, w in enumerate(b.get("watch", []))}
+    skip, ranked = set(b.get("skip", [])), set(b.get("ranked", []))
+
+    # Videos found by search are only worth showing once they are analysed and not a skip.
+    for vid, v in data["found"].items():
+        a = data["videos"].get(vid)
+        if a and vid not in have and vid not in skip and (a["verdict"] != "skip" or vid in order):
+            feed["videos"].append({**v, "score": a["importance"], "topics": []})
+
+    for v in feed["videos"]:
+        a = data["videos"].get(v["id"])
+        if not a:
+            continue
+        verdict = a["verdict"]
+        if v["id"] in ranked:       # the comparison of all videos overrules the single judgement
+            verdict = "watch" if v["id"] in order else "skip" if v["id"] in skip else "skim"
+        v["ai"] = {k: a[k] for k in ("importance", "reason", "tldr", "points", "best_parts", "new")}
+        v["ai"]["verdict"] = verdict
+        v["duration_sec"] = a["duration_sec"]
+        v["topics"] = a["topics"]
+        v["topic_details"] = [{"id": t, "label": labels[t], "hits": [], "in_title": True} for t in a["topics"] if t in labels]
+        if v["id"] in order:
+            v["ai"]["rank"] = order[v["id"]]
+            v["ai"]["reason"] = b["watch"][order[v["id"]]]["why"]
+    shown = {v["id"] for v in feed["videos"]}
+    if b:
+        feed["briefing"] = {
+            "created_utc": b["created_utc"], "overview": b["overview"],
+            "themes": [{**t, "ids": [i for i in t["ids"] if i in shown]} for t in b["themes"]]}
+    feed["analyzed_utc"] = max((a["analyzed_utc"] for a in data["videos"].values()), default=None)
+
+
 def main():
     out = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else os.path.join(DOCS, "index.html")
     feed_path = os.path.join(DATA, "feed.json")
@@ -171,8 +214,10 @@ def main():
     }
     feed["built_utc"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
+    add_analysis(feed)
+
     tpl = open(os.path.join(ROOT, "template.html"), encoding="utf-8").read()
-    html = tpl.replace("/*__DATA__*/null", json.dumps(feed, separators=(",", ":"), ensure_ascii=False))
+    html = tpl.replace("/*__DATA__*/null", json.dumps(feed, separators=(",", ":"), ensure_ascii=False).replace("</", "<\\/"))
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
         f.write(html)
