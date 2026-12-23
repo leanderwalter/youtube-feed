@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-23T11:32:17Z",
+  "updated_utc": "2026-12-23T17:36:56Z",
   "channel_count": 10,
   "video_count": 77,
   "skipped_short": 0,
@@ -108,12 +108,12 @@
       "channel_category": "AI & Deep Dives",
       "channel_weight": 1.35,
       "published": "2026-12-22T17:45:41+00:00",
-      "views": 217096,
+      "views": 257003,
       "thumb": "https://i.ytimg.com/vi/ZEheHVY89Iw/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
-      "score": 80,
-      "age_days": 0.74,
+      "score": 79,
+      "age_days": 0.99,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -148,7 +148,7 @@
         }
       ],
       "breakdown": {
-        "recency": 33.0,
+        "recency": 32.0,
         "topics": 26.4,
         "channel": 10.8,
         "depth": 4.0,
@@ -165,12 +165,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-17T02:10:23+00:00",
-      "views": 922,
+      "views": 926,
       "thumb": "https://i.ytimg.com/vi/2AP6Cdi0Csk/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 68,
-      "age_days": 6.39,
+      "age_days": 6.64,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -203,7 +203,7 @@
         }
       ],
       "breakdown": {
-        "recency": 17.0,
+        "recency": 16.5,
         "topics": 34.5,
         "channel": 9.5,
         "depth": 4.0,
@@ -220,12 +220,12 @@
       "channel_category": "AI & Startups",
       "channel_weight": 1.2,
       "published": "2026-12-22T11:00:21+00:00",
-      "views": 185218,
+      "views": 226194,
       "thumb": "https://i.ytimg.com/vi/RW2ExRs1U3o/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
-      "score": 67,
-      "age_days": 1.02,
+      "score": 66,
+      "age_days": 1.28,
       "topics": [
         "semiconductors",
         "tech-investing"
@@ -252,7 +252,7 @@
         }
       ],
       "breakdown": {
-        "recency": 31.9,
+        "recency": 31.0,
         "topics": 16.5,
         "channel": 8.9,
         "depth": 4.0,
@@ -269,12 +269,12 @@
       "channel_category": "VC & Tech",
       "channel_weight": 1.15,
       "published": "2026-12-17T15:00:36+00:00",
-      "views": 27799,
+      "views": 28003,
       "thumb": "https://i.ytimg.com/vi/twwbpWMRvv8/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 65,
-      "age_days": 5.86,
+      "age_days": 6.11,
       "topics": [
         "ai-labs",
         "tech-investing"
@@ -303,7 +303,7 @@
         }
       ],
       "breakdown": {
-        "recency": 18.1,
+        "recency": 17.5,
         "topics": 30.0,
         "channel": 8.3,
         "depth": 4.0,
@@ -320,12 +320,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-21T16:00:18+00:00",
-      "views": 7859,
+      "views": 8233,
       "thumb": "https://i.ytimg.com/vi/Jb9useQG_TE/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
-      "score": 64,
-      "age_days": 1.81,
+      "score": 63,
+      "age_days": 2.07,
       "topics": [
         "semiconductors",
         "tech-investing"
@@ -352,7 +352,7 @@
         }
       ],
       "breakdown": {
-        "recency": 29.1,
+        "recency": 28.2,
         "topics": 16.5,
         "channel": 9.5,
         "depth": 4.0,
@@ -369,12 +369,12 @@
       "channel_category": "VC & Tech",
       "channel_weight": 1.15,
       "published": "2026-12-22T15:00:09+00:00",
-      "views": 10278,
+      "views": 12048,
       "thumb": "https://i.ytimg.com/vi/utTTa5vPlrw/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 61,
-      "age_days": 0.86,
+      "age_days": 1.11,
       "topics": [
         "tech-investing"
       ],
@@ -392,98 +392,13 @@
         }
       ],
       "breakdown": {
-        "recency": 32.6,
+        "recency": 31.6,
         "topics": 12.0,
         "channel": 8.3,
         "depth": 4.0,
-        "signal": 4.6
+        "signal": 4.7
       },
       "summary_snippet": "Jason Lemkin is one of the leading SaaS investors of the last decade with a portfolio including the likes of Algolia, Talkdesk, Owner, RevenueCat, Saleloft and more. Rory O’Driscoll is a General Partner @ Scale where he has led investments "
-    },
-    {
-      "id": "5MY_uE3aTmk",
-      "url": "https://www.youtube.com/watch?v=5MY_uE3aTmk",
-      "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett’s Leaked Will",
-      "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
-      "channel_name": "All-In Podcast",
-      "channel_category": "Tech & Macro",
-      "channel_weight": 1.1,
-      "published": "2026-12-19T00:54:45+00:00",
-      "views": 660293,
-      "thumb": "https://i.ytimg.com/vi/5MY_uE3aTmk/hqdefault.jpg",
-      "source": "uulf",
-      "duration_sec": null,
-      "score": 61,
-      "age_days": 4.44,
-      "topics": [
-        "semiconductors",
-        "tech-investing"
-      ],
-      "topic_details": [
-        {
-          "id": "semiconductors",
-          "label": "Semiconductors",
-          "hits": [
-            "nvidia"
-          ],
-          "in_title": false
-        },
-        {
-          "id": "tech-investing",
-          "label": "Tech & Investing",
-          "hits": [
-            "software",
-            "buffett",
-            "market"
-          ],
-          "in_title": true
-        }
-      ],
-      "breakdown": {
-        "recency": 21.3,
-        "topics": 21.9,
-        "channel": 7.6,
-        "depth": 4.0,
-        "signal": 6.0
-      },
-      "summary_snippet": "(0:00) Bestie intros! (0:20) Lutnick's Senate hearing, the \"guilty until innocent\" problem (23:22) China relationship, Nvidia rallies, RSI/AI escape velocity, hardware/software reaction (40:35) Mamdani scores big win over Amazon in NYC over"
-    },
-    {
-      "id": "pxkCeRGgvqM",
-      "url": "https://www.youtube.com/watch?v=pxkCeRGgvqM",
-      "title": "The Missing Piece Between SRAM and HBM",
-      "channel_id": "UC1LpsuAUaKoMzzJSEt5WImw",
-      "channel_name": "Asianometry",
-      "channel_category": "Semiconductors & Tech",
-      "channel_weight": 1.3,
-      "published": "2026-12-17T23:00:21+00:00",
-      "views": 185952,
-      "thumb": "https://i.ytimg.com/vi/pxkCeRGgvqM/hqdefault.jpg",
-      "source": "uulf",
-      "duration_sec": null,
-      "score": 61,
-      "age_days": 5.52,
-      "topics": [
-        "micron"
-      ],
-      "topic_details": [
-        {
-          "id": "micron",
-          "label": "Micron & Memory",
-          "hits": [
-            "hbm"
-          ],
-          "in_title": true
-        }
-      ],
-      "breakdown": {
-        "recency": 18.8,
-        "topics": 22.0,
-        "channel": 10.2,
-        "depth": 4.0,
-        "signal": 6.0
-      },
-      "summary_snippet": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel fr"
     },
     {
       "id": "IMz8Y8AfAt8",
@@ -494,12 +409,12 @@
       "channel_category": "Investing",
       "channel_weight": 1.25,
       "published": "2026-12-10T13:00:07+00:00",
-      "views": 27811,
+      "views": 27864,
       "thumb": "https://i.ytimg.com/vi/IMz8Y8AfAt8/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 61,
-      "age_days": 12.94,
+      "age_days": 13.19,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -533,13 +448,98 @@
         }
       ],
       "breakdown": {
-        "recency": 7.9,
+        "recency": 7.6,
         "topics": 34.5,
         "channel": 9.5,
         "depth": 4.0,
         "signal": 5.1
       },
       "summary_snippet": "In this episode of Invest Like The Best, Patrick O'Shaughnessy sits down with brothers Ben and Asher Spector, co-founders of Flapping Airplanes, the San Francisco AI lab betting that the next leap comes from doing more with less data and co"
+    },
+    {
+      "id": "5MY_uE3aTmk",
+      "url": "https://www.youtube.com/watch?v=5MY_uE3aTmk",
+      "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett’s Leaked Will",
+      "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
+      "channel_name": "All-In Podcast",
+      "channel_category": "Tech & Macro",
+      "channel_weight": 1.1,
+      "published": "2026-12-19T00:54:45+00:00",
+      "views": 665681,
+      "thumb": "https://i.ytimg.com/vi/5MY_uE3aTmk/hqdefault.jpg",
+      "source": "uulf",
+      "duration_sec": null,
+      "score": 60,
+      "age_days": 4.7,
+      "topics": [
+        "semiconductors",
+        "tech-investing"
+      ],
+      "topic_details": [
+        {
+          "id": "semiconductors",
+          "label": "Semiconductors",
+          "hits": [
+            "nvidia"
+          ],
+          "in_title": false
+        },
+        {
+          "id": "tech-investing",
+          "label": "Tech & Investing",
+          "hits": [
+            "software",
+            "buffett",
+            "market"
+          ],
+          "in_title": true
+        }
+      ],
+      "breakdown": {
+        "recency": 20.7,
+        "topics": 21.9,
+        "channel": 7.6,
+        "depth": 4.0,
+        "signal": 6.0
+      },
+      "summary_snippet": "(0:00) Bestie intros! (0:20) Lutnick's Senate hearing, the \"guilty until innocent\" problem (23:22) China relationship, Nvidia rallies, RSI/AI escape velocity, hardware/software reaction (40:35) Mamdani scores big win over Amazon in NYC over"
+    },
+    {
+      "id": "pxkCeRGgvqM",
+      "url": "https://www.youtube.com/watch?v=pxkCeRGgvqM",
+      "title": "The Missing Piece Between SRAM and HBM",
+      "channel_id": "UC1LpsuAUaKoMzzJSEt5WImw",
+      "channel_name": "Asianometry",
+      "channel_category": "Semiconductors & Tech",
+      "channel_weight": 1.3,
+      "published": "2026-12-17T23:00:21+00:00",
+      "views": 186751,
+      "thumb": "https://i.ytimg.com/vi/pxkCeRGgvqM/hqdefault.jpg",
+      "source": "uulf",
+      "duration_sec": null,
+      "score": 60,
+      "age_days": 5.78,
+      "topics": [
+        "micron"
+      ],
+      "topic_details": [
+        {
+          "id": "micron",
+          "label": "Micron & Memory",
+          "hits": [
+            "hbm"
+          ],
+          "in_title": true
+        }
+      ],
+      "breakdown": {
+        "recency": 18.2,
+        "topics": 22.0,
+        "channel": 10.2,
+        "depth": 4.0,
+        "signal": 6.0
+      },
+      "summary_snippet": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel fr"
     },
     {
       "id": "cvQpGNXe4kw",
@@ -550,12 +550,12 @@
       "channel_category": "Tech & Macro",
       "channel_weight": 1.1,
       "published": "2026-12-16T17:00:35+00:00",
-      "views": 367265,
+      "views": 369225,
       "thumb": "https://i.ytimg.com/vi/cvQpGNXe4kw/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 58,
-      "age_days": 6.77,
+      "age_days": 7.03,
       "topics": [
         "semiconductors",
         "tech-investing"
@@ -583,7 +583,7 @@
         }
       ],
       "breakdown": {
-        "recency": 16.2,
+        "recency": 15.8,
         "topics": 24.6,
         "channel": 7.6,
         "depth": 4.0,
@@ -600,12 +600,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-15T21:45:59+00:00",
-      "views": 9116,
+      "views": 10538,
       "thumb": "https://i.ytimg.com/vi/RCHv_id4yJU/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 57,
-      "age_days": 7.57,
+      "age_days": 7.83,
       "topics": [
         "ai-labs",
         "tech-investing"
@@ -629,13 +629,59 @@
         }
       ],
       "breakdown": {
-        "recency": 14.8,
+        "recency": 14.3,
         "topics": 24.6,
         "channel": 9.5,
         "depth": 4.0,
         "signal": 4.6
       },
       "summary_snippet": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Harbor Index contributor, pointed out that universi"
+    },
+    {
+      "id": "nIzRMNjTm50",
+      "url": "https://www.youtube.com/watch?v=nIzRMNjTm50",
+      "title": "TSMC Making 3D DRAM?",
+      "channel_id": "UC1LpsuAUaKoMzzJSEt5WImw",
+      "channel_name": "Asianometry",
+      "channel_category": "Semiconductors & Tech",
+      "channel_weight": 1.3,
+      "published": "2026-11-19T23:00:31+00:00",
+      "views": 209470,
+      "thumb": "https://i.ytimg.com/vi/nIzRMNjTm50/hqdefault.jpg",
+      "source": "uulf",
+      "duration_sec": null,
+      "score": 57,
+      "age_days": 33.78,
+      "topics": [
+        "semiconductors",
+        "micron"
+      ],
+      "topic_details": [
+        {
+          "id": "semiconductors",
+          "label": "Semiconductors",
+          "hits": [
+            "tsmc"
+          ],
+          "in_title": true
+        },
+        {
+          "id": "micron",
+          "label": "Micron & Memory",
+          "hits": [
+            "dram"
+          ],
+          "in_title": true
+        }
+      ],
+      "breakdown": {
+        "recency": 0.7,
+        "topics": 36.0,
+        "channel": 10.2,
+        "depth": 4.0,
+        "signal": 6.0
+      },
+      "summary_snippet": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel fr"
     },
     {
       "id": "ml0IsJkoBsw",
@@ -646,12 +692,12 @@
       "channel_category": "AI & Startups",
       "channel_weight": 1.2,
       "published": "2026-12-03T11:00:33+00:00",
-      "views": 4902,
+      "views": 4915,
       "thumb": "https://i.ytimg.com/vi/ml0IsJkoBsw/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
-      "score": 57,
-      "age_days": 20.02,
+      "score": 56,
+      "age_days": 20.28,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -685,107 +731,13 @@
         }
       ],
       "breakdown": {
-        "recency": 3.4,
+        "recency": 3.3,
         "topics": 36.0,
         "channel": 8.9,
         "depth": 4.0,
         "signal": 4.2
       },
       "summary_snippet": "America doesn’t need to “bring back” manufacturing. It needs to use the capacity it already has. Mark Elliot and Ben Duffield, two of the people behind Palantir Foundry, co-founded Lumaril, which uses AI to increase input from existing manu"
-    },
-    {
-      "id": "nIzRMNjTm50",
-      "url": "https://www.youtube.com/watch?v=nIzRMNjTm50",
-      "title": "TSMC Making 3D DRAM?",
-      "channel_id": "UC1LpsuAUaKoMzzJSEt5WImw",
-      "channel_name": "Asianometry",
-      "channel_category": "Semiconductors & Tech",
-      "channel_weight": 1.3,
-      "published": "2026-11-19T23:00:31+00:00",
-      "views": 209395,
-      "thumb": "https://i.ytimg.com/vi/nIzRMNjTm50/hqdefault.jpg",
-      "source": "uulf",
-      "duration_sec": null,
-      "score": 57,
-      "age_days": 33.52,
-      "topics": [
-        "semiconductors",
-        "micron"
-      ],
-      "topic_details": [
-        {
-          "id": "semiconductors",
-          "label": "Semiconductors",
-          "hits": [
-            "tsmc"
-          ],
-          "in_title": true
-        },
-        {
-          "id": "micron",
-          "label": "Micron & Memory",
-          "hits": [
-            "dram"
-          ],
-          "in_title": true
-        }
-      ],
-      "breakdown": {
-        "recency": 0.7,
-        "topics": 36.0,
-        "channel": 10.2,
-        "depth": 4.0,
-        "signal": 6.0
-      },
-      "summary_snippet": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel fr"
-    },
-    {
-      "id": "5AC_gIAjrtg",
-      "url": "https://www.youtube.com/watch?v=5AC_gIAjrtg",
-      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
-      "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
-      "channel_name": "Latent Space",
-      "channel_category": "AI Engineering",
-      "channel_weight": 1.25,
-      "published": "2026-12-18T15:00:26+00:00",
-      "views": 11297,
-      "thumb": "https://i.ytimg.com/vi/5AC_gIAjrtg/hqdefault.jpg",
-      "source": "uulf",
-      "duration_sec": null,
-      "score": 55,
-      "age_days": 4.86,
-      "topics": [
-        "ai-labs",
-        "tech-investing"
-      ],
-      "topic_details": [
-        {
-          "id": "ai-labs",
-          "label": "AI Labs",
-          "hits": [
-            "claude",
-            "agent",
-            "agents"
-          ],
-          "in_title": false
-        },
-        {
-          "id": "tech-investing",
-          "label": "Tech & Investing",
-          "hits": [
-            "ipo"
-          ],
-          "in_title": false
-        }
-      ],
-      "breakdown": {
-        "recency": 20.3,
-        "topics": 16.5,
-        "channel": 9.5,
-        "depth": 4.0,
-        "signal": 4.7
-      },
-      "summary_snippet": "When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue. A decade later and with $7.8B ARR for 2027, the problem remains evergreen: How do you organize a team's context to ship it's "
     },
     {
       "id": "6wnC6cTiHW0",
@@ -796,12 +748,12 @@
       "channel_category": "Tech & Macro",
       "channel_weight": 1.1,
       "published": "2026-12-12T02:02:43+00:00",
-      "views": 814025,
+      "views": 814637,
       "thumb": "https://i.ytimg.com/vi/6wnC6cTiHW0/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 55,
-      "age_days": 11.4,
+      "age_days": 11.65,
       "topics": [
         "ai-labs",
         "semiconductors"
@@ -828,7 +780,7 @@
         }
       ],
       "breakdown": {
-        "recency": 9.4,
+        "recency": 9.1,
         "topics": 27.9,
         "channel": 7.6,
         "depth": 4.0,
@@ -845,12 +797,12 @@
       "channel_category": "Investing",
       "channel_weight": 1.25,
       "published": "2026-12-03T13:00:01+00:00",
-      "views": 234988,
+      "views": 235679,
       "thumb": "https://i.ytimg.com/vi/eRiXHKfFoM8/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 55,
-      "age_days": 19.94,
+      "age_days": 20.19,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -887,7 +839,7 @@
         }
       ],
       "breakdown": {
-        "recency": 3.4,
+        "recency": 3.3,
         "topics": 31.8,
         "channel": 9.5,
         "depth": 4.0,
@@ -909,7 +861,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 55,
-      "age_days": 26.86,
+      "age_days": 27.11,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -955,6 +907,54 @@
       "summary_snippet": "Jason Lemkin is one of the leading SaaS investors of the last decade with a portfolio including the likes of Algolia, Talkdesk, Owner, RevenueCat, Saleloft and more. Matt Murphy is a Partner at Menlo Ventures and one of the leading enterpri"
     },
     {
+      "id": "5AC_gIAjrtg",
+      "url": "https://www.youtube.com/watch?v=5AC_gIAjrtg",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+      "channel_name": "Latent Space",
+      "channel_category": "AI Engineering",
+      "channel_weight": 1.25,
+      "published": "2026-12-18T15:00:26+00:00",
+      "views": 12382,
+      "thumb": "https://i.ytimg.com/vi/5AC_gIAjrtg/hqdefault.jpg",
+      "source": "uulf",
+      "duration_sec": null,
+      "score": 54,
+      "age_days": 5.11,
+      "topics": [
+        "ai-labs",
+        "tech-investing"
+      ],
+      "topic_details": [
+        {
+          "id": "ai-labs",
+          "label": "AI Labs",
+          "hits": [
+            "claude",
+            "agent",
+            "agents"
+          ],
+          "in_title": false
+        },
+        {
+          "id": "tech-investing",
+          "label": "Tech & Investing",
+          "hits": [
+            "ipo"
+          ],
+          "in_title": false
+        }
+      ],
+      "breakdown": {
+        "recency": 19.7,
+        "topics": 16.5,
+        "channel": 9.5,
+        "depth": 4.0,
+        "signal": 4.7
+      },
+      "summary_snippet": "When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue. A decade later and with $7.8B ARR for 2027, the problem remains evergreen: How do you organize a team's context to ship it's "
+    },
+    {
       "id": "SX1e13JPYvA",
       "url": "https://www.youtube.com/watch?v=SX1e13JPYvA",
       "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
@@ -963,12 +963,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-17T14:00:20+00:00",
-      "views": 14175,
+      "views": 15476,
       "thumb": "https://i.ytimg.com/vi/SX1e13JPYvA/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 54,
-      "age_days": 5.9,
+      "age_days": 6.15,
       "topics": [
         "ai-labs"
       ],
@@ -984,7 +984,7 @@
         }
       ],
       "breakdown": {
-        "recency": 18.0,
+        "recency": 17.5,
         "topics": 18.0,
         "channel": 9.5,
         "depth": 4.0,
@@ -1001,12 +1001,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-13T22:14:15+00:00",
-      "views": 5684,
+      "views": 5716,
       "thumb": "https://i.ytimg.com/vi/c6005rsvdAg/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 54,
-      "age_days": 9.55,
+      "age_days": 9.81,
       "topics": [
         "semiconductors",
         "tech-investing"
@@ -1031,7 +1031,7 @@
         }
       ],
       "breakdown": {
-        "recency": 11.7,
+        "recency": 11.4,
         "topics": 24.6,
         "channel": 9.5,
         "depth": 4.0,
@@ -1048,12 +1048,12 @@
       "channel_category": "VC & Tech",
       "channel_weight": 1.15,
       "published": "2026-11-21T15:35:01+00:00",
-      "views": 28597,
+      "views": 28606,
       "thumb": "https://i.ytimg.com/vi/3ZkDiDrxDeY/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 54,
-      "age_days": 31.83,
+      "age_days": 32.08,
       "topics": [
         "semiconductors",
         "nebius",
@@ -1089,7 +1089,7 @@
         }
       ],
       "breakdown": {
-        "recency": 0.9,
+        "recency": 0.8,
         "topics": 36.0,
         "channel": 8.3,
         "depth": 4.0,
@@ -1106,12 +1106,12 @@
       "channel_category": "Tech & Macro",
       "channel_weight": 1.1,
       "published": "2026-11-20T22:28:55+00:00",
-      "views": 1062634,
+      "views": 1062749,
       "thumb": "https://i.ytimg.com/vi/G5w7EyF-aFQ/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 54,
-      "age_days": 32.54,
+      "age_days": 32.8,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -1161,12 +1161,12 @@
       "channel_category": "AI & Startups",
       "channel_weight": 1.2,
       "published": "2026-11-19T12:00:19+00:00",
-      "views": 13225,
+      "views": 13252,
       "thumb": "https://i.ytimg.com/vi/_wLzJINt9iQ/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 54,
-      "age_days": 33.98,
+      "age_days": 34.23,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -1201,7 +1201,7 @@
         }
       ],
       "breakdown": {
-        "recency": 0.7,
+        "recency": 0.6,
         "topics": 36.0,
         "channel": 8.9,
         "depth": 4.0,
@@ -1218,12 +1218,12 @@
       "channel_category": "Tech & Macro",
       "channel_weight": 1.1,
       "published": "2026-11-17T22:19:53+00:00",
-      "views": 133944,
+      "views": 133980,
       "thumb": "https://i.ytimg.com/vi/1bR0gtecoHU/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 54,
-      "age_days": 35.55,
+      "age_days": 35.8,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -1275,12 +1275,12 @@
       "channel_category": "Tech & Macro",
       "channel_weight": 1.1,
       "published": "2026-11-14T02:50:18+00:00",
-      "views": 1225042,
+      "views": 1225064,
       "thumb": "https://i.ytimg.com/vi/Uv2w4VTU-iQ/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 54,
-      "age_days": 39.36,
+      "age_days": 39.62,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -1315,7 +1315,7 @@
         }
       ],
       "breakdown": {
-        "recency": 0.4,
+        "recency": 0.3,
         "topics": 36.0,
         "channel": 7.6,
         "depth": 4.0,
@@ -1332,12 +1332,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-10T21:50:44+00:00",
-      "views": 32603,
+      "views": 37153,
       "thumb": "https://i.ytimg.com/vi/BSh9_j5MtOA/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 53,
-      "age_days": 12.57,
+      "age_days": 12.82,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -1371,11 +1371,11 @@
         }
       ],
       "breakdown": {
-        "recency": 8.2,
+        "recency": 8.0,
         "topics": 26.4,
         "channel": 9.5,
         "depth": 4.0,
-        "signal": 5.2
+        "signal": 5.3
       },
       "summary_snippet": "If 100 coding agents try to build the same app, how do you pick a winner? A compiler can tell you which versions build. Which one gets a paying customer? Lovable cofounder and CTO Fabian Hedin joins Latent Space and Scott Tolinski of Syntax"
     },
@@ -1388,12 +1388,12 @@
       "channel_category": "VC & Tech",
       "channel_weight": 1.15,
       "published": "2026-11-23T15:08:03+00:00",
-      "views": 33900,
+      "views": 33907,
       "thumb": "https://i.ytimg.com/vi/mg4yo5HUMuQ/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 53,
-      "age_days": 29.85,
+      "age_days": 30.1,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -1430,7 +1430,7 @@
         }
       ],
       "breakdown": {
-        "recency": 1.1,
+        "recency": 1.0,
         "topics": 34.5,
         "channel": 8.3,
         "depth": 4.0,
@@ -1447,12 +1447,12 @@
       "channel_category": "VC & Tech",
       "channel_weight": 1.15,
       "published": "2026-11-19T15:00:34+00:00",
-      "views": 27873,
+      "views": 27877,
       "thumb": "https://i.ytimg.com/vi/RZ4BBkSZ3io/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 53,
-      "age_days": 33.86,
+      "age_days": 34.11,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -1496,54 +1496,6 @@
       "summary_snippet": "Jason Lemkin is one of the leading SaaS investors of the last decade with a portfolio including the likes of Algolia, Talkdesk, Owner, RevenueCat, Saleloft and more. Rory O’Driscoll is a General Partner @ Scale where he has led investments "
     },
     {
-      "id": "K-7ml6dpVJo",
-      "url": "https://www.youtube.com/watch?v=K-7ml6dpVJo",
-      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
-      "channel_id": "UCSI7h9hydQ40K5MJHnCrQvw",
-      "channel_name": "No Priors",
-      "channel_category": "AI & Startups",
-      "channel_weight": 1.2,
-      "published": "2026-12-12T02:05:05+00:00",
-      "views": 10401,
-      "thumb": "https://i.ytimg.com/vi/K-7ml6dpVJo/hqdefault.jpg",
-      "source": "uulf",
-      "duration_sec": null,
-      "score": 52,
-      "age_days": 11.39,
-      "topics": [
-        "ai-labs",
-        "tech-investing"
-      ],
-      "topic_details": [
-        {
-          "id": "ai-labs",
-          "label": "AI Labs",
-          "hits": [
-            "agent"
-          ],
-          "in_title": true
-        },
-        {
-          "id": "tech-investing",
-          "label": "Tech & Investing",
-          "hits": [
-            "founder",
-            "enterprise",
-            "software"
-          ],
-          "in_title": false
-        }
-      ],
-      "breakdown": {
-        "recency": 9.4,
-        "topics": 24.6,
-        "channel": 8.9,
-        "depth": 4.0,
-        "signal": 4.6
-      },
-      "summary_snippet": "Cognition went from zero to $1.3 billion of revenue in two years. Scott Wu, co-founder and CEO of Cognition, breaks down how Devin, their AI software engineer, is reshaping enterprise AI, software engineering, and cybersecurity. Scott joins"
-    },
-    {
       "id": "JxMjFeuXS3w",
       "url": "https://www.youtube.com/watch?v=JxMjFeuXS3w",
       "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
@@ -1552,12 +1504,12 @@
       "channel_category": "Tech & Macro",
       "channel_weight": 1.1,
       "published": "2026-12-05T00:38:03+00:00",
-      "views": 908223,
+      "views": 908413,
       "thumb": "https://i.ytimg.com/vi/JxMjFeuXS3w/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 52,
-      "age_days": 18.45,
+      "age_days": 18.71,
       "topics": [
         "semiconductors",
         "tech-investing"
@@ -1583,7 +1535,7 @@
         }
       ],
       "breakdown": {
-        "recency": 4.1,
+        "recency": 4.0,
         "topics": 30.0,
         "channel": 7.6,
         "depth": 4.0,
@@ -1600,12 +1552,12 @@
       "channel_category": "Semiconductors & AI",
       "channel_weight": 1.4,
       "published": "2026-11-24T23:30:13+00:00",
-      "views": 26404,
+      "views": 26413,
       "thumb": "https://i.ytimg.com/vi/FBtUWwlaBoY/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 52,
-      "age_days": 28.5,
+      "age_days": 28.75,
       "topics": [
         "semiconductors",
         "micron"
@@ -1632,13 +1584,61 @@
         }
       ],
       "breakdown": {
-        "recency": 1.3,
+        "recency": 1.2,
         "topics": 30.1,
         "channel": 11.5,
         "depth": 4.0,
         "signal": 5.1
       },
       "summary_snippet": "\"We actually build chips every three months. Like we literally tape out a new chip.\" Naveen Rao has built two AI companies and sold them both: Nervana to Intel and MosaicML to Databricks. His third, Unconventional AI, looks nothing like eit"
+    },
+    {
+      "id": "K-7ml6dpVJo",
+      "url": "https://www.youtube.com/watch?v=K-7ml6dpVJo",
+      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+      "channel_id": "UCSI7h9hydQ40K5MJHnCrQvw",
+      "channel_name": "No Priors",
+      "channel_category": "AI & Startups",
+      "channel_weight": 1.2,
+      "published": "2026-12-12T02:05:05+00:00",
+      "views": 10473,
+      "thumb": "https://i.ytimg.com/vi/K-7ml6dpVJo/hqdefault.jpg",
+      "source": "uulf",
+      "duration_sec": null,
+      "score": 51,
+      "age_days": 11.65,
+      "topics": [
+        "ai-labs",
+        "tech-investing"
+      ],
+      "topic_details": [
+        {
+          "id": "ai-labs",
+          "label": "AI Labs",
+          "hits": [
+            "agent"
+          ],
+          "in_title": true
+        },
+        {
+          "id": "tech-investing",
+          "label": "Tech & Investing",
+          "hits": [
+            "founder",
+            "enterprise",
+            "software"
+          ],
+          "in_title": false
+        }
+      ],
+      "breakdown": {
+        "recency": 9.1,
+        "topics": 24.6,
+        "channel": 8.9,
+        "depth": 4.0,
+        "signal": 4.6
+      },
+      "summary_snippet": "Cognition went from zero to $1.3 billion of revenue in two years. Scott Wu, co-founder and CEO of Cognition, breaks down how Devin, their AI software engineer, is reshaping enterprise AI, software engineering, and cybersecurity. Scott joins"
     },
     {
       "id": "wyM8cSv85hk",
@@ -1649,12 +1649,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-04T04:28:32+00:00",
-      "views": 143377,
+      "views": 143640,
       "thumb": "https://i.ytimg.com/vi/wyM8cSv85hk/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 51,
-      "age_days": 19.29,
+      "age_days": 19.55,
       "topics": [
         "ai-labs",
         "semiconductors"
@@ -1680,7 +1680,7 @@
         }
       ],
       "breakdown": {
-        "recency": 3.7,
+        "recency": 3.6,
         "topics": 27.9,
         "channel": 9.5,
         "depth": 4.0,
@@ -1697,12 +1697,12 @@
       "channel_category": "VC & Tech",
       "channel_weight": 1.15,
       "published": "2026-11-28T15:00:26+00:00",
-      "views": 13380,
+      "views": 13389,
       "thumb": "https://i.ytimg.com/vi/DJ6TPvs9NWw/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 51,
-      "age_days": 24.86,
+      "age_days": 25.11,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -1756,16 +1756,16 @@
       "channel_category": "Investing",
       "channel_weight": 1.25,
       "published": "2026-12-22T13:00:09+00:00",
-      "views": 4333,
+      "views": 4728,
       "thumb": "https://i.ytimg.com/vi/RtpUypVOF_I/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
-      "score": 50,
-      "age_days": 0.94,
+      "score": 49,
+      "age_days": 1.19,
       "topics": [],
       "topic_details": [],
       "breakdown": {
-        "recency": 32.2,
+        "recency": 31.3,
         "topics": 0.0,
         "channel": 9.5,
         "depth": 4.0,
@@ -1782,12 +1782,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-04T18:58:54+00:00",
-      "views": 19447,
+      "views": 19450,
       "thumb": "https://i.ytimg.com/vi/fJ9ikum0zaA/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 49,
-      "age_days": 18.69,
+      "age_days": 18.94,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -1822,7 +1822,7 @@
         }
       ],
       "breakdown": {
-        "recency": 4.0,
+        "recency": 3.9,
         "topics": 26.4,
         "channel": 9.5,
         "depth": 4.0,
@@ -1839,12 +1839,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-01T20:17:41+00:00",
-      "views": 10832,
+      "views": 10838,
       "thumb": "https://i.ytimg.com/vi/RxhG9QCs7bI/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 49,
-      "age_days": 21.64,
+      "age_days": 21.89,
       "topics": [
         "ai-labs",
         "semiconductors"
@@ -1871,7 +1871,7 @@
         }
       ],
       "breakdown": {
-        "recency": 2.8,
+        "recency": 2.7,
         "topics": 27.9,
         "channel": 9.5,
         "depth": 4.0,
@@ -1888,12 +1888,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-08T16:00:27+00:00",
-      "views": 2967,
+      "views": 2971,
       "thumb": "https://i.ytimg.com/vi/RgKcyG61-3Y/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 48,
-      "age_days": 14.81,
+      "age_days": 15.07,
       "topics": [
         "ai-labs",
         "tech-investing"
@@ -1918,39 +1918,13 @@
         }
       ],
       "breakdown": {
-        "recency": 6.3,
+        "recency": 6.1,
         "topics": 24.6,
         "channel": 9.5,
         "depth": 4.0,
         "signal": 4.0
       },
       "summary_snippet": "Apify paid developers over $2 million in October, four times what it paid a year earlier. What are people buying? Often it’s a small piece of software that does one job, like pulling event listings from Luma. At AI Engineer CODE, Apify cofo"
-    },
-    {
-      "id": "DOG2lmRNMdA",
-      "url": "https://www.youtube.com/watch?v=DOG2lmRNMdA",
-      "title": "Onsens versus Geothermal Energy in Japan",
-      "channel_id": "UC1LpsuAUaKoMzzJSEt5WImw",
-      "channel_name": "Asianometry",
-      "channel_category": "Semiconductors & Tech",
-      "channel_weight": 1.3,
-      "published": "2026-12-20T23:00:39+00:00",
-      "views": 156645,
-      "thumb": "https://i.ytimg.com/vi/DOG2lmRNMdA/hqdefault.jpg",
-      "source": "uulf",
-      "duration_sec": null,
-      "score": 47,
-      "age_days": 2.52,
-      "topics": [],
-      "topic_details": [],
-      "breakdown": {
-        "recency": 26.8,
-        "topics": 0.0,
-        "channel": 10.2,
-        "depth": 4.0,
-        "signal": 6.0
-      },
-      "summary_snippet": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel fr"
     },
     {
       "id": "KpqDOP3YoTo",
@@ -1961,12 +1935,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-04T17:34:33+00:00",
-      "views": 38973,
+      "views": 40987,
       "thumb": "https://i.ytimg.com/vi/KpqDOP3YoTo/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 47,
-      "age_days": 18.75,
+      "age_days": 19.0,
       "topics": [
         "ai-labs",
         "tech-investing"
@@ -1991,7 +1965,7 @@
         }
       ],
       "breakdown": {
-        "recency": 4.0,
+        "recency": 3.8,
         "topics": 24.6,
         "channel": 9.5,
         "depth": 4.0,
@@ -2008,12 +1982,12 @@
       "channel_category": "Investing",
       "channel_weight": 1.25,
       "published": "2026-11-24T13:37:59+00:00",
-      "views": 51251,
+      "views": 51270,
       "thumb": "https://i.ytimg.com/vi/efoZj_7oVJs/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 47,
-      "age_days": 28.91,
+      "age_days": 29.17,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -2057,6 +2031,32 @@
       "summary_snippet": "In this episode of Invest Like The Best, Patrick O'Shaughnessy sits down with Scott Wu, co-founder and CEO of Cognition, the company behind the AI software engineer Devin, two years after his first appearance on the show. Recorded the day C"
     },
     {
+      "id": "DOG2lmRNMdA",
+      "url": "https://www.youtube.com/watch?v=DOG2lmRNMdA",
+      "title": "Onsens versus Geothermal Energy in Japan",
+      "channel_id": "UC1LpsuAUaKoMzzJSEt5WImw",
+      "channel_name": "Asianometry",
+      "channel_category": "Semiconductors & Tech",
+      "channel_weight": 1.3,
+      "published": "2026-12-20T23:00:39+00:00",
+      "views": 160370,
+      "thumb": "https://i.ytimg.com/vi/DOG2lmRNMdA/hqdefault.jpg",
+      "source": "uulf",
+      "duration_sec": null,
+      "score": 46,
+      "age_days": 2.78,
+      "topics": [],
+      "topic_details": [],
+      "breakdown": {
+        "recency": 26.0,
+        "topics": 0.0,
+        "channel": 10.2,
+        "depth": 4.0,
+        "signal": 6.0
+      },
+      "summary_snippet": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel fr"
+    },
+    {
       "id": "JEXN5KyWSNk",
       "url": "https://www.youtube.com/watch?v=JEXN5KyWSNk",
       "title": "Why Pre-Seed Funds Don't Make Sense and Are BS | Missing Etched and Hugging Face | Ed Lando",
@@ -2065,12 +2065,12 @@
       "channel_category": "VC & Tech",
       "channel_weight": 1.15,
       "published": "2026-12-19T15:00:04+00:00",
-      "views": 12680,
+      "views": 12874,
       "thumb": "https://i.ytimg.com/vi/JEXN5KyWSNk/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 46,
-      "age_days": 3.86,
+      "age_days": 4.11,
       "topics": [
         "tech-investing"
       ],
@@ -2087,89 +2087,13 @@
         }
       ],
       "breakdown": {
-        "recency": 22.9,
+        "recency": 22.2,
         "topics": 6.6,
         "channel": 8.3,
         "depth": 4.0,
         "signal": 4.7
       },
       "summary_snippet": "Ed Lando is the most prolific angel investor in history. Ed has written 1,150 angel checks over the last decade. Today, he and his team write two new checks per week. Ed has invested in the first rounds of Ramp, Modern Treasury, Misfits Mar"
-    },
-    {
-      "id": "mWmSEsssR9Y",
-      "url": "https://www.youtube.com/watch?v=mWmSEsssR9Y",
-      "title": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
-      "channel_id": "UCSI7h9hydQ40K5MJHnCrQvw",
-      "channel_name": "No Priors",
-      "channel_category": "AI & Startups",
-      "channel_weight": 1.2,
-      "published": "2026-12-17T11:00:15+00:00",
-      "views": 42399,
-      "thumb": "https://i.ytimg.com/vi/mWmSEsssR9Y/hqdefault.jpg",
-      "source": "uulf",
-      "duration_sec": null,
-      "score": 46,
-      "age_days": 6.02,
-      "topics": [
-        "ai-labs"
-      ],
-      "topic_details": [
-        {
-          "id": "ai-labs",
-          "label": "AI Labs",
-          "hits": [
-            "claude"
-          ],
-          "in_title": false
-        }
-      ],
-      "breakdown": {
-        "recency": 17.7,
-        "topics": 9.9,
-        "channel": 8.9,
-        "depth": 4.0,
-        "signal": 5.3
-      },
-      "summary_snippet": "AI didn’t just get faster this year—we may have seen decades, if not a century, of progress in a single month. So what happens when that speed hits biology, robotics, hardware, and cybersecurity all at once? In this end-of-year episode, Ela"
-    },
-    {
-      "id": "YYp8i_GjTSA",
-      "url": "https://www.youtube.com/watch?v=YYp8i_GjTSA",
-      "title": "What 15 Years at Warren Buffett's Side Taught Todd Combs",
-      "channel_id": "UCpQBb0fToph3jrDulwz1iUQ",
-      "channel_name": "Invest Like The Best",
-      "channel_category": "Investing",
-      "channel_weight": 1.25,
-      "published": "2026-12-15T13:00:08+00:00",
-      "views": 239352,
-      "thumb": "https://i.ytimg.com/vi/YYp8i_GjTSA/hqdefault.jpg",
-      "source": "uulf",
-      "duration_sec": null,
-      "score": 46,
-      "age_days": 7.94,
-      "topics": [
-        "tech-investing"
-      ],
-      "topic_details": [
-        {
-          "id": "tech-investing",
-          "label": "Tech & Investing",
-          "hits": [
-            "investment",
-            "buffett",
-            "berkshire"
-          ],
-          "in_title": true
-        }
-      ],
-      "breakdown": {
-        "recency": 14.1,
-        "topics": 12.0,
-        "channel": 9.5,
-        "depth": 4.0,
-        "signal": 6.0
-      },
-      "summary_snippet": "In this episode of Invest Like The Best, Patrick O'Shaughnessy sits down with Todd Combs, who spent 15 years at Warren Buffett's side at Berkshire Hathaway and now leads the Strategic Investment Group within JPMorganChase's $1.5 trillion Se"
     },
     {
       "id": "YjTriVKrMnI",
@@ -2180,12 +2104,12 @@
       "channel_category": "VC & Tech",
       "channel_weight": 1.15,
       "published": "2026-12-05T15:00:08+00:00",
-      "views": 29820,
+      "views": 29848,
       "thumb": "https://i.ytimg.com/vi/YjTriVKrMnI/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 46,
-      "age_days": 17.86,
+      "age_days": 18.11,
       "topics": [
         "semiconductors",
         "tech-investing"
@@ -2214,7 +2138,7 @@
         }
       ],
       "breakdown": {
-        "recency": 4.4,
+        "recency": 4.3,
         "topics": 24.6,
         "channel": 8.3,
         "depth": 4.0,
@@ -2231,12 +2155,12 @@
       "channel_category": "Semiconductors & AI",
       "channel_weight": 1.4,
       "published": "2026-11-13T15:18:52+00:00",
-      "views": 37332,
+      "views": 37341,
       "thumb": "https://i.ytimg.com/vi/2jqSNHWdHEY/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 46,
-      "age_days": 39.84,
+      "age_days": 40.1,
       "topics": [
         "semiconductors",
         "tech-investing"
@@ -2270,6 +2194,167 @@
       "summary_snippet": "Emergency pod. Hours after NVIDIA announced that Jensen Huang has resigned as CEO, with CFO Colette Kress named interim CEO, Jordan Nanos (@JordanNanos) sits down with Dylan Patel (@dylan522p) and ChinaTalk's Jordan Schneider (@jordanschnyc"
     },
     {
+      "id": "mWmSEsssR9Y",
+      "url": "https://www.youtube.com/watch?v=mWmSEsssR9Y",
+      "title": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
+      "channel_id": "UCSI7h9hydQ40K5MJHnCrQvw",
+      "channel_name": "No Priors",
+      "channel_category": "AI & Startups",
+      "channel_weight": 1.2,
+      "published": "2026-12-17T11:00:15+00:00",
+      "views": 42952,
+      "thumb": "https://i.ytimg.com/vi/mWmSEsssR9Y/hqdefault.jpg",
+      "source": "uulf",
+      "duration_sec": null,
+      "score": 45,
+      "age_days": 6.28,
+      "topics": [
+        "ai-labs"
+      ],
+      "topic_details": [
+        {
+          "id": "ai-labs",
+          "label": "AI Labs",
+          "hits": [
+            "claude"
+          ],
+          "in_title": false
+        }
+      ],
+      "breakdown": {
+        "recency": 17.2,
+        "topics": 9.9,
+        "channel": 8.9,
+        "depth": 4.0,
+        "signal": 5.3
+      },
+      "summary_snippet": "AI didn’t just get faster this year—we may have seen decades, if not a century, of progress in a single month. So what happens when that speed hits biology, robotics, hardware, and cybersecurity all at once? In this end-of-year episode, Ela"
+    },
+    {
+      "id": "YYp8i_GjTSA",
+      "url": "https://www.youtube.com/watch?v=YYp8i_GjTSA",
+      "title": "What 15 Years at Warren Buffett's Side Taught Todd Combs",
+      "channel_id": "UCpQBb0fToph3jrDulwz1iUQ",
+      "channel_name": "Invest Like The Best",
+      "channel_category": "Investing",
+      "channel_weight": 1.25,
+      "published": "2026-12-15T13:00:08+00:00",
+      "views": 241519,
+      "thumb": "https://i.ytimg.com/vi/YYp8i_GjTSA/hqdefault.jpg",
+      "source": "uulf",
+      "duration_sec": null,
+      "score": 45,
+      "age_days": 8.19,
+      "topics": [
+        "tech-investing"
+      ],
+      "topic_details": [
+        {
+          "id": "tech-investing",
+          "label": "Tech & Investing",
+          "hits": [
+            "investment",
+            "buffett",
+            "berkshire"
+          ],
+          "in_title": true
+        }
+      ],
+      "breakdown": {
+        "recency": 13.7,
+        "topics": 12.0,
+        "channel": 9.5,
+        "depth": 4.0,
+        "signal": 6.0
+      },
+      "summary_snippet": "In this episode of Invest Like The Best, Patrick O'Shaughnessy sits down with Todd Combs, who spent 15 years at Warren Buffett's side at Berkshire Hathaway and now leads the Strategic Investment Group within JPMorganChase's $1.5 trillion Se"
+    },
+    {
+      "id": "D3dB9OAHXSE",
+      "url": "https://www.youtube.com/watch?v=D3dB9OAHXSE",
+      "title": "Ep. 046 - Amazon Built an SRAM Chip to Sell Fast Tokens (AI Accelerators/ AWS re:Invent)",
+      "channel_id": "UCf_KhBXw5TIV0A7butjgFhg",
+      "channel_name": "SemiAnalysis",
+      "channel_category": "Semiconductors & AI",
+      "channel_weight": 1.4,
+      "published": "2026-12-08T18:35:21+00:00",
+      "views": 9439,
+      "thumb": "https://i.ytimg.com/vi/D3dB9OAHXSE/hqdefault.jpg",
+      "source": "uulf",
+      "duration_sec": null,
+      "score": 44,
+      "age_days": 14.96,
+      "topics": [
+        "semiconductors"
+      ],
+      "topic_details": [
+        {
+          "id": "semiconductors",
+          "label": "Semiconductors",
+          "hits": [
+            "chip",
+            "nvidia",
+            "datacenter"
+          ],
+          "in_title": true
+        }
+      ],
+      "breakdown": {
+        "recency": 6.2,
+        "topics": 18.0,
+        "channel": 11.5,
+        "depth": 4.0,
+        "signal": 4.6
+      },
+      "summary_snippet": "Amazon walked into re:Invent 2026 with Trainium3SR, an SRAM decode chip that packs 4 GB of SRAM into each package, almost an order of magnitude more than the 500 MB on NVIDIA's Groq LP30. Until now Amazon paired Trainium for prefill with Ce"
+    },
+    {
+      "id": "f-D4266zN_U",
+      "url": "https://www.youtube.com/watch?v=f-D4266zN_U",
+      "title": "Mr. Amodei, tear down this wall",
+      "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
+      "channel_name": "Dwarkesh Podcast",
+      "channel_category": "AI & Deep Dives",
+      "channel_weight": 1.35,
+      "published": "2026-12-02T19:25:15+00:00",
+      "views": 316365,
+      "thumb": "https://i.ytimg.com/vi/f-D4266zN_U/hqdefault.jpg",
+      "source": "uulf",
+      "duration_sec": null,
+      "score": 44,
+      "age_days": 20.92,
+      "topics": [
+        "ai-labs",
+        "semiconductors"
+      ],
+      "topic_details": [
+        {
+          "id": "ai-labs",
+          "label": "AI Labs",
+          "hits": [
+            "alignment"
+          ],
+          "in_title": false
+        },
+        {
+          "id": "semiconductors",
+          "label": "Semiconductors",
+          "hits": [
+            "intel"
+          ],
+          "in_title": false
+        }
+      ],
+      "breakdown": {
+        "recency": 3.1,
+        "topics": 19.8,
+        "channel": 10.8,
+        "depth": 4.0,
+        "signal": 6.0
+      },
+      "summary_snippet": "Read the essay here: https://www.dwarkesh.com/p/no-internal-external-gap (00:00:00) – Too dangerous for the public, too dangerous for RSI (00:04:02) – By default, the gap between the best internal and external models will increase (00:06:55"
+    },
+    {
       "id": "YpNnUfXKhHI",
       "url": "https://www.youtube.com/watch?v=YpNnUfXKhHI",
       "title": "Factory CRO: How to Close $10M+ Deals in Months & Why AI Sales Salaries Are Insane",
@@ -2278,12 +2363,12 @@
       "channel_category": "VC & Tech",
       "channel_weight": 1.15,
       "published": "2026-12-12T15:00:20+00:00",
-      "views": 18958,
+      "views": 19037,
       "thumb": "https://i.ytimg.com/vi/YpNnUfXKhHI/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
-      "score": 44,
-      "age_days": 10.86,
+      "score": 43,
+      "age_days": 11.11,
       "topics": [
         "ai-labs",
         "tech-investing"
@@ -2308,98 +2393,13 @@
         }
       ],
       "breakdown": {
-        "recency": 10.0,
+        "recency": 9.7,
         "topics": 16.5,
         "channel": 8.3,
         "depth": 4.0,
         "signal": 4.9
       },
       "summary_snippet": "Marcello Gallo is the CRO @ Factory, the company that has scaled to $100M in ARR in just 11 months providing AI coding agents to the world's largest companies. Prior to Factory, he was CRO at Sigma, where he helped drive 300% growth in annu"
-    },
-    {
-      "id": "D3dB9OAHXSE",
-      "url": "https://www.youtube.com/watch?v=D3dB9OAHXSE",
-      "title": "Ep. 046 - Amazon Built an SRAM Chip to Sell Fast Tokens (AI Accelerators/ AWS re:Invent)",
-      "channel_id": "UCf_KhBXw5TIV0A7butjgFhg",
-      "channel_name": "SemiAnalysis",
-      "channel_category": "Semiconductors & AI",
-      "channel_weight": 1.4,
-      "published": "2026-12-08T18:35:21+00:00",
-      "views": 9427,
-      "thumb": "https://i.ytimg.com/vi/D3dB9OAHXSE/hqdefault.jpg",
-      "source": "uulf",
-      "duration_sec": null,
-      "score": 44,
-      "age_days": 14.71,
-      "topics": [
-        "semiconductors"
-      ],
-      "topic_details": [
-        {
-          "id": "semiconductors",
-          "label": "Semiconductors",
-          "hits": [
-            "chip",
-            "nvidia",
-            "datacenter"
-          ],
-          "in_title": true
-        }
-      ],
-      "breakdown": {
-        "recency": 6.4,
-        "topics": 18.0,
-        "channel": 11.5,
-        "depth": 4.0,
-        "signal": 4.6
-      },
-      "summary_snippet": "Amazon walked into re:Invent 2026 with Trainium3SR, an SRAM decode chip that packs 4 GB of SRAM into each package, almost an order of magnitude more than the 500 MB on NVIDIA's Groq LP30. Until now Amazon paired Trainium for prefill with Ce"
-    },
-    {
-      "id": "f-D4266zN_U",
-      "url": "https://www.youtube.com/watch?v=f-D4266zN_U",
-      "title": "Mr. Amodei, tear down this wall",
-      "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
-      "channel_name": "Dwarkesh Podcast",
-      "channel_category": "AI & Deep Dives",
-      "channel_weight": 1.35,
-      "published": "2026-12-02T19:25:15+00:00",
-      "views": 316140,
-      "thumb": "https://i.ytimg.com/vi/f-D4266zN_U/hqdefault.jpg",
-      "source": "uulf",
-      "duration_sec": null,
-      "score": 44,
-      "age_days": 20.67,
-      "topics": [
-        "ai-labs",
-        "semiconductors"
-      ],
-      "topic_details": [
-        {
-          "id": "ai-labs",
-          "label": "AI Labs",
-          "hits": [
-            "alignment"
-          ],
-          "in_title": false
-        },
-        {
-          "id": "semiconductors",
-          "label": "Semiconductors",
-          "hits": [
-            "intel"
-          ],
-          "in_title": false
-        }
-      ],
-      "breakdown": {
-        "recency": 3.2,
-        "topics": 19.8,
-        "channel": 10.8,
-        "depth": 4.0,
-        "signal": 6.0
-      },
-      "summary_snippet": "Read the essay here: https://www.dwarkesh.com/p/no-internal-external-gap (00:00:00) – Too dangerous for the public, too dangerous for RSI (00:04:02) – By default, the gap between the best internal and external models will increase (00:06:55"
     },
     {
       "id": "Ygv9N0p7CL8",
@@ -2410,12 +2410,12 @@
       "channel_category": "VC & Tech",
       "channel_weight": 1.15,
       "published": "2026-12-10T15:00:22+00:00",
-      "views": 24721,
+      "views": 24745,
       "thumb": "https://i.ytimg.com/vi/Ygv9N0p7CL8/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 42,
-      "age_days": 12.86,
+      "age_days": 13.11,
       "topics": [
         "semiconductors",
         "tech-investing"
@@ -2440,7 +2440,7 @@
         }
       ],
       "breakdown": {
-        "recency": 7.9,
+        "recency": 7.7,
         "topics": 16.5,
         "channel": 8.3,
         "depth": 4.0,
@@ -2457,12 +2457,12 @@
       "channel_category": "Semiconductors & AI",
       "channel_weight": 1.4,
       "published": "2026-12-01T12:00:27+00:00",
-      "views": 6464,
+      "views": 6467,
       "thumb": "https://i.ytimg.com/vi/X2IVZrwLs9s/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 42,
-      "age_days": 21.98,
+      "age_days": 22.23,
       "topics": [
         "ai-labs",
         "semiconductors"
@@ -2488,7 +2488,7 @@
         }
       ],
       "breakdown": {
-        "recency": 2.7,
+        "recency": 2.6,
         "topics": 19.8,
         "channel": 11.5,
         "depth": 4.0,
@@ -2505,12 +2505,12 @@
       "channel_category": "AI & Deep Dives",
       "channel_weight": 1.35,
       "published": "2026-11-16T18:08:23+00:00",
-      "views": 724604,
+      "views": 725245,
       "thumb": "https://i.ytimg.com/vi/SyHM5hNPAEo/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 41,
-      "age_days": 36.72,
+      "age_days": 36.98,
       "topics": [
         "ai-labs",
         "semiconductors"
@@ -2553,12 +2553,12 @@
       "channel_category": "VC & Tech",
       "channel_weight": 1.15,
       "published": "2026-12-07T14:59:21+00:00",
-      "views": 98784,
+      "views": 98951,
       "thumb": "https://i.ytimg.com/vi/PJl4T1vZ-nI/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 40,
-      "age_days": 15.86,
+      "age_days": 16.11,
       "topics": [
         "ai-labs",
         "tech-investing"
@@ -2583,7 +2583,7 @@
         }
       ],
       "breakdown": {
-        "recency": 5.6,
+        "recency": 5.4,
         "topics": 16.5,
         "channel": 8.3,
         "depth": 4.0,
@@ -2600,12 +2600,12 @@
       "channel_category": "Semiconductors & AI",
       "channel_weight": 1.4,
       "published": "2026-11-20T12:00:05+00:00",
-      "views": 144234,
+      "views": 144264,
       "thumb": "https://i.ytimg.com/vi/P3ZaQEhnxvg/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 40,
-      "age_days": 32.98,
+      "age_days": 33.23,
       "topics": [
         "semiconductors"
       ],
@@ -2639,12 +2639,12 @@
       "channel_category": "Semiconductors & Tech",
       "channel_weight": 1.3,
       "published": "2026-11-15T23:00:35+00:00",
-      "views": 310355,
+      "views": 310395,
       "thumb": "https://i.ytimg.com/vi/ZQ_1cH6_2N4/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 39,
-      "age_days": 37.52,
+      "age_days": 37.78,
       "topics": [
         "semiconductors"
       ],
@@ -2676,12 +2676,12 @@
       "channel_category": "VC & Tech",
       "channel_weight": 1.15,
       "published": "2026-12-03T15:00:31+00:00",
-      "views": 26561,
+      "views": 26571,
       "thumb": "https://i.ytimg.com/vi/fhVLtBTbe9A/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 37,
-      "age_days": 19.86,
+      "age_days": 20.11,
       "topics": [
         "ai-labs",
         "tech-investing"
@@ -2706,7 +2706,7 @@
         }
       ],
       "breakdown": {
-        "recency": 3.5,
+        "recency": 3.4,
         "topics": 16.5,
         "channel": 8.3,
         "depth": 4.0,
@@ -2723,12 +2723,12 @@
       "channel_category": "VC & Tech",
       "channel_weight": 1.15,
       "published": "2026-12-14T15:02:17+00:00",
-      "views": 13293,
+      "views": 13327,
       "thumb": "https://i.ytimg.com/vi/6j05Rs-XxrA/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 36,
-      "age_days": 8.85,
+      "age_days": 9.11,
       "topics": [
         "tech-investing"
       ],
@@ -2746,7 +2746,7 @@
         }
       ],
       "breakdown": {
-        "recency": 12.7,
+        "recency": 12.3,
         "topics": 6.6,
         "channel": 8.3,
         "depth": 4.0,
@@ -2763,12 +2763,12 @@
       "channel_category": "AI & Startups",
       "channel_weight": 1.2,
       "published": "2026-11-12T11:00:17+00:00",
-      "views": 12115,
+      "views": 12168,
       "thumb": "https://i.ytimg.com/vi/IiKf3BgBezE/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 36,
-      "age_days": 41.02,
+      "age_days": 41.28,
       "topics": [
         "semiconductors"
       ],
@@ -2793,32 +2793,6 @@
       "summary_snippet": "Drug discovery and development has long relied on expensive, time-consuming empirical trial and error. By shifting the discovery process onto computers, Isomorphic Labs wants to fundamentally change medicine from a process of discovery to o"
     },
     {
-      "id": "s74HmD5gonE",
-      "url": "https://www.youtube.com/watch?v=s74HmD5gonE",
-      "title": "Why Airlines Don’t Make Airplanes",
-      "channel_id": "UC1LpsuAUaKoMzzJSEt5WImw",
-      "channel_name": "Asianometry",
-      "channel_category": "Semiconductors & Tech",
-      "channel_weight": 1.3,
-      "published": "2026-12-13T23:00:10+00:00",
-      "views": 126477,
-      "thumb": "https://i.ytimg.com/vi/s74HmD5gonE/hqdefault.jpg",
-      "source": "uulf",
-      "duration_sec": null,
-      "score": 32,
-      "age_days": 9.52,
-      "topics": [],
-      "topic_details": [],
-      "breakdown": {
-        "recency": 11.7,
-        "topics": 0.0,
-        "channel": 10.2,
-        "depth": 4.0,
-        "signal": 5.9
-      },
-      "summary_snippet": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel fr"
-    },
-    {
       "id": "TbKkN1cesTo",
       "url": "https://www.youtube.com/watch?v=TbKkN1cesTo",
       "title": "An honest conversation about what's happening in AI",
@@ -2827,12 +2801,12 @@
       "channel_category": "AI & Deep Dives",
       "channel_weight": 1.35,
       "published": "2026-11-27T18:33:23+00:00",
-      "views": 1064875,
+      "views": 1066681,
       "thumb": "https://i.ytimg.com/vi/TbKkN1cesTo/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 32,
-      "age_days": 25.71,
+      "age_days": 25.96,
       "topics": [
         "semiconductors"
       ],
@@ -2864,12 +2838,12 @@
       "channel_category": "AI & Deep Dives",
       "channel_weight": 1.35,
       "published": "2026-11-24T21:43:11+00:00",
-      "views": 343405,
+      "views": 343599,
       "thumb": "https://i.ytimg.com/vi/Em6tbhj9o6A/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 32,
-      "age_days": 28.58,
+      "age_days": 28.83,
       "topics": [
         "ai-labs"
       ],
@@ -2894,6 +2868,32 @@
       "summary_snippet": "I read your comments. Link to the original essay: https://www.youtube.com/watch?v=1NHPDzpfR6Y (00:00:00) – “Do you have a real job?” (00:02:41) – Cindy Wu: Is AI research a verifiable domain? (00:11:10) – corsaren: The overarching objection"
     },
     {
+      "id": "s74HmD5gonE",
+      "url": "https://www.youtube.com/watch?v=s74HmD5gonE",
+      "title": "Why Airlines Don’t Make Airplanes",
+      "channel_id": "UC1LpsuAUaKoMzzJSEt5WImw",
+      "channel_name": "Asianometry",
+      "channel_category": "Semiconductors & Tech",
+      "channel_weight": 1.3,
+      "published": "2026-12-13T23:00:10+00:00",
+      "views": 127104,
+      "thumb": "https://i.ytimg.com/vi/s74HmD5gonE/hqdefault.jpg",
+      "source": "uulf",
+      "duration_sec": null,
+      "score": 31,
+      "age_days": 9.78,
+      "topics": [],
+      "topic_details": [],
+      "breakdown": {
+        "recency": 11.4,
+        "topics": 0.0,
+        "channel": 10.2,
+        "depth": 4.0,
+        "signal": 5.9
+      },
+      "summary_snippet": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel fr"
+    },
+    {
       "id": "iwFT7xz97f0",
       "url": "https://www.youtube.com/watch?v=iwFT7xz97f0",
       "title": "Why an AI Crash Could Be the Best Thing for VC | Why the Mega Platforms Have Won | David Clark",
@@ -2902,12 +2902,12 @@
       "channel_category": "VC & Tech",
       "channel_weight": 1.15,
       "published": "2026-11-30T15:00:19+00:00",
-      "views": 14255,
+      "views": 14260,
       "thumb": "https://i.ytimg.com/vi/iwFT7xz97f0/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 31,
-      "age_days": 22.86,
+      "age_days": 23.11,
       "topics": [
         "tech-investing"
       ],
@@ -2941,12 +2941,12 @@
       "channel_category": "AI & Deep Dives",
       "channel_weight": 1.35,
       "published": "2026-11-13T18:37:05+00:00",
-      "views": 1120231,
+      "views": 1120775,
       "thumb": "https://i.ytimg.com/vi/1NHPDzpfR6Y/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 31,
-      "age_days": 39.71,
+      "age_days": 39.96,
       "topics": [
         "semiconductors"
       ],
@@ -2978,12 +2978,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-07T22:57:31+00:00",
-      "views": 4513,
+      "views": 4518,
       "thumb": "https://i.ytimg.com/vi/Ra9R_egIXLQ/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 30,
-      "age_days": 15.52,
+      "age_days": 15.78,
       "topics": [
         "tech-investing"
       ],
@@ -2998,7 +2998,7 @@
         }
       ],
       "breakdown": {
-        "recency": 5.8,
+        "recency": 5.6,
         "topics": 6.6,
         "channel": 9.5,
         "depth": 4.0,
@@ -3015,16 +3015,16 @@
       "channel_category": "Semiconductors & Tech",
       "channel_weight": 1.3,
       "published": "2026-12-10T23:00:06+00:00",
-      "views": 204089,
+      "views": 204561,
       "thumb": "https://i.ytimg.com/vi/82bDdAJ_UnI/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 28,
-      "age_days": 12.52,
+      "age_days": 12.78,
       "topics": [],
       "topic_details": [],
       "breakdown": {
-        "recency": 8.3,
+        "recency": 8.0,
         "topics": 0.0,
         "channel": 10.2,
         "depth": 4.0,
@@ -3041,12 +3041,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-03T02:14:34+00:00",
-      "views": 5028,
+      "views": 5030,
       "thumb": "https://i.ytimg.com/vi/lOqm7UGEbwo/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 28,
-      "age_days": 20.39,
+      "age_days": 20.64,
       "topics": [
         "tech-investing"
       ],
@@ -3062,7 +3062,7 @@
         }
       ],
       "breakdown": {
-        "recency": 3.3,
+        "recency": 3.2,
         "topics": 6.6,
         "channel": 9.5,
         "depth": 4.0,
@@ -3079,12 +3079,12 @@
       "channel_category": "Investing",
       "channel_weight": 1.25,
       "published": "2026-11-11T13:04:02+00:00",
-      "views": 27608,
+      "views": 27618,
       "thumb": "https://i.ytimg.com/vi/aOSuI2qPeB8/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 26,
-      "age_days": 41.94,
+      "age_days": 42.19,
       "topics": [
         "tech-investing"
       ],
@@ -3116,16 +3116,16 @@
       "channel_category": "Business & Investing",
       "channel_weight": 1.3,
       "published": "2026-12-07T06:15:39+00:00",
-      "views": 46596,
+      "views": 46793,
       "thumb": "https://i.ytimg.com/vi/1F9aMrQKhA0/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 25,
-      "age_days": 16.22,
+      "age_days": 16.47,
       "topics": [],
       "topic_details": [],
       "breakdown": {
-        "recency": 5.3,
+        "recency": 5.2,
         "topics": 0.0,
         "channel": 10.2,
         "depth": 4.0,
@@ -3142,16 +3142,16 @@
       "channel_category": "Semiconductors & Tech",
       "channel_weight": 1.3,
       "published": "2026-12-06T23:00:08+00:00",
-      "views": 904129,
+      "views": 905790,
       "thumb": "https://i.ytimg.com/vi/fqZ9olqIEwM/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 25,
-      "age_days": 16.52,
+      "age_days": 16.78,
       "topics": [],
       "topic_details": [],
       "breakdown": {
-        "recency": 5.2,
+        "recency": 5.0,
         "topics": 0.0,
         "channel": 10.2,
         "depth": 4.0,
@@ -3168,12 +3168,12 @@
       "channel_category": "Tech & Macro",
       "channel_weight": 1.1,
       "published": "2026-11-24T12:16:21+00:00",
-      "views": 284852,
+      "views": 284932,
       "thumb": "https://i.ytimg.com/vi/o6KIjtkRdOI/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 25,
-      "age_days": 28.97,
+      "age_days": 29.22,
       "topics": [
         "tech-investing"
       ],
@@ -3206,12 +3206,12 @@
       "channel_category": "Investing",
       "channel_weight": 1.25,
       "published": "2026-11-17T13:00:02+00:00",
-      "views": 15630,
+      "views": 15643,
       "thumb": "https://i.ytimg.com/vi/u6pCmQd0Wrg/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 25,
-      "age_days": 35.94,
+      "age_days": 36.19,
       "topics": [
         "tech-investing"
       ],
@@ -3236,32 +3236,6 @@
       "summary_snippet": "In this episode of Invest Like The Best, Patrick O'Shaughnessy sits down with Brad Gerstner, founder and CEO of Altimeter Capital and the force behind Invest America, and Geoffrey Canada, founder of Harlem Children's Zone, to unpack the chi"
     },
     {
-      "id": "w-qJVSKI0zk",
-      "url": "https://www.youtube.com/watch?v=w-qJVSKI0zk",
-      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-      "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
-      "channel_name": "Latent Space",
-      "channel_category": "AI Engineering",
-      "channel_weight": 1.25,
-      "published": "2026-12-06T17:19:47+00:00",
-      "views": 21310,
-      "thumb": "https://i.ytimg.com/vi/w-qJVSKI0zk/hqdefault.jpg",
-      "source": "uulf",
-      "duration_sec": null,
-      "score": 24,
-      "age_days": 16.76,
-      "topics": [],
-      "topic_details": [],
-      "breakdown": {
-        "recency": 5.0,
-        "topics": 0.0,
-        "channel": 9.5,
-        "depth": 4.0,
-        "signal": 5.0
-      },
-      "summary_snippet": "Explore the 2026 Paper Index → https://lspapers.netlify.app/ We asked five people to pick one AI paper from 2026. We got four different answers. Daniel and swyx both picked Recursive Language Models, which lets a model write code to search "
-    },
-    {
       "id": "6TW3BTOsS3U",
       "url": "https://www.youtube.com/watch?v=6TW3BTOsS3U",
       "title": "Austria Revolutionized Steelmaking with Pure Oxygen",
@@ -3270,16 +3244,16 @@
       "channel_category": "Semiconductors & Tech",
       "channel_weight": 1.3,
       "published": "2026-12-03T23:00:31+00:00",
-      "views": 296540,
+      "views": 297839,
       "thumb": "https://i.ytimg.com/vi/6TW3BTOsS3U/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 24,
-      "age_days": 19.52,
+      "age_days": 19.78,
       "topics": [],
       "topic_details": [],
       "breakdown": {
-        "recency": 3.6,
+        "recency": 3.5,
         "topics": 0.0,
         "channel": 10.2,
         "depth": 4.0,
@@ -3296,12 +3270,12 @@
       "channel_category": "Tech & Macro",
       "channel_weight": 1.1,
       "published": "2026-11-10T23:13:29+00:00",
-      "views": 103945,
+      "views": 103961,
       "thumb": "https://i.ytimg.com/vi/8h-gfrVYyAU/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 24,
-      "age_days": 42.51,
+      "age_days": 42.77,
       "topics": [
         "tech-investing"
       ],
@@ -3326,6 +3300,32 @@
       "summary_snippet": "(0:00) Axon CEO Rick Smith joins David Friedberg (2:39) History of TASER/Axon: brink of bankruptcy to IPO (9:05) Going public during the dot-com crash, selling to police, battling shorts and an SEC investigation, pivoting to software (20:47"
     },
     {
+      "id": "w-qJVSKI0zk",
+      "url": "https://www.youtube.com/watch?v=w-qJVSKI0zk",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+      "channel_name": "Latent Space",
+      "channel_category": "AI Engineering",
+      "channel_weight": 1.25,
+      "published": "2026-12-06T17:19:47+00:00",
+      "views": 21399,
+      "thumb": "https://i.ytimg.com/vi/w-qJVSKI0zk/hqdefault.jpg",
+      "source": "uulf",
+      "duration_sec": null,
+      "score": 23,
+      "age_days": 17.01,
+      "topics": [],
+      "topic_details": [],
+      "breakdown": {
+        "recency": 4.9,
+        "topics": 0.0,
+        "channel": 9.5,
+        "depth": 4.0,
+        "signal": 5.0
+      },
+      "summary_snippet": "Explore the 2026 Paper Index → https://lspapers.netlify.app/ We asked five people to pick one AI paper from 2026. We got four different answers. Daniel and swyx both picked Recursive Language Models, which lets a model write code to search "
+    },
+    {
       "id": "g6mOO3D9Mkc",
       "url": "https://www.youtube.com/watch?v=g6mOO3D9Mkc",
       "title": "Hollow Core: Breakthrough Optical Fiber",
@@ -3334,16 +3334,16 @@
       "channel_category": "Semiconductors & Tech",
       "channel_weight": 1.3,
       "published": "2026-11-29T23:00:24+00:00",
-      "views": 988608,
+      "views": 989051,
       "thumb": "https://i.ytimg.com/vi/g6mOO3D9Mkc/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 22,
-      "age_days": 23.52,
+      "age_days": 23.78,
       "topics": [],
       "topic_details": [],
       "breakdown": {
-        "recency": 2.3,
+        "recency": 2.2,
         "topics": 0.0,
         "channel": 10.2,
         "depth": 4.0,
@@ -3360,12 +3360,12 @@
       "channel_category": "Semiconductors & Tech",
       "channel_weight": 1.3,
       "published": "2026-11-22T23:00:22+00:00",
-      "views": 430221,
+      "views": 430310,
       "thumb": "https://i.ytimg.com/vi/CIFWlxQrl88/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 21,
-      "age_days": 30.52,
+      "age_days": 30.78,
       "topics": [],
       "topic_details": [],
       "breakdown": {
@@ -3386,12 +3386,12 @@
       "channel_category": "Semiconductors & Tech",
       "channel_weight": 1.3,
       "published": "2026-11-12T23:00:39+00:00",
-      "views": 683704,
+      "views": 683957,
       "thumb": "https://i.ytimg.com/vi/ZnNRkW51qng/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 20,
-      "age_days": 40.52,
+      "age_days": 40.78,
       "topics": [],
       "topic_details": [],
       "breakdown": {
@@ -3412,12 +3412,12 @@
       "channel_category": "Semiconductors & Tech",
       "channel_weight": 1.3,
       "published": "2026-11-08T23:00:32+00:00",
-      "views": 204264,
+      "views": 204290,
       "thumb": "https://i.ytimg.com/vi/aPuPzqJN1DQ/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 20,
-      "age_days": 44.52,
+      "age_days": 44.78,
       "topics": [],
       "topic_details": [],
       "breakdown": {
@@ -3438,16 +3438,16 @@
       "channel_category": "Tech & Macro",
       "channel_weight": 1.1,
       "published": "2026-11-26T19:21:16+00:00",
-      "views": 352855,
+      "views": 353048,
       "thumb": "https://i.ytimg.com/vi/APTd0tHbtuU/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 19,
-      "age_days": 26.67,
+      "age_days": 26.93,
       "topics": [],
       "topic_details": [],
       "breakdown": {
-        "recency": 1.6,
+        "recency": 1.5,
         "topics": 0.0,
         "channel": 7.6,
         "depth": 4.0,
