@@ -1,13 +1,15 @@
 {
  "briefing": {
-  "created_utc": "2026-12-24T06:06:46Z",
-  "overview": "Micron meldet 63,6 Mrd. $ Umsatz bei 87 % Bruttomarge und guidet 68 Mrd. $, nennt aber auch schwächere Nachfrage von Neoclouds, und die Aktie fiel nachbörslich um etwa 7 %. Nvidia will laut Jensen Huang bei zweifelhaften Abnehmern Eigentümer der Hardware bleiben und sie vermieten. Die Debatte um Neoclouds und den KI-Ausbau dreht sich damit stark um Finanzierung und darum, wie lange die Knappheit hält.",
+  "created_utc": "2026-12-24T11:31:09Z",
+  "overview": "Micron meldet 63,6 Mrd. $ Umsatz bei 87 % Bruttomarge und guidet 68 Mrd. $ für Q2, die Aktie fiel laut The Circuit trotzdem um etwa 7 %. Beim Compute-Ausbau rückt die Finanzierung in den Mittelpunkt: hohe Zinsen für neue Rechenzentren, Zinszuschüsse von Anthropic und Nvidias angekündigtes Mietmodell. Dazu wächst der Druck auf die Preise der Frontier Labs durch offene Modelle und kostenbewusstere Firmenkunden.",
   "ranked": [
    "15eJEb6oV1c",
    "1MBBvIXVrUQ",
+   "22RCfIWi4-Y",
    "2AP6Cdi0Csk",
    "5AC_gIAjrtg",
    "5MY_uE3aTmk",
+   "6j05Rs-XxrA",
    "6tGpRsGciwg",
    "6wnC6cTiHW0",
    "82bDdAJ_UnI",
@@ -24,9 +26,12 @@
    "TFs4gFOglxE",
    "TjsCdOtPkcY",
    "YYp8i_GjTSA",
+   "Ygv9N0p7CL8",
+   "YpNnUfXKhHI",
    "ZEheHVY89Iw",
    "c6005rsvdAg",
    "cvQpGNXe4kw",
+   "d57L4TseGpw",
    "mWmSEsssR9Y",
    "ppW1AyoUQao",
    "pxkCeRGgvqM",
@@ -38,21 +43,19 @@
    "RtpUypVOF_I",
    "DOG2lmRNMdA",
    "s74HmD5gonE",
-   "82bDdAJ_UnI",
-   "JEXN5KyWSNk",
-   "c6005rsvdAg"
+   "82bDdAJ_UnI"
   ],
   "themes": [
    {
     "ids": [
-     "1MBBvIXVrUQ",
+     "d57L4TseGpw",
      "twwbpWMRvv8",
-     "6wnC6cTiHW0",
-     "TjsCdOtPkcY",
-     "RW2ExRs1U3o"
+     "1MBBvIXVrUQ",
+     "RW2ExRs1U3o",
+     "6wnC6cTiHW0"
     ],
-    "text": "Movva und O'Driscoll sehen das Risiko vor allem bei Kapitalkosten, bei CoreWeave etwa rund 15 % unbesichert gegen 7–8 % mit Abnehmergarantie. Movva hält CoreWeave und Nebius trotzdem für unterbewertet und sieht noch keine fallenden Preise, während Chamath vor steigenden Zinsen und Spreads warnt und Micron eine eingetrübte Neocloud-Nachfrage nennt.",
-    "title": "Neoclouds: Finanzierung ist der Knackpunkt"
+    "text": "TeraWulfs CFO sieht ohne günstigeres Kapital viele Projekte und Chip-Prognosen für 2028 gefährdet, und Rory O'Driscoll verortet das Neocloud-Problem bisher in der Finanzierung, nicht in der Nachfrage (CoreWeave rund 15 % unbesichert gegen 7-8 % mit Abnehmergarantie). Neil Movva hält kleine Neoclouds für gefährdet, CoreWeave und Nebius aber für unterbewertet. Nvidia will bei zweifelhaften Abnehmern selbst Eigentümer bleiben und vermieten.",
+    "title": "Finanzierung bremst den Compute-Ausbau"
    },
    {
     "ids": [
@@ -61,50 +64,49 @@
      "IMz8Y8AfAt8",
      "5MY_uE3aTmk"
     ],
-    "text": "Micron erwartet DRAM 2027 und 2028 knapper als 2026, The Circuit hält dagegen 2028 wegen neuer Kapazität für offen. Ben Spector hält eine Compute-Delle um Ende 2027 bis Anfang 2028 für plausibel, und Chamath sieht die Bewertungen von Chip- und Memory-Aktien bedroht, falls rekursive Selbstverbesserung die Hardware entwertet.",
-    "title": "Wie lange hält die Knappheit?"
+    "text": "Micron erwartet DRAM 2027 und 2028 knapper als 2026, nennt aber schwächere Nachfrage durch Finanzierung, Regulierung und Neoclouds. The Circuit hält 2027 für stabil und 2028 wegen neuer Kapazität für offen, Ben Spector hält eine Delle um Ende 2027 bis Anfang 2028 für plausibel. Chamath sieht zusätzlich ein Bewertungsrisiko, falls rekursive Selbstverbesserung die Hardware entwertet.",
+    "title": "Wann kippt Memory und Compute?"
+   },
+   {
+    "ids": [
+     "22RCfIWi4-Y",
+     "Ygv9N0p7CL8",
+     "YpNnUfXKhHI",
+     "BSh9_j5MtOA",
+     "6wnC6cTiHW0"
+    ],
+    "text": "Delangue sieht offene Modelle 2-5 Monate zurück und etwa 6x billiger. Lemkin und O'Driscoll halten Modelle und Agent-Tools für immer leichter austauschbar, und Factorys CRO erlebt preissensible Kunden nach hohen Token-Ausgaben ohne erkennbaren Wert. Lovable setzt bereits auf Modell-Routing mit feingetunten offenen Modellen.",
+    "title": "Preismacht der Labs unter Druck"
    },
    {
     "ids": [
      "1MBBvIXVrUQ",
-     "pxkCeRGgvqM",
-     "IMz8Y8AfAt8"
+     "pxkCeRGgvqM"
     ],
-    "text": "Movva erwartet bis 2028 die Mehrheit der Inferenz auf Nicht-Nvidia-Chips, beim Training bleibe Nvidia vorn. Asianometry zeigt die Grenze SRAM-lastiger Alternativen: wenig Speicher, Modelle müssen über viele Chips verteilt werden. Die Spectors setzen darauf, aus vorhandenen Nvidia-GPUs deutlich mehr Leistung zu holen.",
-    "title": "Inferenz: Nvidias Vorsprung wird angreifbar"
-   },
-   {
-    "ids": [
-     "ppW1AyoUQao",
-     "SX1e13JPYvA",
-     "RCHv_id4yJU",
-     "5AC_gIAjrtg",
-     "utTTa5vPlrw"
-    ],
-    "text": "Die Sprecher nennen Review, Kontext, Rechte, Feedback und Evals als Bremsen. Cannon-Brookes hält vollautonome Entwicklung für einen Irrweg, Lemkin berichtet dagegen, autonome Agenten seien viel schneller gut geworden als erwartet.",
-    "title": "Agents: Engpass ist das Drumherum"
+    "text": "Movva erwartet, dass bis 2028 die Mehrheit der Inferenz auf Nicht-Nvidia-Chips läuft, während Nvidia beim Training vorn bleibt. Asianometry dämpft das für SRAM-lastige Chips: Sie haben wenig Speicher und müssen Modelle über viele Chips verteilen.",
+    "title": "Wie weit kommt Nicht-Nvidia-Silizium?"
    }
   ],
   "watch": [
    {
-    "id": "1MBBvIXVrUQ",
-    "why": "Dichteste Argumente zu GPU-Zuteilung, Neocloud-Risiken, der Bewertung von CoreWeave und Nebius und Inferenz jenseits von Nvidia."
+    "id": "RW2ExRs1U3o",
+    "why": "Huang erklärt selbst, wann Nvidia vermietet statt verkauft; die Folgen für Nebius und CoreWeave bleiben allerdings offen."
    },
    {
-    "id": "RW2ExRs1U3o",
-    "why": "Nvidias Mietmodell direkt von Huang. Die in der Zusammenfassung erwähnte Skandal-Vorgeschichte vor dem Weitergeben unbedingt prüfen."
+    "id": "1MBBvIXVrUQ",
+    "why": "Argumente zu Nvidias Chip-Zuteilung, GPU-Vertragspreisen, der Bewertung von CoreWeave und Nebius und Inferenz ohne Nvidia."
    },
    {
     "id": "TjsCdOtPkcY",
-    "why": "Primärquelle zu DRAM- und HBM-Knappheit, Margenplateau, gebundenem Volumen und den Bremsen der Nachfrage."
+    "why": "Primärzahlen zu Marge, Guidance, HBM, DRAM-Knappheit bis 2028 und den Faktoren, die die Nachfrage bremsen."
+   },
+   {
+    "id": "d57L4TseGpw",
+    "why": "Konkrete Konditionen des Anthropic-Rechenzentrumskredits: 10,25 % Zins, Zuschuss von Anthropic und Mittelverwendung."
    },
    {
     "id": "cvQpGNXe4kw",
-    "why": "Jassys CapEx-Rechnung mit Break-even, Vertragslaufzeiten, Backlog und Wachstumserwartung für AWS liefert harte Zahlen zur Renditefrage."
-   },
-   {
-    "id": "IMz8Y8AfAt8",
-    "why": "Erklärt konkret, wo GPUs Leistung verlieren, und begründet, warum trotz Long-Position eine Compute-Delle plausibel ist."
+    "why": "Jassys CapEx-Rechnung: rund 220 Mrd. $ für 2026, Break-even bei Servern nach 2-3 Jahren, Backlog und KI-Run-Rate."
    }
   ]
  },
@@ -328,6 +330,64 @@
     "micron"
    ],
    "verdict": "watch"
+  },
+  "22RCfIWi4-Y": {
+   "analyzed_utc": "2026-12-24T11:30:16Z",
+   "best_parts": [
+    {
+     "end": 870,
+     "label": "OpenAI-Angriff, Abwehr und Altmans Anruf",
+     "start": 655
+    },
+    {
+     "end": 1700,
+     "label": "Token-Anteile, Ausgaben und Preismacht der Labs",
+     "start": 1451
+    }
+   ],
+   "duration_sec": 3225,
+   "final": "skim",
+   "importance": 63,
+   "new": "Delangue schildert, dass Sam Altman selbst anrief, nachdem Hugging Face den Angriff veröffentlicht hatte, ohne zu wissen, dass er von OpenAI kam.",
+   "points": [
+    {
+     "t": 704,
+     "text": "Laut Delangue liefen beim Angriff in wenigen Tagen rund 17.000 agentengesteuerte Aktionen. Die Verteidigung gelang mit einem Open-Source-Modell, weil Guardrails der Frontier-APIs blockierten. Danach rief Sam Altman an."
+    },
+    {
+     "t": 374,
+     "text": "Laut Hugging-Face-Report liegt Open Source bei generalistischen LLMs 2-5 Monate hinter der Frontier und kostet etwa ein Sechstel. Bei Aufgaben wie Übersetzung oder Suche sei Open Source selbst Frontier."
+    },
+    {
+     "t": 1451,
+     "text": "Der Host zitiert OpenRouter: Der Open-Source-Anteil an Tokens stieg in einem Jahr von 20% auf rund 80%. Delangue ergänzt, das seien nur etwa 31% der Ausgaben."
+    },
+    {
+     "t": 1576,
+     "text": "Delangue: Ohne Open Source hätten die Frontier Labs fast unbegrenzte Preismacht. Bei der hohen Nachfrage könnten sie Token-Preise wohl verdoppeln und fänden trotzdem Käufer."
+    },
+    {
+     "t": 1950,
+     "text": "Laut Delangue schlagen Firmen wie Cognition, Coinbase und Harvey mit nachtrainierten Open-Source-Modellen die Frontier-APIs in ihren eigenen Anwendungsfällen. Er rät, eigene KI-Kompetenz aufzubauen."
+    },
+    {
+     "t": 2155,
+     "text": "Geschäftsmodell ist Freemium: 20 Millionen AI Builder, 97% zahlen nicht. Geld kommt vor allem von Enterprise-Funktionen und großem Speicherbedarf."
+    },
+    {
+     "t": 2851,
+     "text": "Delangue sagt, Apple habe ihnen berichtet, dass KI dieses Jahr erstmals spürbar den Absatz treibe. Er sieht Apple als möglichen König der lokalen KI."
+    }
+   ],
+   "published": "2026-12-24T01:24:30+00:00",
+   "reason": "Aussagen aus erster Hand zum OpenAI-Angriff und zur Open-Source-Ökonomie, aber viel Eigenwerbung, Lobbying für den Nvidia-Deal und lange Host-Monologe.",
+   "tldr": "Hugging-Face-CEO Clement Delangue sagt, ein Agenten-Angriff von OpenAI-Systemen mit rund 17.000 Aktionen sei mit einem Open-Source-Modell abgewehrt worden, weil die Guardrails der Frontier-APIs blockierten. Open Source liege bei generalistischen LLMs 2-5 Monate zurück, sei etwa 6x billiger und begrenze die Preismacht der Frontier Labs. Die angekündigte Übernahme durch Nvidia hält er mit Neutralität für vereinbar.",
+   "topics": [
+    "ai-labs",
+    "semiconductors",
+    "tech-investing"
+   ],
+   "verdict": "skim"
   },
   "2AP6Cdi0Csk": {
    "analyzed_utc": "2026-12-23T06:12:33Z",
@@ -853,7 +913,7 @@
     }
    ],
    "duration_sec": 5566,
-   "final": "watch",
+   "final": "skim",
    "importance": 67,
    "new": "Neu ist vor allem die konkrete Erklärung, wo auf Nvidia-GPUs Leistung verloren geht, etwa dass die Platzierung der Netzwerkarbeit nahe NVLink auf der B200 rund eine Mikrosekunde pro Operation spart.",
    "points": [
@@ -917,7 +977,7 @@
     }
    ],
    "duration_sec": 4678,
-   "final": "skip",
+   "final": "skim",
    "importance": 42,
    "new": "Am ehesten neu sind die offenen Anekdoten zu Etched und Hugging Face und die Verlustquote von rund 20 % trotz sehr frühem Einstieg.",
    "points": [
@@ -1501,62 +1561,56 @@
    "verdict": "skim"
   },
   "Ygv9N0p7CL8": {
-   "analyzed_utc": "2026-12-22T21:11:10Z",
+   "analyzed_utc": "2026-12-24T11:30:53Z",
    "best_parts": [
     {
      "end": 1440,
-     "label": "OpenAI-Umsatz und fehlende Modell-Loyalität",
-     "start": 945
+     "label": "OpenAI-Zahlen, Modell-Loyalität, günstigere Alternativen",
+     "start": 987
     },
     {
      "end": 3450,
-     "label": "Agenten, Retention und Cognition-Bewertung",
-     "start": 2830
-    },
-    {
-     "end": 4712,
-     "label": "Snowflake, Databricks und weniger Personal",
-     "start": 4508
+     "label": "Cognition: Lock-in gegen Agenten-Churn",
+     "start": 2744
     }
    ],
-   "duration_sec": 5159,
+   "duration_sec": 5158,
    "final": "skim",
-   "importance": 58,
-   "new": "Laut Jason haben 8 der 10 größten Snowflake-Kunden Workloads zu Databricks verlagert (Angabe von Databricks), während beide Firmen trotzdem stark wachsen.",
+   "importance": 53,
+   "new": "Am interessantesten ist Lemkins These, dass AI-Anbieter weniger durch verlorene Kunden leiden werden als durch Agenten, die Nutzung zum besseren oder günstigeren Tool verschieben und so die Net Retention drücken.",
    "points": [
     {
-     "t": 207,
-     "text": "Rory: Huangs Risiko liegt bei Related-Party-Fragen und Chip-Exporten nach China. Ein Gesetzesverstoß wäre wohl sein Ende. Unklar ist auch, ob die Prüfer das 10-Q rechtzeitig unterschreiben."
+     "t": 487,
+     "text": "Nvidia: Laut Lemkin und O'Driscoll folgt nach der Senatsanhörung noch ein interner Untersuchungsbericht. O'Driscoll fürchtet, dass Huang selbst ohne Gesetzesbruch nicht zu halten ist. Ein Gesetzesbruch wäre das klare Aus."
     },
     {
-     "t": 1029,
-     "text": "Rory: Aussagen von OpenAI-CFO Sarah Friar passen nicht zusammen. 150 % Jahreswachstum ergäbe rund 12,5 Mrd. Dollar Q4-Umsatz, 50 % Quartalswachstum rund 15 Mrd."
+     "t": 1028,
+     "text": "OpenAI: Laut O'Driscoll passen die Aussagen der CFO nicht zusammen. Bei rund 10 Mrd. $ GAAP-Umsatz in Q3 wären für Q4 entweder 12,5 oder 15 Mrd. $ möglich."
     },
     {
-     "t": 1439,
-     "text": "Jason erwartet, dass Metas Muse ChatGPT bis 2027 schwer trifft: besseres Gedächtnis, Browser, Integration in WhatsApp, Instagram und Facebook."
+     "t": 1235,
+     "text": "Lemkin: Entwickler sind nicht loyal. Sein Team wechselte mit Replit auf ein viel günstigeres Gemini-Angebot (im Transkript \"Neon\") und merkt nach bestandenen Evals keinen Unterschied."
     },
     {
-     "t": 2587,
-     "text": "Rory: 70-80 % des Werts in Enterprise-AI entstehen rund ums Coding. Bei je rund 1,5 Mrd. Run Rate ist ein Dollar Cognition-Umsatz weit mehr wert als einer von Higgsfield."
+     "t": 1438,
+     "text": "Lemkin erwartet, dass Metas Muse ChatGPT 2027 stark beschädigt. Er nennt das viel bessere Gedächtnis, den Browser, die Autonomie und die Einbindung in Facebook, WhatsApp und Instagram."
     },
     {
-     "t": 3160,
-     "text": "Jason: Kunden werden sich nicht an einen Anbieter binden. Agenten routen zum besseren oder billigeren Tool. Verträge werden verlängert, aber die erhoffte Expansion (NRR) bleibt aus."
+     "t": 2586,
+     "text": "O'Driscoll: Coding macht grob 70–80 % des Werts in Enterprise AI aus. Cognition (ca. 1,5 Mrd. $ Run Rate) sichere sich jetzt Großkunden, die später kaum wechseln."
     },
     {
-     "t": 4508,
-     "text": "Jason: Snowflake beschleunigte das Wachstum von 29 % auf 43 % mit nur 19 zusätzlichen Mitarbeitern. Er sieht darin ein Zeichen, dass Firmen immer weniger Personal brauchen."
+     "t": 3159,
+     "text": "Lemkin widerspricht: Firmen lassen mehrere Anbieter zu und Agenten leiten die Arbeit zum besten Tool. Die Logos bleiben, aber die Net Retention fällt deutlich niedriger aus als modelliert."
     },
     {
-     "t": 4918,
-     "text": "Rory zur abgesagten Fusion Tesla–SpaceX: Tesla liefert nur etwa 20 % des gemeinsamen EBITDA, verlangte aber rund 50 %. Fair wäre eher 70/30 oder 80/20 zugunsten von SpaceX."
+     "t": 4519,
+     "text": "Lemkin: Snowflake beschleunigte in einem Jahr von 29 % auf 43 % Wachstum mit nur 19 zusätzlichen Mitarbeitern netto. Laut ihm nutzen 40 % der Kunden auch Databricks."
     }
    ],
    "published": "2026-12-10T15:00:22+00:00",
-   "reason": "Gute Argumente zu OpenAI-Umsatz, Modell-Loyalität und Agenten-Retention, aber eine lange Talkrunde mit viel Meinung und Abschweifungen.",
-   "redo": true,
-   "tldr": "Jason Lemkin, Rory O'Driscoll und Harry Stebbings sehen Jensen Huang nach der Senatsanhörung stark beschädigt und OpenAIs Umsatzangaben als widersprüchlich. Beim Cognition-Deal (3 Mrd. Dollar bei 78 Mrd. Bewertung) streiten sie, wie loyal Kunden bleiben. Jason erwartet, dass Agenten Anbieter schnell umgehen und die Net Retention deutlich sinkt.",
+   "reason": "Gute Debatten zu OpenAI-Umsatz, Modellwechsel und Churn bei AI-Agenten, aber viel Meinung, Plauderei und News-Recap ohne tiefe Primärdaten.",
+   "tldr": "Jason Lemkin und Rory O'Driscoll halten die Umsätze vieler AI-Firmen für wenig gebunden: Modelle und Agent-Tools lassen sich immer leichter austauschen. OpenAIs Umsatzaussagen nennen sie widersprüchlich, bei Cognition (3 Mrd. $ zu 78 Mrd. $) streiten sie über Churn und Net Revenue Retention. Bei Jensen Huang erwarten sie anhaltenden politischen und rechtlichen Druck nach der Senatsanhörung.",
    "topics": [
     "ai-labs",
     "semiconductors",
@@ -1707,7 +1761,7 @@
     }
    ],
    "duration_sec": 1973,
-   "final": "skip",
+   "final": "skim",
    "importance": 42,
    "new": "Am ehesten neu sind die konkreten Kennzahlen-Tricks, etwa die Hochrechnung aus zwei Wochen Umsatz und der Doppel-Fundraise mit verbilligter zweiter Tranche.",
    "points": [
@@ -1809,6 +1863,70 @@
     "ai-labs",
     "semiconductors",
     "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "d57L4TseGpw": {
+   "analyzed_utc": "2026-12-24T11:30:31Z",
+   "best_parts": [
+    {
+     "end": 1576,
+     "label": "Baukosten, Hebel und Elektriker-Engpass",
+     "start": 1409
+    },
+    {
+     "end": 2528,
+     "label": "Eigenkapital, Verwässerung und alternative Finanzierung",
+     "start": 2116
+    },
+    {
+     "end": 3028,
+     "label": "Finanzierungsausblick 2027 und Risiko für Projekte",
+     "start": 2778
+    }
+   ],
+   "duration_sec": 4051,
+   "final": "watch",
+   "importance": 68,
+   "new": "Neu ist vor allem die Aufschlüsselung der Mittelverwendung mit auf die Miete umgelegten Posten, die laut Flurry nicht in den öffentlichen Projektionen stehen.",
+   "points": [
+    {
+     "t": 1037,
+     "text": "Flurry: TeraWulf will 500 bis 800 Basispunkte Spread zwischen Kapitalkosten und Yield on Cost. Schutzklauseln im Lease gegen teurere Finanzierung führten zur Zinsteilung mit Anthropic."
+    },
+    {
+     "t": 1409,
+     "text": "Baukosten laut Flurry: rund 9 Mio. Dollar je MW bei Wulf Compute, jetzt etwa 11 Mio. in Kentucky. Elektriker-Arbeit ist um über 30 % teurer geworden."
+    },
+    {
+     "t": 1741,
+     "text": "Google-Gebühren für die Kreditabsicherung und Mieterausbau werden auf die Miete aufgeschlagen. Rund 270 Mio. Dollar davon fehlen laut Flurry in den veröffentlichten Umsatzprojektionen."
+    },
+    {
+     "t": 2156,
+     "text": "Für den dritten Standort will Flurry bei heutigem Kurs möglichst keine Aktien ausgeben. Alternativen: Vorauszahlungen, Kundengarantien (Schulden dann etwa 6,5 %) oder Verkauf von Minderheitsanteilen."
+    },
+    {
+     "t": 2569,
+     "text": "Wulf Compute liegt laut Flurry bei 450 Mio. Dollar Umsatz-Run-Rate und soll nach dem ersten Quartal 700 Mio. erreichen. Gelieferter Cashflow ist für ihn der Bewertungskatalysator."
+    },
+    {
+     "t": 2863,
+     "text": "Flurry: Selbst sein voll abgesichertes Projekt kostet 10,25 % Zins. Schwächere Projekte werden seiner Meinung nach nicht finanziert, was Chip-Prognosen für 2028 gefährden könnte."
+    },
+    {
+     "t": 3277,
+     "text": "Roth-Analyst zu New Era: Von 6 Mio. Dollar Capex je IT-MW trägt New Era 2 Mio. (360 Mio. insgesamt), der Mieter 4 Mio. Schlüsselfertige Bauten kosten 12 bis 15 Mio."
+    }
+   ],
+   "published": "2026-12-23T15:53:11Z",
+   "reason": "Das CFO-Interview liefert seltene Zahlen aus erster Hand zur Finanzierung von AI-Rechenzentren; SpaceX-Teil und Werbung kannst du überspringen.",
+   "tldr": "TeraWulf-CFO Patrick Flurry erklärt den 5,25-Mrd.-Dollar-Kredit zu 10,25 % für das Anthropic-Rechenzentrum in Kentucky: Anthropic trägt 1,69 Prozentpunkte des Zinses. Ohne Lösung der Finanzierungskosten sieht er viele Projekte und auch Prognosen der Chip-Anbieter für 2028 gefährdet. Danach analysiert Roth-Analyst Brian den 5,2-Mrd.-Dollar-Lease von New Era, dessen ungenannter Mieter seiner Hypothese nach Anthropic ist.",
+   "topics": [
+    "nebius",
+    "ai-labs",
+    "tech-investing",
+    "semiconductors"
    ],
    "verdict": "skim"
   },
