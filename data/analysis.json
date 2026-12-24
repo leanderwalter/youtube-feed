@@ -1,14 +1,13 @@
 {
  "briefing": {
-  "created_utc": "2026-12-23T17:36:33Z",
-  "overview": "Micron meldet 87 % Bruttomarge und erwartet DRAM 2027 und 2028 noch knapper als 2026, nennt aber zugleich schwächere Nachfrage von Neoclouds und Bremsen bei der Rechenzentrumsfinanzierung. Nvidia will laut Jensen Huang bei zweifelhaften Abnehmern Eigentümer der Hardware bleiben und sie vermieten, und Amazon plant 2027 deutlich mehr als die rund 220 Mrd. $ CapEx von 2026. Bei Agenten rücken Kosten und nachweisbarer Nutzen nach vorn.",
+  "created_utc": "2026-12-24T06:06:46Z",
+  "overview": "Micron meldet 63,6 Mrd. $ Umsatz bei 87 % Bruttomarge und guidet 68 Mrd. $, nennt aber auch schwächere Nachfrage von Neoclouds, und die Aktie fiel nachbörslich um etwa 7 %. Nvidia will laut Jensen Huang bei zweifelhaften Abnehmern Eigentümer der Hardware bleiben und sie vermieten. Die Debatte um Neoclouds und den KI-Ausbau dreht sich damit stark um Finanzierung und darum, wie lange die Knappheit hält.",
   "ranked": [
    "15eJEb6oV1c",
    "1MBBvIXVrUQ",
    "2AP6Cdi0Csk",
    "5AC_gIAjrtg",
    "5MY_uE3aTmk",
-   "6j05Rs-XxrA",
    "6tGpRsGciwg",
    "6wnC6cTiHW0",
    "82bDdAJ_UnI",
@@ -22,10 +21,9 @@
    "RW2ExRs1U3o",
    "RtpUypVOF_I",
    "SX1e13JPYvA",
+   "TFs4gFOglxE",
    "TjsCdOtPkcY",
    "YYp8i_GjTSA",
-   "Ygv9N0p7CL8",
-   "YpNnUfXKhHI",
    "ZEheHVY89Iw",
    "c6005rsvdAg",
    "cvQpGNXe4kw",
@@ -39,77 +37,74 @@
   "skip": [
    "RtpUypVOF_I",
    "DOG2lmRNMdA",
-   "82bDdAJ_UnI",
    "s74HmD5gonE",
-   "c6005rsvdAg",
+   "82bDdAJ_UnI",
    "JEXN5KyWSNk",
-   "utTTa5vPlrw",
-   "2AP6Cdi0Csk"
+   "c6005rsvdAg"
   ],
   "themes": [
    {
     "ids": [
      "1MBBvIXVrUQ",
      "twwbpWMRvv8",
+     "6wnC6cTiHW0",
      "TjsCdOtPkcY",
-     "RW2ExRs1U3o",
-     "6wnC6cTiHW0"
+     "RW2ExRs1U3o"
     ],
-    "text": "Movva sieht noch keinen Preisverfall bei neuen Verträgen, hält kleine Anbieter für gefährdet und CoreWeave und Nebius für unterbewertet. O'Driscoll sieht das Problem bisher bei der Finanzierung (CoreWeave rund 15 % unbesichert gegen 7–8 % mit Abnehmergarantie), während Micron auch eine eingetrübte Nachfrage von Neoclouds nennt. Huangs Mietmodell kommt als neue Variable hinzu, seine Folgen für Nebius und CoreWeave bleiben offen.",
-    "title": "Neoclouds: Finanzierung oder Nachfrage?"
+    "text": "Movva und O'Driscoll sehen das Risiko vor allem bei Kapitalkosten, bei CoreWeave etwa rund 15 % unbesichert gegen 7–8 % mit Abnehmergarantie. Movva hält CoreWeave und Nebius trotzdem für unterbewertet und sieht noch keine fallenden Preise, während Chamath vor steigenden Zinsen und Spreads warnt und Micron eine eingetrübte Neocloud-Nachfrage nennt.",
+    "title": "Neoclouds: Finanzierung ist der Knackpunkt"
    },
    {
     "ids": [
      "TjsCdOtPkcY",
-     "cvQpGNXe4kw",
-     "BSh9_j5MtOA",
+     "TFs4gFOglxE",
      "IMz8Y8AfAt8",
      "5MY_uE3aTmk"
     ],
-    "text": "Micron sieht HBM für 2027 ausverkauft, Jassy rechnet bei Servern und Netzwerk mit Break-even nach 2 bis 3 Jahren, und Lovable nennt DRAM als aktuellen Engpass. Dagegen stehen ein mögliches Abschwungrisiko ab Ende 2027 (Flapping Airplanes) und Chamaths Sorge, dass rekursive Selbstverbesserung die Bewertungen von Chip- und Speicheraktien infrage stellt.",
-    "title": "Wie lange trägt der Speicher- und CapEx-Zyklus?"
+    "text": "Micron erwartet DRAM 2027 und 2028 knapper als 2026, The Circuit hält dagegen 2028 wegen neuer Kapazität für offen. Ben Spector hält eine Compute-Delle um Ende 2027 bis Anfang 2028 für plausibel, und Chamath sieht die Bewertungen von Chip- und Memory-Aktien bedroht, falls rekursive Selbstverbesserung die Hardware entwertet.",
+    "title": "Wie lange hält die Knappheit?"
    },
    {
     "ids": [
      "1MBBvIXVrUQ",
      "pxkCeRGgvqM",
-     "RW2ExRs1U3o"
+     "IMz8Y8AfAt8"
     ],
-    "text": "Movva erwartet bis 2028 die Mehrheit der Inferenz auf Nicht-Nvidia-Chips, beim Training bleibe Nvidia vorn. Asianometry zeigt eine Grenze der SRAM-lastigen Alternativen: wenig Speicher, sodass Modelle auf viele Chips verteilt werden müssen.",
-    "title": "Nvidias Position bei Inferenz"
+    "text": "Movva erwartet bis 2028 die Mehrheit der Inferenz auf Nicht-Nvidia-Chips, beim Training bleibe Nvidia vorn. Asianometry zeigt die Grenze SRAM-lastiger Alternativen: wenig Speicher, Modelle müssen über viele Chips verteilt werden. Die Spectors setzen darauf, aus vorhandenen Nvidia-GPUs deutlich mehr Leistung zu holen.",
+    "title": "Inferenz: Nvidias Vorsprung wird angreifbar"
    },
    {
     "ids": [
-     "YpNnUfXKhHI",
-     "K-7ml6dpVJo",
-     "Ygv9N0p7CL8",
-     "utTTa5vPlrw",
-     "5AC_gIAjrtg"
+     "ppW1AyoUQao",
+     "SX1e13JPYvA",
+     "RCHv_id4yJU",
+     "5AC_gIAjrtg",
+     "utTTa5vPlrw"
     ],
-    "text": "Gallo (Factory) erlebt preissensible Käufer nach hohen Token-Ausgaben ohne erkennbaren Wert, und Wu erwartet, dass bald vor allem Preis, Tempo und Verhalten zählen. Wu hält die SaaS-Apokalypse für übertrieben, sieht aber sinkende Wechselkosten. Lemkin ist schärfer und erwartet eine deutlich sinkende Net Retention.",
-    "title": "Agenten: Preisdruck und lockere Kundenbindung"
+    "text": "Die Sprecher nennen Review, Kontext, Rechte, Feedback und Evals als Bremsen. Cannon-Brookes hält vollautonome Entwicklung für einen Irrweg, Lemkin berichtet dagegen, autonome Agenten seien viel schneller gut geworden als erwartet.",
+    "title": "Agents: Engpass ist das Drumherum"
    }
   ],
   "watch": [
    {
-    "id": "TjsCdOtPkcY",
-    "why": "Harte Zahlen und Ausblick zu DRAM und HBM, Margenplateau, gebundenen Volumina und den Faktoren, die die Nachfrage bereits bremsen."
-   },
-   {
     "id": "1MBBvIXVrUQ",
-    "why": "Argumente zu GPU-Zuteilung, Neocloud-Risiken, der Bewertung von CoreWeave und Nebius sowie Nvidias Anteil an der Inferenz."
+    "why": "Dichteste Argumente zu GPU-Zuteilung, Neocloud-Risiken, der Bewertung von CoreWeave und Nebius und Inferenz jenseits von Nvidia."
    },
    {
     "id": "RW2ExRs1U3o",
-    "why": "Huang erklärt selbst, wann Nvidia Hardware vermietet statt verkauft, was das Geschäftsmodell und den GPU-Vermietungsmarkt verändern kann."
+    "why": "Nvidias Mietmodell direkt von Huang. Die in der Zusammenfassung erwähnte Skandal-Vorgeschichte vor dem Weitergeben unbedingt prüfen."
+   },
+   {
+    "id": "TjsCdOtPkcY",
+    "why": "Primärquelle zu DRAM- und HBM-Knappheit, Margenplateau, gebundenem Volumen und den Bremsen der Nachfrage."
    },
    {
     "id": "cvQpGNXe4kw",
-    "why": "Jassys CapEx-Rechnung mit Break-even, Backlog, KI-Umsatz und Vertragslaufzeiten zum Prüfen, ob sich der Ausbau rechnet."
+    "why": "Jassys CapEx-Rechnung mit Break-even, Vertragslaufzeiten, Backlog und Wachstumserwartung für AWS liefert harte Zahlen zur Renditefrage."
    },
    {
-    "id": "15eJEb6oV1c",
-    "why": "Begründete These, wo der Vorsprung im Post-Training liegt und warum Labs externe Datenfirmen kaum noch brauchen werden."
+    "id": "IMz8Y8AfAt8",
+    "why": "Erklärt konkret, wo GPUs Leistung verlieren, und begründet, warum trotz Long-Position eine Compute-Delle plausibel ist."
    }
   ]
  },
@@ -153,6 +148,19 @@
    "url": "https://www.youtube.com/watch?v=6tGpRsGciwg",
    "views": 840
   },
+  "TFs4gFOglxE": {
+   "channel_category": "",
+   "channel_id": "UC-9MY_Tqa9zKOb6oX2MG4IA",
+   "channel_name": "The Circuit",
+   "found_by": "Micron HBM memory",
+   "id": "TFs4gFOglxE",
+   "published": "2026-12-22T16:16:39Z",
+   "summary_snippet": "In this episode of The Circuit, hosts Ben Bajarin and Jay Goldberg unpack Micron’s latest earnings report, noting that despite a strong \"beat and raise\" ($63.6 billion in revenue and raised guidance), the stock fell roughly 7% after hours d",
+   "thumb": "https://i.ytimg.com/vi/TFs4gFOglxE/hqdefault.jpg",
+   "title": "Micron Earnings, and GPU Gluts?",
+   "url": "https://www.youtube.com/watch?v=TFs4gFOglxE",
+   "views": 918
+  },
   "TjsCdOtPkcY": {
    "channel_category": "",
    "channel_id": "UCOM5EvpYpMU7RmoFgFqDlDQ",
@@ -165,6 +173,19 @@
    "title": "Micron (MU) Earnings Call Q1 2027",
    "url": "https://www.youtube.com/watch?v=TjsCdOtPkcY",
    "views": 314
+  },
+  "d57L4TseGpw": {
+   "channel_category": "",
+   "channel_id": "UCZBo-pYEI9lyjxoojq_X8MA",
+   "channel_name": "Blockspace",
+   "found_by": "Nebius",
+   "id": "d57L4TseGpw",
+   "published": "2026-12-23T15:53:11Z",
+   "summary_snippet": "Welcome back to The Blockspace Podcast! Today, TeraWulf CFO Patrick Fleury joins us to answer questions about the company’s debt raise for its Justified data center, and Roth Capital Partners Senior Analyst Bryan Barathian hops on to discus",
+   "thumb": "https://i.ytimg.com/vi/d57L4TseGpw/hqdefault.jpg",
+   "title": "TeraWulf CFO on Anthropic's Interest Deal and 2027 Plans! Plus, NUAI Signs With Anthropic?",
+   "url": "https://www.youtube.com/watch?v=d57L4TseGpw",
+   "views": 710
   },
   "ppW1AyoUQao": {
    "channel_category": "",
@@ -201,7 +222,7 @@
     }
    ],
    "duration_sec": 3274,
-   "final": "watch",
+   "final": "skim",
    "importance": 66,
    "new": "Die These, dass der Vorsprung im Post-Training vor allem in nicht offengelegten synthetischen Task-Pipelines liegt und Labs wohl über 99% der Tasks selbst bauen.",
    "points": [
@@ -328,7 +349,7 @@
     }
    ],
    "duration_sec": 6945,
-   "final": "skip",
+   "final": "skim",
    "importance": 42,
    "new": "Sinai berichtet, dass KI-Agenten bei einer privaten ML-Designaufgabe in wenigen Jahren vom Ende des menschlichen Bewerberfelds an dessen Spitze vorbeigezogen sind.",
    "points": [
@@ -610,62 +631,61 @@
    "verdict": "skim"
   },
   "6wnC6cTiHW0": {
-   "analyzed_utc": "2026-12-22T21:11:05Z",
+   "analyzed_utc": "2026-12-24T06:04:54Z",
    "best_parts": [
     {
+     "end": 4272,
+     "label": "Zinsen, SoftBank-CDS, NScale, Risiko für Neoclouds",
+     "start": 3930
+    },
+    {
+     "end": 3366,
+     "label": "Regulierungsschwellen und Nvidias Eigentumsmodell",
+     "start": 3121
+    },
+    {
      "end": 660,
-     "label": "Offene Modelle: Marktanteile, Kosten, Routing",
+     "label": "Open-Weight-Zahlen und Praxis in Unternehmen",
      "start": 288
-    },
-    {
-     "end": 3420,
-     "label": "Compute-Schwellen und Nvidias Eigentumsmodell",
-     "start": 3145
-    },
-    {
-     "end": 4290,
-     "label": "Zinsen, SoftBank-CDS, Finanzierungsstress im AI-Bau",
-     "start": 3943
     }
    ],
    "duration_sec": 5066,
    "final": "skim",
-   "importance": 63,
-   "new": "Neu ist vor allem, dass Nvidia laut Huangs Aussage Eigentümer der an regionale Clouds gelieferten Systeme bleiben will.",
+   "importance": 60,
+   "new": "Am interessantesten sind Nvidias geplantes Modell, Eigentümer der Systeme bei regionalen Cloud-Anbietern zu bleiben, und die berichtete Baupause von NScale mangels Finanzierung.",
    "points": [
     {
      "t": 288,
-     "text": "OpenRouter: Der Token-Anteil offener Modelle stieg seit Anfang 2025 von etwa 20 % auf 80 %. Ihr Ausgabenanteil wuchs laut Jason Calacanis im letzten Jahr von rund 8 % auf 29 %."
+     "text": "Laut zitiertem OpenRouter-Report kippte der Token-Anteil von 80/20 für Closed Models (Anfang 2025) zugunsten offener, meist chinesischer Modelle. Ihr Ausgabenanteil stieg von etwa 8% auf 29%."
     },
     {
-     "t": 372,
-     "text": "Friedberg hat die Anthropic-Ausgaben nach eigener Schätzung um 30 bis 40 % pro Monat gesenkt. Sein Team nutzt eigene Hardware, GCP und zunehmend Gemini, auch wegen weniger Verweigerungen."
+     "t": 537,
+     "text": "Chamath: Fortune-500-Kunden nutzen Open Source aggressiv, weil es etwa ein Zehntel kostet. Sein eigenes kontextbasiertes Routing spare gegenüber Standard-Routern weitere 70-80%."
     },
     {
-     "t": 578,
-     "text": "Chamath: Kontextabhängiges Model-Routing spart Fortune-500-Kunden 70 bis 80 % der Kosten. Er erwartet, dass offene Modelle nächstes Jahr über 50 % der Ausgaben erreichen."
+     "t": 3121,
+     "text": "Sacks: Anthropic will Frontier-Regeln ab 10^25 FLOP plus 500 Mio. Dollar Umsatz. Kalifornien solle die Schwelle von 10^26 auf 10^25 senken. Das sei Regulatory Capture."
     },
     {
-     "t": 1889,
-     "text": "David Sacks: Anthropic habe mit Lobbying, Spenden und Personalwechseln Washington vereinnahmt. Offene Modelle würden schrittweise eingeschränkt, etwa indem sie nur auf zugelassenen Clouds laufen dürfen."
+     "t": 3284,
+     "text": "Zitiert wird Jensen Huangs Aussage vor dem House Intelligence Committee: Bei regionalen Cloud-Anbietern will Nvidia Eigentümer der gelieferten Systeme bleiben, über deren gesamte Nutzungsdauer, um Standort und Nutzer zu kennen."
     },
     {
-     "t": 3165,
-     "text": "Sacks: Anthropics Schwelle (10^25 FLOPs plus 500 Mio. Dollar Umsatz) sei veraltet und viel zu niedrig. Die Frontier liege mit GPT Astra bereits bei 10^27."
+     "t": 3980,
+     "text": "Chamath: SoftBanks CDS schießt hoch. Zu viel der US-Wirtschaft hänge an AI mit wackligen Bilanzen. Er erwartet Fed Funds ab 5% und viel teurere Kredite für AI-Firmen."
     },
     {
-     "t": 3306,
-     "text": "Jensen Huang sagte vor dem Geheimdienstausschuss laut den Hosts: Bei regionalen Clouds will Nvidia Eigentümer der Systeme bleiben, um Standort und Nutzer jedes Systems zu kennen."
+     "t": 4188,
+     "text": "Laut den Hosts musste NScale den Bau eines Multi-Gigawatt-Campus für Anthropic in West Virginia mangels Finanzierung pausieren. Chamath: Fallen Neoclouds aus, kaufen Google und Nvidia die Kapazität."
     },
     {
-     "t": 4187,
-     "text": "Laut den Hosts pausiert NScale ein Multi-GW-Projekt für Anthropic mangels Geld, SoftBanks CDS steigen stark, und OpenAI musste seine letzte Finanzierungsrunde kürzen. Voll finanziert seien nur wenige, etwa SpaceX und Google."
+     "t": 4721,
+     "text": "Sacks: Das Busan-Abkommen mit China (Affiliates Rule gegen Seltene Erden) läuft am 10. Januar 2027 aus. Neue Chip-Restriktionen im NDAA könnten einen Handelskrieg auslösen."
     }
    ],
    "published": "2026-12-12T02:02:43+00:00",
-   "reason": "Nützliche Zahlen zu offenen Modellen und AI-Finanzierungsstress, aber viel parteiische Regulierungsdebatte, Politik und Geplänkel.",
-   "redo": true,
-   "tldr": "Laut OpenRouter liegen offene Modelle, vor allem aus China, jetzt bei rund 80 % der Tokens, und ihr Ausgabenanteil steigt stark. Die All-In-Hosts werfen Anthropic vor, Washington zu vereinnahmen und offene Modelle per Regulierung abzuwürgen. Dazu warnen sie vor Finanzierungsstress im AI-Sektor nach der Zinserhöhung der Fed.",
+   "reason": "Relevantes zu Open Source, Regulierung und AI-Finanzierung, aber viel politische Meinung, Wiederholung und Geplänkel in 84 Minuten.",
+   "tldr": "Die Hosts sehen Open-Weight-Modelle stark im Aufwind und werfen Anthropic vor, über Lobbying eine Regulierung zu treiben, die auch Startups und Open Source trifft. Chamath warnt zudem, dass steigende Zinsen und Credit Spreads den kreditfinanzierten AI-Ausbau gefährden, etwa bei SoftBank und Neoclouds.",
    "topics": [
     "ai-labs",
     "semiconductors",
@@ -714,62 +734,56 @@
    "verdict": "skip"
   },
   "BSh9_j5MtOA": {
-   "analyzed_utc": "2026-12-22T21:11:01Z",
+   "analyzed_utc": "2026-12-24T06:06:04Z",
    "best_parts": [
     {
-     "end": 1411,
-     "label": "Token-Pricing, Margen und weggeworfene Harness-Arbeit",
-     "start": 1284
+     "end": 1397,
+     "label": "Evals, Preismodell, Margen und Harness-Abbau",
+     "start": 1234
     },
     {
-     "end": 1785,
-     "label": "Modell-Routing, Bauen für heute, DRAM-Engpass",
-     "start": 1621
-    },
-    {
-     "end": 1947,
-     "label": "Vite-Rewrite in Rust und interne Forks",
-     "start": 1785
+     "end": 1765,
+     "label": "Wettbewerb mit Codex/Claude Code, Routing, Modellstrategie",
+     "start": 1397
     }
    ],
-   "duration_sec": 2186,
+   "duration_sec": 2185,
    "final": "skim",
    "importance": 55,
-   "new": "Lovable hat Vite in Rust neu geschrieben (erster Stand laut Hedin in etwa einer Woche), um bei sehr vielen Sandboxes RAM zu sparen, und nennt DRAM als aktuellen Engpass.",
+   "new": "Lovable hat beim alten Preis pro Nachricht durch gesprächigere Modelle zeitweise viel Geld verloren und will künftig auch Firmengründung, Bankkonto und Kreditkarten abdecken.",
    "points": [
     {
-     "t": 41,
-     "text": "Laut Host: 13 Mrd. Dollar Bewertung, über 600 Mio. Dollar annualisierter Umsatz, mehr als 70 Mio. Projekte und über 1 Mrd. Besuche pro Monat."
+     "t": 10,
+     "text": "Intro des Hosts: Lovable wird mit 13 Mrd. Dollar bewertet, hat über 600 Mio. Dollar annualisierten Umsatz, über 70 Mio. Projekte und über eine Milliarde Besuche pro Monat."
     },
     {
-     "t": 666,
-     "text": "Hedin: Rund 100 Agenten können parallel am selben Problem arbeiten, verschiedene Lösungen erkunden und sie zu einer zusammenführen."
+     "t": 741,
+     "text": "Hedin: 80 % der Nutzer wollen Wert schaffen und monetarisieren. Build-Fehler sind leicht prüfbar, echter Nutzen schwer. Viele Agenten testen deshalb Produktvarianten gegen Metriken wie Zahlungen."
     },
     {
-     "t": 707,
-     "text": "Skalierung hängt laut Hedin an der Verifizierbarkeit. Build-Fehler sind leicht zu prüfen, echter Geschäftsnutzen sehr schwer. 80 % der Nutzer wollen Wert schaffen und Geld verdienen."
+     "t": 1315,
+     "text": "Lovable berechnete früher ein Credit pro Nachricht und verlor bei gesprächigeren neuen Modellen teils viel Geld. Heute richtet sich der Preis nach Output-Tokens."
     },
     {
-     "t": 1326,
-     "text": "Früher kostete jede Nachricht ein Credit. Ausführlichere neue Modelle drückten die Bruttomarge, teils mit hohen Verlusten. Heute rechnet Lovable nach Tokenverbrauch ab."
+     "t": 1356,
+     "text": "Hedin: Lovable hat den Harness stark zurückgebaut, weil Optimierungen für ein Modell bei der nächsten Generation oder Modellfamilie wertlos werden."
     },
     {
-     "t": 1369,
-     "text": "Lovable musste viel Harness-Optimierung wegwerfen, weil sie bei neuen Modellgenerationen wertlos wurde. Heute zählt schnelle Anpassung an jedes Modell."
+     "t": 1603,
+     "text": "Ein eigener Router schickt einfache Anfragen an kleinere, feingetunte Open-Source-Modelle. Das ist schneller und billiger für Nutzer und Lovable, laut Hedin bei gleicher Qualität."
     },
     {
-     "t": 1621,
-     "text": "Ein eigener Router schickt einfache Aufgaben an kleinere, teils feinabgestimmte Open-Source-Modelle. Das ist schneller und billiger. Bei Unsicherheit geht die Anfrage an das beste Modell."
+     "t": 1684,
+     "text": "Hedin rät: für das bauen, was heute funktioniert. Lovable hatte anfangs zu viel in ein System für künftige Modelle investiert. Beim Skalieren sieht er heute DRAM als Engpass."
     },
     {
-     "t": 1744,
-     "text": "Hedin rät, für die heutigen Modelle zu bauen. Beim Skalieren der Agenten-Sandboxes sei derzeit die verfügbare DRAM-Menge der Engpass, nicht die Architektur."
+     "t": 1521,
+     "text": "Als nächstes baut Lovable Geschäftsfunktionen: Marketing, Sales-Outbound, Support-Agenten, Firmengründung, Bankkonto und Kreditkarten, auch für den Agenten des Nutzers."
     }
    ],
    "published": "2026-12-10T21:50:44+00:00",
-   "reason": "Der Lovable-CTO liefert brauchbare Einblicke in Agentenbau, Pricing und Modell-Routing, aber vieles bleibt allgemein oder werblich und ohne Margen- oder Kostenzahlen.",
-   "redo": true,
-   "tldr": "Fabian Hedin, CTO und Mitgründer von Lovable, beschreibt den Weg vom einfachen Code-Generator zu einer Plattform mit Multi-Agenten, Hosting, Datenbank und Payments. Laut Intro wird Lovable mit 13 Mrd. Dollar bewertet, hat über 600 Mio. Dollar annualisierten Umsatz und über 70 Mio. erstellte Projekte. Als Nächstes will Lovable ganze Geschäftsfunktionen abdecken, etwa Marketing, Vertrieb, Support und Bankkonto.",
+   "reason": "Der CTO liefert konkrete Einblicke zu Agenten, Modell-Routing, Preismodell und Wettbewerb, aber wenig harte Zahlen und viel Produktdarstellung.",
+   "tldr": "Fabian Hedin, CTO von Lovable, erklärt, wie die Plattform von Frontend-Prototypen zu Full-Stack, Cloud und Geschäftsfunktionen wurde. Er beschreibt Modell-Routing mit feingetunten Open-Source-Modellen, die Umstellung auf tokenbasierte Preise, weniger Harness-Speziallogik und eigene Infrastruktur wie einen Rust-Rewrite von Vite. Laut Intro liegt die Bewertung bei 13 Mrd. Dollar, bei über 600 Mio. Dollar annualisiertem Umsatz.",
    "topics": [
     "ai-labs",
     "tech-investing"
@@ -820,57 +834,61 @@
    "verdict": "skip"
   },
   "IMz8Y8AfAt8": {
-   "analyzed_utc": "2026-12-22T21:11:17Z",
+   "analyzed_utc": "2026-12-24T06:06:18Z",
    "best_parts": [
     {
      "end": 2660,
-     "label": "Mega Kernels, Co-Design, TPU und Netzwerk",
-     "start": 1875
+     "label": "Mega Kernels, Co-Design, Wert der GPU-Effizienz",
+     "start": 1888
     },
     {
-     "end": 3840,
-     "label": "CoreWeave, Jevons und Compute-Zyklus",
+     "end": 3830,
+     "label": "CoreWeave, Jevons-Paradox, Compute-Zyklus 2027/28",
      "start": 3575
+    },
+    {
+     "end": 2870,
+     "label": "Warum DeepSeek Co-Design ist, nicht Open Source",
+     "start": 2705
     }
    ],
    "duration_sec": 5566,
-   "final": "skim",
-   "importance": 66,
-   "new": "Am interessantesten ist die konkrete Erklärung, wie Mega Kernels brachliegende GPU-Leistung nutzen und neue Modellarchitekturen ermöglichen sollen; messbare Benchmarks dazu nennen die Gründer nicht.",
+   "final": "watch",
+   "importance": 67,
+   "new": "Neu ist vor allem die konkrete Erklärung, wo auf Nvidia-GPUs Leistung verloren geht, etwa dass die Platzierung der Netzwerkarbeit nahe NVLink auf der B200 rund eine Mikrosekunde pro Operation spart.",
    "points": [
     {
-     "t": 1987,
-     "text": "Mega Kernels führen die ganze Workload als einen Kernel aus. So lassen sich rechen- und speicherlastige Schritte verzahnen, Daten vorladen und Netzwerkoperationen nahe am NVLink planen (auf der B200 etwa 1 µs gespart)."
+     "t": 1396,
+     "text": "Laut Ben liegt das Gehirn bei rund 10 Petaflops, der Compute-Abstand zu Modellen ist also unklar. Beim Datenbedarf seien Menschen mit 1 bis 10 Mrd. Tokens dagegen tausende bis zehntausende Male effizienter."
     },
     {
-     "t": 2399,
-     "text": "Laut den Gründern verkauft Nvidia rund 500 Mrd. Dollar GPUs pro Jahr. Schon 10 % mehr Leistung wären 50 Mrd. Dollar Wert. Kimis Modelle seien schlecht auf Hardware ausgelegt, DeepSeek deutlich besser."
+     "t": 1929,
+     "text": "Mega Kernels heben die Grenzen zwischen einzelnen GPU-Operationen auf. So lassen sich compute-, speicher- und netzwerkgebundene Arbeit überlappen, Leerlauf der Rechenkerne und Power-Throttling vermeiden und Training neben Inference fahren."
     },
     {
-     "t": 2647,
-     "text": "Ein rail-optimiertes Netzwerk statt Fat Tree hätte in ihrem Rechenzentrum etwa zwei Drittel der Netzwerkkosten gespart. Sie wählten trotzdem Fat Tree, auch wegen Finanzierung und Wiederverkauf."
+     "t": 2380,
+     "text": "Ben: Nvidia verkauft GPUs für etwa 500 Mrd. Dollar pro Jahr. Schon 10 % mehr Nutzwert wären rund 50 Mrd. Dollar. Durch Modell-Co-Design sieht er mehrfache Effizienzgewinne."
     },
     {
-     "t": 1410,
-     "text": "Datenargument: Frontier-Pretraining nutzt 100 Billionen bis 1 Billiarde Token, ein Mensch sieht nur etwa 1 bis 10 Milliarden Wörter. Beim Rechenaufwand sehen sie dagegen keinen klaren Rückstand gegenüber dem Gehirn."
+     "t": 2421,
+     "text": "Ben: Kimi-Modelle passen schlecht zur Hardware und lasten GPUs schwach aus, DeepSeek ist viel besser. DeepSeeks Besonderheit sei das System- und Architektur-Co-Design, nicht Open Source."
     },
     {
-     "t": 3590,
-     "text": "Zur Frage, ob Effizienz CoreWeave schadet: Die Gründer sagen nein. Nach dem Jevons-Paradox öffne jede Effizienzschwelle neue Märkte und erhöhe die Compute-Nachfrage."
+     "t": 3281,
+     "text": "Gegenargument, das sie selbst nennen: Sie sind zwei bis drei Größenordnungen kleiner als die großen Labs. Asher hält deren Skalenvorsprung nicht für dauerhaft und nennt Anthropics Aufholjagd gegen OpenAI als Beleg."
     },
     {
-     "t": 3674,
-     "text": "Sie sind long Compute, aber nicht extrem gehebelt. Halbleiter blieben zyklisch. Die 2025 angestoßene Kapazität komme ab H2 2027 in großen Mengen, ein „Winter“ Ende 2027 oder Anfang 2028 sei denkbar."
+     "t": 3647,
+     "text": "Ben: Nach klassischer Halbleiter-Logik käme Ende 2027 oder Anfang 2028 ein Compute-Winter, weil ab H2 2027 eine große Welle Vera-Rubin-GPUs ankommt. Er setzt trotzdem auf ausreichende Nachfrage."
     },
     {
-     "t": 2810,
-     "text": "DeepSeeks Vorsprung sei nicht Open Source, sondern das tiefe Co-Design von Systemen und Modellarchitektur. Wer in den USA nur offene Modelle baut, um das „amerikanische DeepSeek“ zu sein, missverstehe das."
+     "t": 2625,
+     "text": "Im eigenen Rechenzentrum hätte eine rail-optimierte Netzwerktopologie etwa zwei Drittel der Netzwerkkosten gespart. Sie bauen trotzdem Full Fat Tree, wegen Finanzierung und Wiederverkaufswert."
     }
    ],
    "published": "2026-12-10T13:00:07+00:00",
-   "reason": "Starke Passagen zu GPU-Kerneln, Effizienz und Compute-Zyklus von Praktikern, aber viel Gründerbiografie, Eigenwerbung und Sponsoring.",
-   "redo": true,
-   "tldr": "Die Gründer von Flapping Airplanes (23 Leute) wollen KI daten- und compute-effizienter machen, mit eigenem Rechenzentrum, eigenen GPU-„Mega Kernels“ und eigenen Modellen. Sie halten GPUs für stark untergenutzt und erwarten durch Co-Design große Effizienzgewinne. Beim Compute sind sie long, sehen aber ein Abschwungrisiko ab Ende 2027.",
+   "reason": "Starke Passagen zu GPU-Auslastung und Compute-Zyklus aus erster Hand, aber viel Gründerbiografie, Werbung und Eigenwerbung eines sehr kleinen Labs.",
+   "tldr": "Asher und Ben Spector von Flapping Airplanes (23 Leute) wollen KI daten- und compute-effizienter machen. Ihr Hebel sind Mega Kernels, die eine H100 oder B200 als ein Gesamtprogramm steuern, plus Co-Design von Modell, Kernel und Rechenzentrum. Ben ist netto long auf Compute, hält aber eine Delle um Ende 2027 bis Anfang 2028 für historisch plausibel.",
    "topics": [
     "ai-labs",
     "semiconductors",
@@ -1004,62 +1022,61 @@
    "verdict": "skim"
   },
   "K-7ml6dpVJo": {
-   "analyzed_utc": "2026-12-22T21:11:00Z",
+   "analyzed_utc": "2026-12-24T06:03:06Z",
    "best_parts": [
     {
-     "end": 590,
-     "label": "Citi, Modellwahl und SaaS-Apokalypse",
-     "start": 291
+     "end": 606,
+     "label": "Citi, Modellwahl und Zukunft von SaaS",
+     "start": 336
     },
     {
-     "end": 1330,
-     "label": "Intelligenz-Sättigung und Bremsen der Adoption",
-     "start": 1165
+     "end": 1340,
+     "label": "Intelligenzsättigung und wahre Engpässe",
+     "start": 1148
     },
     {
-     "end": 2875,
-     "label": "Cognitions Umsatz und drei mögliche Ausgänge",
-     "start": 2797
+     "end": 2885,
+     "label": "Umsatzzahlen und Wettlauf zur Größe",
+     "start": 2792
     }
    ],
-   "duration_sec": 2912,
+   "duration_sec": 2910,
    "final": "skim",
-   "importance": 56,
-   "new": "Neu sind vor allem die konkreten Umsatzdaten von Cognition: von null auf 1 Mrd. Dollar in knapp zwei Jahren, inzwischen über 1,3 Mrd.",
+   "importance": 60,
+   "new": "Neu sind vor allem die Zahl von gut 1,3 Mrd. Dollar Run-Rate und Wus Hinweis, dass CPU-Kosten für Agenten-VMs inzwischen ein relativ großer Teil der Ausgaben sind.",
    "points": [
     {
-     "t": 2797,
-     "text": "Wu: erster Umsatz am 20.9.2024, 1 Mrd. Dollar am 16.9.2026 überschritten, inzwischen über 1,3 Mrd. Die Umsatzbasis (etwa Run-Rate) erklärt er nicht."
+     "t": 2792,
+     "text": "Cognition: erster Umsatz am 20. September 2024, 1 Mrd. Dollar Run-Rate am 16. September 2026, inzwischen gut 1,3 Mrd. Dollar."
     },
     {
-     "t": 334,
-     "text": "Laut Wu sagte Citi-Chefin Jane Fraser im Earnings Call, Citi habe 2026 die Outsourcing-Ausgaben um 30 % gesenkt, weil mehr intern entwickelt wird. Citi ist Großkunde von Devin."
+     "t": 336,
+     "text": "Citi nutzt Devin intensiv. Laut Wu sagte CEO Jane Fraser im Earnings Call, man habe 2026 30 % der Outsourcing-Ausgaben gestrichen und baue mehr selbst."
     },
     {
-     "t": 352,
-     "text": "Devin ist modellunabhängig: Modelle von OpenAI, Anthropic und Google, dazu eigene nachtrainierte und offene Modelle. Man wägt Verhalten, Codestil, Preis und Tempo ab."
+     "t": 377,
+     "text": "Devin ist modellagnostisch: OpenAI, Anthropic, Google, Open Source und eigene nachtrainierte Modelle. Bei vielen Aufgaben zählen Preis, Tempo und Verhalten mehr als maximale Intelligenz."
     },
     {
-     "t": 496,
-     "text": "Wu: Große Software mit 20 Mio. Entwicklerstunden selbst nachzubauen lohnt auch bei 10-facher Produktivität oft nicht. Aber Migration wird viel leichter, das erhöht den Preisdruck."
+     "t": 501,
+     "text": "Wu hält die SaaSpocalypse für überzogen. Eigenbau bleibt oft unwirtschaftlich, aber Migrationen werden leichter. Das erhöht den Preisdruck auf Softwareanbieter."
     },
     {
-     "t": 1165,
-     "text": "„Intelligenz-Sättigung“: Kunden fragen zunehmend, welches Modellniveau eine Aufgabe braucht. Bei Trading oder Wirkstoffforschung bringt mehr Intelligenz laut Wu weiterhin viel."
+     "t": 965,
+     "text": "Cybersicherheit: Wu erwartet langfristig Vorteile für die Verteidigung, aber einen chaotischen Übergang mit wahrscheinlich großen Breaches bei Fortune-100-Firmen."
     },
     {
-     "t": 1666,
-     "text": "Prognose Wu: Ende nächsten Jahres ist das wertvollste Unternehmen der Welt wahrscheinlich ein KI-Labor. Er sieht Bewertungen über 10 Billionen Dollar rasch möglich."
+     "t": 1175,
+     "text": "Ab 2026 fragen Kunden, welches Intelligenzniveau reicht. Weiteren Nutzen sieht Wu etwa bei Hochfrequenzhandel und Wirkstoffsuche; sonst bremsen Change Management und physische Welt."
     },
     {
-     "t": 2190,
-     "text": "Im Gespräch heißt es: Weil Agenten ihren Code in eigenen Umgebungen testen, werden CPUs ein relativ großer Kostenblock neben den GPUs für Sprachmodelle."
+     "t": 1672,
+     "text": "Wu hält es für wahrscheinlich, dass Ende 2027 ein KI-Labor die wertvollste Firma der Welt ist, mit möglichen Bewertungen über 10 Billionen Dollar."
     }
    ],
    "published": "2026-12-12T02:05:05+00:00",
-   "reason": "Ein paar harte Zahlen und Thesen eines Agenten-Gründers, aber viel Allgemeines zu Sicherheit, Zukunft, Fröschen und Poker.",
-   "redo": true,
-   "tldr": "Cognition-CEO Scott Wu nennt für seinen Coding-Agenten Devin über 1,3 Mrd. Dollar Umsatz, nach dem ersten Dollar im September 2024. Er hält die SaaS-Apokalypse für übertrieben, sieht aber sinkende Wechselkosten. Für viele Aufgaben reicht laut ihm die Modellintelligenz bald aus, dann zählen Preis, Tempo und Verhalten.",
+   "reason": "Ein paar harte Zahlen zu Cognition und gute Argumente zu Agenten und Intelligenzsättigung, daneben viel allgemeiner KI-Optimismus und Anekdoten.",
+   "tldr": "Cognition-CEO Scott Wu sagt, der Umsatz-Run-Rate liege bei gut 1,3 Mrd. Dollar, knapp zwei Jahre nach dem ersten Dollar. Er erwartet, dass viele Aufgaben bei der Modellintelligenz bald gesättigt sind und dann Einführung, Change Management und physische Grenzen bremsen. Für 2027 rechnet er mit viel mehr KI-Umsatz als prognostiziert und einem großen Sicherheitsjahr.",
    "topics": [
     "ai-labs",
     "tech-investing"
@@ -1288,6 +1305,70 @@
    "reason": "Praxiswissen dazu, wie Agents gebaut und verkauft werden, aber viel Eigenwerbung von LangChain, lange Abschweifungen und wenig harte Zahlen.",
    "tldr": "Harrison Chase und Julia Schottenstein sehen den nächsten Schritt in dauerhaft laufenden, proaktiven Agents, die Ziele verfolgen statt Einzelaufgaben. Die Engpässe sind laut ihnen Kontext, Memory, Feedback, Rechte und Governance. LangChain nennt 3 Mrd. $ Bewertung, 400 Mitarbeiter, 7.000 Kunden und ein Drittel der Fortune 2000 als zahlende Kunden.",
    "topics": [
+    "ai-labs",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "TFs4gFOglxE": {
+   "analyzed_utc": "2026-12-24T06:02:36Z",
+   "best_parts": [
+    {
+     "end": 1694,
+     "label": "GPU-Glut: Effizienz-These gegen Nachfragewachstum",
+     "start": 1367
+    },
+    {
+     "end": 2106,
+     "label": "Was Anthropic mit mehr Effizienz täte",
+     "start": 1925
+    },
+    {
+     "end": 2300,
+     "label": "Capex-Peak, Stromengpass und Verzögerungsrisiko",
+     "start": 2150
+    }
+   ],
+   "duration_sec": 2359,
+   "final": "skim",
+   "importance": 55,
+   "new": "Am ehesten neu ist das konkrete Frühwarnzeichen für eine Glut: ein großer Effizienzsprung samt starker Preissenkung bei einem US-Lab, sichtbar frühestens Mitte bis Ende 2027.",
+   "points": [
+    {
+     "t": 42,
+     "text": "Micron-Zahlen: Umsatz 63,6 gegen erwartete 62,3 Mrd. Dollar, EPS 40 gegen 39. Der Ausblick liegt bei 68 statt 67 Mrd. Umsatz und 43,50 statt 42,20 Dollar EPS."
+    },
+    {
+     "t": 580,
+     "text": "Laut den Hosts wollen Kunden mit Langfristverträgen bis 2030 noch mehr Memory. Die Preise sind nicht fix, teils gibt es Unter- und Obergrenzen."
+    },
+    {
+     "t": 335,
+     "text": "Jay hört, dass die Preise für Nicht-AI-Memory seit einigen Monaten nicht mehr steigen. 2027 sieht er als unkritisch, 2028 wegen neuer Kapazität als offen."
+    },
+    {
+     "t": 662,
+     "text": "Die Bruttomarge sank um rund 100 Basispunkte, und Micron deutete an, dass das einige Quartale anhalten könnte. HBM bringt mehr Margen-Dollar, aber eine niedrigere Marge in Prozent."
+    },
+    {
+     "t": 1470,
+     "text": "Effizienz-These: Modelle und Hardware holen mehr Tokens aus derselben Compute. Ben hält es für möglich, dass am Ende nur die Hälfte bis drei Viertel der geplanten Gigawatt nötig sind."
+    },
+    {
+     "t": 2000,
+     "text": "Jays Signal zum Beobachten: Ein großes US-Lab bringt ein deutlich effizienteres und viel billigeres Modell. Ob die Nachfrage das auffängt, dürfte sich frühestens Mitte bis Ende 2027 zeigen."
+    },
+    {
+     "t": 2230,
+     "text": "Jay erwartet 2027 Projektverzögerungen. Kommen statt 1 Billion Dollar Capex nur 850 bis 900 Mrd., dürfte eine Debatte losgehen, ob das der Höhepunkt ist."
+    }
+   ],
+   "published": "2026-12-22T16:16:39Z",
+   "reason": "Nah an deinen Themen (Micron, GPU-Glut, Capex), mit ein paar guten Argumenten, aber viel Spekulation und wenig harte neue Daten.",
+   "tldr": "Micron hat Umsatz, EPS und Ausblick über den Erwartungen geliefert, die Aktie fiel trotzdem nachbörslich um etwa 7%. Ben Bajarin und Jay Goldberg sehen Memory 2027 noch stabil, aber 2028 wegen neuer Kapazität als große offene Frage. Eine GPU-Glut halten sie nicht für akut, effizientere Modelle und Chips könnten den Compute-Bedarf aber früher als erwartet dämpfen.",
+   "topics": [
+    "micron",
+    "semiconductors",
     "ai-labs",
     "tech-investing"
    ],
@@ -2031,7 +2112,7 @@
     }
    ],
    "duration_sec": 3236,
-   "final": "skip",
+   "final": "skim",
    "importance": 44,
    "new": "Am ehesten überraschend ist Lemkins Praxisbericht, dass sein selbstgebauter Agent besser sei als fast alle gekauften B2B-Produkte.",
    "points": [
