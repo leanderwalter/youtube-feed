@@ -1,8 +1,9 @@
 {
  "briefing": {
-  "created_utc": "2026-12-24T11:31:09Z",
-  "overview": "Micron meldet 63,6 Mrd. $ Umsatz bei 87 % Bruttomarge und guidet 68 Mrd. $ für Q2, die Aktie fiel laut The Circuit trotzdem um etwa 7 %. Beim Compute-Ausbau rückt die Finanzierung in den Mittelpunkt: hohe Zinsen für neue Rechenzentren, Zinszuschüsse von Anthropic und Nvidias angekündigtes Mietmodell. Dazu wächst der Druck auf die Preise der Frontier Labs durch offene Modelle und kostenbewusstere Firmenkunden.",
+  "created_utc": "2026-12-25T06:01:48Z",
+  "overview": "Micron meldet 63,6 Mrd. $ Umsatz bei 87 % Bruttomarge und guidet für das nächste Quartal 68 Mrd. $, die Aktie fiel nachbörslich trotzdem um etwa 7 %. Beim KI-Ausbau rücken Finanzierungskosten und die Frage nach 2028 in den Vordergrund. Nvidia will bei zweifelhaften Abnehmern Eigentümer der Hardware bleiben und sie vermieten.",
   "ranked": [
+   "-qR0XiuQCDo",
    "15eJEb6oV1c",
    "1MBBvIXVrUQ",
    "22RCfIWi4-Y",
@@ -12,23 +13,22 @@
    "6j05Rs-XxrA",
    "6tGpRsGciwg",
    "6wnC6cTiHW0",
-   "82bDdAJ_UnI",
-   "BSh9_j5MtOA",
    "DOG2lmRNMdA",
-   "IMz8Y8AfAt8",
+   "Ghu6Od2nCuA",
    "JEXN5KyWSNk",
    "Jb9useQG_TE",
    "K-7ml6dpVJo",
    "RCHv_id4yJU",
    "RW2ExRs1U3o",
+   "RZ6x1p1HzoQ",
    "RtpUypVOF_I",
    "SX1e13JPYvA",
    "TFs4gFOglxE",
    "TjsCdOtPkcY",
    "YYp8i_GjTSA",
-   "Ygv9N0p7CL8",
    "YpNnUfXKhHI",
    "ZEheHVY89Iw",
+   "ak0hRffAS_0",
    "c6005rsvdAg",
    "cvQpGNXe4kw",
    "d57L4TseGpw",
@@ -36,77 +36,84 @@
    "ppW1AyoUQao",
    "pxkCeRGgvqM",
    "s74HmD5gonE",
+   "sRhRi9AKYbQ",
    "twwbpWMRvv8",
    "utTTa5vPlrw"
   ],
   "skip": [
+   "RZ6x1p1HzoQ",
    "RtpUypVOF_I",
    "DOG2lmRNMdA",
    "s74HmD5gonE",
-   "82bDdAJ_UnI"
+   "JEXN5KyWSNk",
+   "utTTa5vPlrw",
+   "6j05Rs-XxrA",
+   "c6005rsvdAg"
   ],
   "themes": [
    {
     "ids": [
+     "ak0hRffAS_0",
      "d57L4TseGpw",
      "twwbpWMRvv8",
      "1MBBvIXVrUQ",
-     "RW2ExRs1U3o",
+     "TjsCdOtPkcY",
      "6wnC6cTiHW0"
     ],
-    "text": "TeraWulfs CFO sieht ohne günstigeres Kapital viele Projekte und Chip-Prognosen für 2028 gefährdet, und Rory O'Driscoll verortet das Neocloud-Problem bisher in der Finanzierung, nicht in der Nachfrage (CoreWeave rund 15 % unbesichert gegen 7-8 % mit Abnehmergarantie). Neil Movva hält kleine Neoclouds für gefährdet, CoreWeave und Nebius aber für unterbewertet. Nvidia will bei zweifelhaften Abnehmern selbst Eigentümer bleiben und vermieten.",
-    "title": "Finanzierung bremst den Compute-Ausbau"
+    "text": "SemiAnalysis, der TeraWulf-CFO und Rory O'Driscoll sehen das Risiko vor allem in der Finanzierung: CoreWeave zahlt laut O'Driscoll unbesichert rund 15 % gegen 7-8 % mit Abnehmergarantie. Neil Movva hält kleine Neoclouds für gefährdet, CoreWeave und Nebius aber für unterbewertet. Micron nennt zusätzlich eine eingetrübte Nachfrage von Neoclouds.",
+    "title": "Kapital wird zum Engpass"
    },
    {
     "ids": [
      "TjsCdOtPkcY",
-     "TFs4gFOglxE",
-     "IMz8Y8AfAt8",
-     "5MY_uE3aTmk"
+     "cvQpGNXe4kw",
+     "ak0hRffAS_0",
+     "TFs4gFOglxE"
     ],
-    "text": "Micron erwartet DRAM 2027 und 2028 knapper als 2026, nennt aber schwächere Nachfrage durch Finanzierung, Regulierung und Neoclouds. The Circuit hält 2027 für stabil und 2028 wegen neuer Kapazität für offen, Ben Spector hält eine Delle um Ende 2027 bis Anfang 2028 für plausibel. Chamath sieht zusätzlich ein Bewertungsrisiko, falls rekursive Selbstverbesserung die Hardware entwertet.",
-    "title": "Wann kippt Memory und Compute?"
+    "text": "Micron erwartet DRAM 2027 und 2028 knapper als 2026, und Andy Jassy rechnet in beiden Jahren mit 40 % AWS-Wachstum. SemiAnalysis sieht dagegen schwächere Frühindikatoren für 2028, und The Circuit hält Memory 2028 wegen neuer Kapazität für offen.",
+    "title": "Streit um das Jahr 2028"
    },
    {
     "ids": [
      "22RCfIWi4-Y",
-     "Ygv9N0p7CL8",
-     "YpNnUfXKhHI",
-     "BSh9_j5MtOA",
+     "-qR0XiuQCDo",
+     "sRhRi9AKYbQ",
      "6wnC6cTiHW0"
     ],
-    "text": "Delangue sieht offene Modelle 2-5 Monate zurück und etwa 6x billiger. Lemkin und O'Driscoll halten Modelle und Agent-Tools für immer leichter austauschbar, und Factorys CRO erlebt preissensible Kunden nach hohen Token-Ausgaben ohne erkennbaren Wert. Lovable setzt bereits auf Modell-Routing mit feingetunten offenen Modellen.",
-    "title": "Preismacht der Labs unter Druck"
+    "text": "Laut Clement Delangue liegen offene Modelle 2-5 Monate zurück und sind etwa 6x billiger, bei Greptile laufen rund 80 % der Review-Inferenz darauf. Palantir behauptet sogar, nachtrainierte offene Modelle schlügen Frontier-Modelle in Kunden-Workflows, belegt das aber nicht mit Zahlen.",
+    "title": "Offene Modelle drücken die Preise"
    },
    {
     "ids": [
-     "1MBBvIXVrUQ",
-     "pxkCeRGgvqM"
+     "-qR0XiuQCDo",
+     "ppW1AyoUQao",
+     "RCHv_id4yJU",
+     "Ghu6Od2nCuA"
     ],
-    "text": "Movva erwartet, dass bis 2028 die Mehrheit der Inferenz auf Nicht-Nvidia-Chips läuft, während Nvidia beim Training vorn bleibt. Asianometry dämpft das für SRAM-lastige Chips: Sie haben wenig Speicher und müssen Modelle über viele Chips verteilen.",
-    "title": "Wie weit kommt Nicht-Nvidia-Silizium?"
+    "text": "Greptile und die Panelisten aus der Produktion sehen Validierung, Review und Evaluation als neue Bremse, Manifest setzt auf Evals als Wettbewerbsvorteil. Bei Anthropic ist laut Boris Cherny auch das Code-Review automatisiert, und mehrere Agenten bringen vor allem Tempo.",
+    "title": "Agenten: Prüfen wird zum Engpass"
    }
   ],
   "watch": [
    {
-    "id": "RW2ExRs1U3o",
-    "why": "Huang erklärt selbst, wann Nvidia vermietet statt verkauft; die Folgen für Nebius und CoreWeave bleiben allerdings offen."
+    "id": "ak0hRffAS_0",
+    "why": "In 26 Minuten: Warnsignale für 2028, Gewinner und Verlierer unter den Neoclouds und eine Wette auf fallende H100/H200-Preise."
    },
    {
     "id": "1MBBvIXVrUQ",
-    "why": "Argumente zu Nvidias Chip-Zuteilung, GPU-Vertragspreisen, der Bewertung von CoreWeave und Nebius und Inferenz ohne Nvidia."
+    "why": "Argumente zu Nvidias Chipzuteilung, Neocloud-Risiken, der Bewertung von Nebius und CoreWeave und Inferenz auf Nicht-Nvidia-Chips."
    },
    {
-    "id": "TjsCdOtPkcY",
-    "why": "Primärzahlen zu Marge, Guidance, HBM, DRAM-Knappheit bis 2028 und den Faktoren, die die Nachfrage bremsen."
+    "id": "RW2ExRs1U3o",
+    "why": "Jensen Huang erklärt selbst das Mietmodell, bei dem Nvidia Eigentümer bleibt; die Folgen für Neoclouds bleiben allerdings offen."
    },
    {
     "id": "d57L4TseGpw",
-    "why": "Konkrete Konditionen des Anthropic-Rechenzentrumskredits: 10,25 % Zins, Zuschuss von Anthropic und Mittelverwendung."
+    "why": "Konkrete Konditionen der Anthropic-Finanzierung: 5,25 Mrd. $ zu 10,25 %, Zinsbeteiligung und Mittelverwendung."
    },
    {
-    "id": "cvQpGNXe4kw",
-    "why": "Jassys CapEx-Rechnung: rund 220 Mrd. $ für 2026, Break-even bei Servern nach 2-3 Jahren, Backlog und KI-Run-Rate."
+    "id": "TjsCdOtPkcY",
+    "why": "Primärquelle zu Memory: Margenplateau, HBM 2027 ausverkauft, gebundene Volumina und die genannten Nachfragebremsen."
    }
   ]
  },
@@ -149,6 +156,32 @@
    "title": "למה להקים דאטה סנטרים בישראל? ראיון עם עידו בן דוד, Technology Partners Manager ב-Nebius",
    "url": "https://www.youtube.com/watch?v=6tGpRsGciwg",
    "views": 840
+  },
+  "Ghu6Od2nCuA": {
+   "channel_category": "",
+   "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
+   "channel_name": "Lex Fridman",
+   "found_by": "AI data center compute interview",
+   "id": "Ghu6Od2nCuA",
+   "published": "2026-12-20T21:24:17Z",
+   "summary_snippet": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sb See below for timestamp",
+   "thumb": "https://i.ytimg.com/vi/Ghu6Od2nCuA/hqdefault.jpg",
+   "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+   "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+   "views": 1236977
+  },
+  "RZ6x1p1HzoQ": {
+   "channel_category": "",
+   "channel_id": "UCvOEKp_Rd0--1fBRs2kzuEQ",
+   "channel_name": "CHCon NZ",
+   "found_by": "semiconductor supply chain analysis",
+   "id": "RZ6x1p1HzoQ",
+   "published": "2026-12-24T04:19:35Z",
+   "summary_snippet": "The Leviathan is a massive creature we collectively summon into existence. Silicon wafers, ASICs, processors and the phones in your pocket are merely scales on its hide. Robbie Litchfield follows the silicon supply chain from start to finis",
+   "thumb": "https://i.ytimg.com/vi/RZ6x1p1HzoQ/hqdefault.jpg",
+   "title": "Building Leviathans: Silicon Supply Chains - Robbie Litchfield | CHCon 2026",
+   "url": "https://www.youtube.com/watch?v=RZ6x1p1HzoQ",
+   "views": 20
   },
   "TFs4gFOglxE": {
    "channel_category": "",
@@ -201,9 +234,85 @@
    "title": "AI Agents in Production | Panel: Dropbox, Revolut, Nebius, Viktor.com & PandaDoc",
    "url": "https://www.youtube.com/watch?v=ppW1AyoUQao",
    "views": 50
+  },
+  "sRhRi9AKYbQ": {
+   "channel_category": "",
+   "channel_id": "UCRFhoFf-rNAHZLvPa7TbJrA",
+   "channel_name": "Sabrina Halper Show",
+   "found_by": "AI lab researcher interview",
+   "id": "sRhRi9AKYbQ",
+   "published": "2026-12-18T20:14:39Z",
+   "summary_snippet": "For the first 20 years, Palantir was an outcast in Silicon Valley. Today, it’s a $490 billion company growing 96% year over year, and much of the industry is trying to emulate what it built. What did Palantir get right so early? And what do",
+   "thumb": "https://i.ytimg.com/vi/sRhRi9AKYbQ/hqdefault.jpg",
+   "title": "Alex Karp & the People Who Built Palantir | On Sovereign AI",
+   "url": "https://www.youtube.com/watch?v=sRhRi9AKYbQ",
+   "views": 30276
   }
  },
  "videos": {
+  "-qR0XiuQCDo": {
+   "analyzed_utc": "2026-12-25T06:00:58Z",
+   "best_parts": [
+    {
+     "end": 2495,
+     "label": "Vorteile veralten; Token-Ineffizienz der Coding-Agenten",
+     "start": 2128
+    },
+    {
+     "end": 3474,
+     "label": "Wettbewerb mit Labs, Open-Source-Anteil, Neoclouds",
+     "start": 3189
+    },
+    {
+     "end": 4130,
+     "label": "Was bei 100-fach schnellerer Implementierung bricht",
+     "start": 4050
+    }
+   ],
+   "duration_sec": 5086,
+   "final": "skim",
+   "importance": 62,
+   "new": "Rund 80 % der Inference je Code-Review laufen auf Open-Source-Modellen, und Neoclouds kaufen laut Gupta überschüssige Commits bereitwillig zurück.",
+   "points": [
+    {
+     "t": 286,
+     "text": "Gupta: Greptile prüft rund 2 % aller Pull Requests auf GitHub und bedient 10.000 Unternehmen, darunter Nvidia und Coinbase. Series B bei etwa 750 Mio. $ Bewertung, rund 50 Mitarbeiter."
+    },
+    {
+     "t": 532,
+     "text": "Claude Code Review kostet laut Gupta 15–20 $ Inference pro Pull Request. Ein KI-natives Unternehmen mit 1.000 Leuten fand Greptile bei höherem Recall für einen Bruchteil des Preises."
+    },
+    {
+     "t": 2128,
+     "text": "Er sagt: Jeder Produktvorteil ist ein abschreibendes Asset und hält etwa drei Monate. Als Agenten funktionierten, warf Greptile große Teile seiner Flowchart-Architektur und Kontext-Technik weg."
+    },
+    {
+     "t": 2373,
+     "text": "Coding-Agenten verbrauchen ihre Tokens laut Gupta vor allem für File Reads und Cache Writes. Die Labs hätten wenig Anreiz, das effizienter zu machen. Greptile baut deshalb eine dauerhafte Wissensbasis über die Codebase."
+    },
+    {
+     "t": 3189,
+     "text": "Ein 5 % besserer Validator wäre laut Gupta eine echte Bedrohung, weil er das Merge-Gate ist. Bei Coding-Agenten reiche ein solcher Vorsprung kaum gegen die zwei führenden Anbieter."
+    },
+    {
+     "t": 3270,
+     "text": "Etwa 80 % der Inference je Review laufen auf Open-Source-Modellen, 20 % auf Frontier-Modellen. Neoclouds haben laut ihm so hohe Nachfrage, dass sie nicht genutzte Commits gern zurücknehmen."
+    },
+    {
+     "t": 3555,
+     "text": "Kunden lassen laut Gupta insgesamt etwa 15 % ihres Codes automatisch durch Greptile mergen bzw. freigeben, einige bis zu 50 %. Ziel ist Auto-Merge für Zahlungsfluss-Code bei Banken."
+    }
+   ],
+   "published": "2026-12-24T19:22:18+00:00",
+   "reason": "Konkrete Zahlen und Argumente eines Gründers zu Agenten, Inference-Kosten und Neoclouds, aber mit viel Eigenwerbung, Gründungsgeschichte und Plauderei.",
+   "tldr": "Daksh Gupta, CEO von Greptile (Series B, rund 750 Mio. $ Bewertung), hält Code-Validierung für den neuen Engpass, seit Agenten den Code schreiben. Laut ihm laufen etwa 80 % der Inference pro Review auf Open-Source-Modellen, und Produktvorteile veralten in rund drei Monaten. Als dauerhaften Vorteil sieht er Netzwerkeffekte: ein großes Eval-Korpus aus etwa 2 % aller GitHub-Pull-Requests.",
+   "topics": [
+    "ai-labs",
+    "tech-investing",
+    "nebius"
+   ],
+   "verdict": "skim"
+  },
   "15eJEb6oV1c": {
    "analyzed_utc": "2026-12-22T21:10:46Z",
    "best_parts": [
@@ -586,7 +695,7 @@
     }
    ],
    "duration_sec": 3750,
-   "final": "skim",
+   "final": "skip",
    "importance": 48,
    "new": "Am ehesten neu ist die offene Kritik eines Top-VC an Tranchen-Runden, obwohl er einräumt, dass praktisch jeder Investor schon bei solchen Runden mitgemacht hat.",
    "points": [
@@ -893,6 +1002,67 @@
    "topics": [],
    "verdict": "skip"
   },
+  "Ghu6Od2nCuA": {
+   "analyzed_utc": "2026-12-25T06:00:46Z",
+   "best_parts": [
+    {
+     "end": 3860,
+     "label": "Multi-Agent-Systeme: was sie bringen und was nicht",
+     "start": 3317
+    },
+    {
+     "end": 4500,
+     "label": "Bitter Lesson, Code ungelesen, weniger Incidents",
+     "start": 4066
+    },
+    {
+     "end": 7900,
+     "label": "Harness, Memory und warum Einfaches gewinnt",
+     "start": 7438
+    }
+   ],
+   "duration_sec": 9217,
+   "final": "skim",
+   "importance": 66,
+   "new": "Selbst Anthropic sieht bei Multi-Agent-Systemen meist nur Tempogewinne und wenig zusätzliche Intelligenz, außer bei sehr breiten Problemen.",
+   "points": [
+    {
+     "t": 2611,
+     "text": "Cherny: Code-Review und Merge-Entscheidung sind voll automatisiert, Wartung noch nicht ganz. Ein Engineer leistet heute so viel wie zehn oder hundert vor ein paar Jahren."
+    },
+    {
+     "t": 3527,
+     "text": "Cherny: Mehr Agenten helfen meist nur bei parallelisierbaren Aufgaben, und vor allem bei der Latenz. Intelligenzgewinne sind klein und kommen aus mehr Tokens und getrennten Context Windows."
+    },
+    {
+     "t": 4066,
+     "text": "Cherny: Nach der Bitter Lesson wird Gerüst laufend gelöscht. Mit Opus 5 flogen rund 80% des System Prompts raus, mit Opus 5.5 weitere 20 bis 50%."
+    },
+    {
+     "t": 4329,
+     "text": "Cherny: Das interne Codevolumen stieg seit Jahresbeginn etwa um das Zehnfache (genaue Zahl nicht parat), während Incidents stark sanken. Automatische Systeme prüfen Bugs, Security und Privacy."
+    },
+    {
+     "t": 4751,
+     "text": "Lesse: Anthropic hat klassische Coding-Interviews abgeschafft. Getestet wird, wie gut Bewerber mit Modellen Probleme lösen. Für schwierige Infrastruktur braucht es weiter tiefe Experten."
+    },
+    {
+     "t": 7601,
+     "text": "Cherny schätzt, dass mindestens 80% der Coding-Erfahrung aus dem Modell kommen, nicht aus dem Harness. Memory läuft heute simpel über Textdateien; Dateisuche per grep schlug die Vektordatenbank."
+    },
+    {
+     "t": 8026,
+     "text": "Lesse: Die API, die Claude ausliefert, wurde im laufenden Betrieb auf Rust umgestellt, ohne Rust-Erfahrung im Team. Ergebnis: etwa 70% weniger CPU, 80% weniger Speicher, 20% weniger Latenz."
+    }
+   ],
+   "published": "2026-12-20T21:24:17Z",
+   "reason": "Insiderwissen zu Agenten, Harness und Anthropics Arbeitsweise, aber in 153 Minuten viel Philosophie und Anekdoten, nichts zu Geschäftszahlen, Capex oder Hardware.",
+   "tldr": "Boris Cherny (Claude Code) und Katelyn Lesse (Claude Platform) sagen, dass Claude den gesamten Code von Claude Code schreibt und auch Code-Review automatisiert ist. Laut Cherny ist das Codevolumen seit Jahresbeginn etwa verzehnfacht, bei deutlich weniger Incidents. Multi-Agent-Systeme bringen ihm zufolge vor allem Tempo, und der Harness wird mit besseren Modellen immer schlanker.",
+   "topics": [
+    "ai-labs"
+   ],
+   "verdict": "skim"
+  },
   "IMz8Y8AfAt8": {
    "analyzed_utc": "2026-12-24T06:06:18Z",
    "best_parts": [
@@ -977,7 +1147,7 @@
     }
    ],
    "duration_sec": 4678,
-   "final": "skim",
+   "final": "skip",
    "importance": 42,
    "new": "Am ehesten neu sind die offenen Anekdoten zu Etched und Hugging Face und die Verlustquote von rund 20 % trotz sehr frühem Einstieg.",
    "points": [
@@ -1268,6 +1438,47 @@
     "nebius"
    ],
    "verdict": "watch"
+  },
+  "RZ6x1p1HzoQ": {
+   "analyzed_utc": "2026-12-25T06:01:12Z",
+   "best_parts": [],
+   "duration_sec": 1502,
+   "final": "skip",
+   "importance": 22,
+   "new": "",
+   "points": [
+    {
+     "t": 478,
+     "text": "Laut Litchfield werden moderne Chips aus lizenzierter IP wie Arm, PCI-Express- oder DDR-Controllern zusammengesetzt. Damit drohen auch im Chipdesign Supply-Chain-Angriffe wie in der Software."
+    },
+    {
+     "t": 897,
+     "text": "Er beschreibt Bauteile, die obsolet sind oder rund 87 Wochen Lieferzeit haben. Graumarkt-Angebote können echt, aus E-Schrott gewonnen oder umetikettiert sein."
+    },
+    {
+     "t": 1027,
+     "text": "Bei exportbeschränkten und knappen Teilen zählt seiner Ansicht nach Vertrauen mehr als Geld. Hersteller prüfen, ob eine Firma real ist, liefern kann und Umsatz verspricht."
+    },
+    {
+     "t": 1200,
+     "text": "Ob KI Revolution oder Blase ist, sei für die Versorgung zweitrangig. Verträge sind unterschrieben, Kapital ist zugesagt, das Angebot bleibt knapp."
+    },
+    {
+     "t": 1242,
+     "text": "Kleine Firmen wie seine müssen Lieferanten Nachfrage belegen, etwa mit verbindlichen Zusagen über siebenstellige Umsätze von neuseeländischen Kunden."
+    },
+    {
+     "t": 1329,
+     "text": "Er empfiehlt BYOD-Regeln, weil große Konzerne nicht genug Laptops kaufen können. Consumer- und Industriekanäle haben oft andere Lagerbestände als Firmenkanäle."
+    }
+   ],
+   "published": "2026-12-24T04:19:35Z",
+   "reason": "Überblick für Einsteiger zur Chip-Herstellung mit etwas Beschaffungspraxis, ohne neue Zahlen oder Argumente zu Firmen, Preisen oder Märkten.",
+   "tldr": "Robbie Litchfield, Mitgründer und Technikchef des neuseeländischen Hardware-Start-ups Novodisq, erklärt den Weg vom Sand über Wafer, Chipdesign, Lithografie und Test bis zum Einkauf. Bei Knappheit rät er, Nachfrage zu bündeln, eigene Geräte der Mitarbeiter zuzulassen (BYOD) und vorhandene Hardware mit Linux länger zu nutzen.",
+   "topics": [
+    "semiconductors"
+   ],
+   "verdict": "skip"
   },
   "RtpUypVOF_I": {
    "analyzed_utc": "2026-12-23T06:06:44Z",
@@ -1741,6 +1952,70 @@
    ],
    "verdict": "skim"
   },
+  "ak0hRffAS_0": {
+   "analyzed_utc": "2026-12-25T06:00:26Z",
+   "best_parts": [
+    {
+     "end": 213,
+     "label": "Warum 2028 wackelt: Nachfrage, SpaceX, China",
+     "start": 98
+    },
+    {
+     "end": 1350,
+     "label": "Neoclouds 2027: CoreWeave, Finanzierung, M&A",
+     "start": 1228
+    },
+    {
+     "end": 1545,
+     "label": "GPU-Preise, Neolabs und Preiswette",
+     "start": 1357
+    }
+   ],
+   "duration_sec": 1617,
+   "final": "watch",
+   "importance": 60,
+   "new": "SemiAnalysis, früher mit hohen Prognosen über dem Konsens, warnt nun vor schwächeren Frühindikatoren für 2028 und sieht Kapital als neuen Engpass.",
+   "points": [
+    {
+     "t": 140,
+     "text": "Laut SemiAnalysis verschlechtern sich die Frühindikatoren für 2028. Die Nachfrage nach neuer Datacenter-Infrastruktur sinkt etwas, einige große Treiber von 2026 werden schwächer, während das Angebot wächst."
+    },
+    {
+     "t": 181,
+     "text": "SpaceX baut laut den Sprechern 2027 mehr als Amazon. Die Nachfrage chinesischer Firmen außerhalb der USA lässt nach, dadurch wird für sie gebaute Kapazität am Markt frei."
+    },
+    {
+     "t": 392,
+     "text": "Datacenter-Leasing gilt ihnen als Frühindikator für Capex mit rund 1,5 Jahren Vorlauf. Als bisher mit Abstand größten Deal nennen sie OpenAI mit SB Energy über 8 GW, zuvor waren es etwa 1,5 GW."
+    },
+    {
+     "t": 1228,
+     "text": "Reyk erwartet, dass 2027 Neoclouds mit Powered Land, aber ohne Finanzierung, in Schwierigkeiten geraten. CoreWeave sieht er mit etwa 3 GW abgesichert, mit guter Ausführung und guten Kunden. Zu Nebius hieß es vorher, die Ausführung habe 2026 gehakt."
+    },
+    {
+     "t": 1313,
+     "text": "Jeremie erwartet viele M&A-Deals und Asset-Verkäufe, weil Entwickler kein Geld bekommen. Neolabs könnten 2027 kaum weiter Kapital ohne Umsatz aufnehmen, was einen Teil der Nachfrage wegbrechen ließe."
+    },
+    {
+     "t": 1401,
+     "text": "Die GPU-Preise sind laut Reyk widersprüchlich: SpaceX-Cluster wurden billiger, ein Oracle-H100-Vertrag wurde 12 % höher verlängert. Für große GB300-Cluster mit 100 MW sehen die Sprecher steigende Preise."
+    },
+    {
+     "t": 1527,
+     "text": "Wette für Ende 2027: Die Einjahres-Mietpreise für H100 oder H200 liegen 20 % unter heute. Zustimmung und Gegenposition werden im Transkript nicht klar den Personen zugeordnet."
+    }
+   ],
+   "published": "2026-12-24T20:31:47+00:00",
+   "reason": "SemiAnalysis liefert relevante Signale zu Nachfrage, Neoclouds, Nebius und GPU-Preisen, aber viel Rückblick, Eigenwerbung, Geplauder und wenig belegte Prognosen.",
+   "tldr": "SemiAnalysis sagt, 50 GW für 2027 seien nun Konsens, die Frühindikatoren für 2028 würden aber schwächer: weniger neue Datacenter-Nachfrage, weniger Nachfrage aus China und mehr Angebot, vor allem von SpaceX. Für 2027 erwarten die Sprecher Probleme für manche Neoclouds und Neolabs, M&A und Asset-Verkäufe, stark steigende Cyber-Ausgaben sowie CoreWeave als Gewinner. Ein Sprecher wettet auf 20 % niedrigere Einjahrespreise für H100/H200.",
+   "topics": [
+    "semiconductors",
+    "nebius",
+    "ai-labs",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
   "c6005rsvdAg": {
    "analyzed_utc": "2026-12-23T17:35:48Z",
    "best_parts": [
@@ -1761,7 +2036,7 @@
     }
    ],
    "duration_sec": 1973,
-   "final": "skim",
+   "final": "skip",
    "importance": 42,
    "new": "Am ehesten neu sind die konkreten Kennzahlen-Tricks, etwa die Hochrechnung aus zwei Wochen Umsatz und der Doppel-Fundraise mit verbilligter zweiter Tranche.",
    "points": [
@@ -1823,7 +2098,7 @@
     }
    ],
    "duration_sec": 3989,
-   "final": "watch",
+   "final": "skim",
    "importance": 64,
    "new": "Am nützlichsten ist die konkrete CapEx-Rechnung (Break-even nach 2 bis 3 Jahren bei meist 5-Jahres-Verträgen) zusammen mit der Erwartung von 40% AWS-Wachstum in 2027 und 2028.",
    "points": [
@@ -2151,6 +2426,68 @@
    "topics": [],
    "verdict": "skip"
   },
+  "sRhRi9AKYbQ": {
+   "analyzed_utc": "2026-12-25T06:01:31Z",
+   "best_parts": [
+    {
+     "end": 1035,
+     "label": "Eigene Modelle gegen Frontier: Thinking-Machines-Partnerschaft",
+     "start": 697
+    },
+    {
+     "end": 1691,
+     "label": "Sovereign AI als Wettbewerbsvorteil, Verhältnis zu Labs",
+     "start": 1319
+    },
+    {
+     "end": 4042,
+     "label": "Baufirma ersetzt SaaS durch Foundry",
+     "start": 3878
+    }
+   ],
+   "duration_sec": 4175,
+   "final": "skim",
+   "importance": 48,
+   "new": "Palantir partnert mit Thinking Machines und behauptet, nachtrainierte offene Modelle schlügen in Kunden-Workflows konsistent die Frontier-Modelle, allerdings ohne Belege im Gespräch.",
+   "points": [
+    {
+     "t": 697,
+     "text": "Ted (Palantir) zur Partnerschaft mit Thinking Machines: Mit Kundendaten und Entscheidungs-Traces lasse sich die Leistung empirisch über das Frontier-Niveau heben. Hinter geschlossenen APIs seien solche Feedback-Loops nicht sinnvoll möglich."
+    },
+    {
+     "t": 903,
+     "text": "Laut Ted ist es außerhalb von Software Engineering etwa ein Münzwurf, ob Open-Weight- oder Frontier-Modell von Haus aus besser läuft. Nach Post-Training mit Kundendaten liege man konsistent über dem Frontier."
+    },
+    {
+     "t": 822,
+     "text": "Akshay will ein eigenes Modell pro Workflow-Schritt, teils neben deterministischer Logik, und eventuell täglich neu trainiert. Kunden besitzen Daten, Decision Traces und feinabgestimmte Modelle und können sie exportieren, etwa über Apache Iceberg."
+    },
+    {
+     "t": 1361,
+     "text": "Ted argumentiert: Wer KI nur als Standardprodukt übernimmt, wird zum Vertriebskanal fremder Tokens, so wie viele SaaS-Kunden vor allem den Hyperscalern Cashflows gebracht hätten."
+    },
+    {
+     "t": 2636,
+     "text": "Die Post-Training-Ingenieure Andre und Ben: Produktionsmodelle müssen nur eine eng umrissene Aufgabe beherrschen. Generalisten reichen für verifizierbare Aufgaben wie Coding und Mathe; firmeneigenes Prozesswissen gehört in eigene Gewichte."
+    },
+    {
+     "t": 3383,
+     "text": "Ryan Hartman (Anduril Sentinel laut Transkript) hat Regna AI ausgegründet, um Open-Weight-Modelle souverän beim Department of War zu betreiben. Agentische Zielübergabe zwischen Ballon, UAV und Boot dauere Minuten statt 2 bis 3 Stunden."
+    },
+    {
+     "t": 3878,
+     "text": "Joe von der Baufirma Capterra/Cavana: Man ersetzt Schritt für Schritt Dispatch-, Zeiterfassungs- und Safety-Software durch Palantir Foundry, künftig auch Kalkulation und ERP. Das dort erworbene Wissen verkauft Capterra an andere Baufirmen."
+    }
+   ],
+   "published": "2026-12-18T20:14:39Z",
+   "reason": "Nur der Block zu Sovereign AI und Post-Training liefert Substanz; der Rest ist Palantir-Eigenwerbung, Kultur und Anekdoten ohne Zahlen.",
+   "tldr": "Palantir wirbt auf der AIPCon für Sovereign AI: Kunden sollen offene Modelle mit eigenen Daten nachtrainieren und die Gewichte besitzen, neu angekündigt in Partnerschaft mit Thinking Machines. Ted und Akshay von Palantir sagen, solche Modelle schlagen in spezifischen Workflows die Frontier-Modelle, nennen dafür aber keine Zahlen. Karp, Kunden und Mitarbeiter sprechen sonst vor allem über Kultur und Anwendungsfälle.",
+   "topics": [
+    "ai-labs",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
   "twwbpWMRvv8": {
    "analyzed_utc": "2026-12-23T06:09:21Z",
    "best_parts": [
@@ -2230,7 +2567,7 @@
     }
    ],
    "duration_sec": 3236,
-   "final": "skim",
+   "final": "skip",
    "importance": 44,
    "new": "Am ehesten überraschend ist Lemkins Praxisbericht, dass sein selbstgebauter Agent besser sei als fast alle gekauften B2B-Produkte.",
    "points": [
