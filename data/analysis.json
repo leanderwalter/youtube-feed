@@ -1,7 +1,7 @@
 {
  "briefing": {
-  "created_utc": "2026-12-25T06:01:48Z",
-  "overview": "Micron meldet 63,6 Mrd. $ Umsatz bei 87 % Bruttomarge und guidet für das nächste Quartal 68 Mrd. $, die Aktie fiel nachbörslich trotzdem um etwa 7 %. Beim KI-Ausbau rücken Finanzierungskosten und die Frage nach 2028 in den Vordergrund. Nvidia will bei zweifelhaften Abnehmern Eigentümer der Hardware bleiben und sie vermieten.",
+  "created_utc": "2026-12-26T06:00:54Z",
+  "overview": "Die Stimmung beim Compute-Ausbau kippt von der Nachfrage zur Finanzierung: SemiAnalysis sieht schwächere Frühindikatoren für 2028, und kleine Neoclouds gelten als gefährdet. Micron meldet Rekordzahlen mit rund 87 % Bruttomarge, die Aktie fiel trotzdem, und offen ist vor allem, was die neue Kapazität 2028 bewirkt. Nvidia will laut Jensen Huang bei zweifelhaften Abnehmern Hardware vermieten statt verkaufen, und offene Modelle gewinnen in Produkten an Gewicht.",
   "ranked": [
    "-qR0XiuQCDo",
    "15eJEb6oV1c",
@@ -12,12 +12,11 @@
    "5MY_uE3aTmk",
    "6j05Rs-XxrA",
    "6tGpRsGciwg",
-   "6wnC6cTiHW0",
+   "7rAHBNSmzg8",
    "DOG2lmRNMdA",
    "Ghu6Od2nCuA",
    "JEXN5KyWSNk",
    "Jb9useQG_TE",
-   "K-7ml6dpVJo",
    "RCHv_id4yJU",
    "RW2ExRs1U3o",
    "RZ6x1p1HzoQ",
@@ -32,6 +31,7 @@
    "c6005rsvdAg",
    "cvQpGNXe4kw",
    "d57L4TseGpw",
+   "dPekxfSfGkA",
    "mWmSEsssR9Y",
    "ppW1AyoUQao",
    "pxkCeRGgvqM",
@@ -42,78 +42,77 @@
   ],
   "skip": [
    "RZ6x1p1HzoQ",
+   "dPekxfSfGkA",
    "RtpUypVOF_I",
    "DOG2lmRNMdA",
    "s74HmD5gonE",
+   "2AP6Cdi0Csk",
    "JEXN5KyWSNk",
-   "utTTa5vPlrw",
-   "6j05Rs-XxrA",
    "c6005rsvdAg"
   ],
   "themes": [
    {
     "ids": [
+     "1MBBvIXVrUQ",
      "ak0hRffAS_0",
      "d57L4TseGpw",
-     "twwbpWMRvv8",
-     "1MBBvIXVrUQ",
-     "TjsCdOtPkcY",
-     "6wnC6cTiHW0"
+     "twwbpWMRvv8"
     ],
-    "text": "SemiAnalysis, der TeraWulf-CFO und Rory O'Driscoll sehen das Risiko vor allem in der Finanzierung: CoreWeave zahlt laut O'Driscoll unbesichert rund 15 % gegen 7-8 % mit Abnehmergarantie. Neil Movva hält kleine Neoclouds für gefährdet, CoreWeave und Nebius aber für unterbewertet. Micron nennt zusätzlich eine eingetrübte Nachfrage von Neoclouds.",
-    "title": "Kapital wird zum Engpass"
+    "text": "Movva, SemiAnalysis, der TeraWulf-CFO und Rory O'Driscoll sehen Kapitalkosten als zentrales Risiko. Uneinig sind sie beim Preis: Movva sieht bei Neuverträgen noch keinen Rückgang und hält CoreWeave und Nebius für unterbewertet, ein SemiAnalysis-Sprecher wettet auf 20 % niedrigere H100/H200-Jahrespreise, nennt aber CoreWeave als Gewinner.",
+    "title": "Neoclouds: Finanzierung wird zum Engpass"
    },
    {
     "ids": [
      "TjsCdOtPkcY",
-     "cvQpGNXe4kw",
-     "ak0hRffAS_0",
-     "TFs4gFOglxE"
+     "TFs4gFOglxE",
+     "5MY_uE3aTmk",
+     "ak0hRffAS_0"
     ],
-    "text": "Micron erwartet DRAM 2027 und 2028 knapper als 2026, und Andy Jassy rechnet in beiden Jahren mit 40 % AWS-Wachstum. SemiAnalysis sieht dagegen schwächere Frühindikatoren für 2028, und The Circuit hält Memory 2028 wegen neuer Kapazität für offen.",
-    "title": "Streit um das Jahr 2028"
+    "text": "Microns Management erwartet DRAM 2027 und 2028 knapper als 2026. The Circuit hält 2027 für stabil, 2028 aber wegen neuer Kapazität und möglicher Effizienzsprünge für offen, und Chamath stellt die Bewertungen wegen rekursiver Selbstverbesserung (RSI) grundsätzlich in Frage.",
+    "title": "Memory 2028: knapp oder Glut?"
    },
    {
     "ids": [
      "22RCfIWi4-Y",
      "-qR0XiuQCDo",
      "sRhRi9AKYbQ",
-     "6wnC6cTiHW0"
+     "RW2ExRs1U3o"
     ],
-    "text": "Laut Clement Delangue liegen offene Modelle 2-5 Monate zurück und sind etwa 6x billiger, bei Greptile laufen rund 80 % der Review-Inferenz darauf. Palantir behauptet sogar, nachtrainierte offene Modelle schlügen Frontier-Modelle in Kunden-Workflows, belegt das aber nicht mit Zahlen.",
-    "title": "Offene Modelle drücken die Preise"
+    "text": "Delangue sieht Open Source 2-5 Monate zurück und etwa 6x billiger, bei Greptile laufen rund 80 % der Review-Inferenz darauf. Palantir behauptet, nachtrainierte offene Modelle schlügen Frontier-Modelle in Kunden-Workflows, belegt das aber nicht.",
+    "title": "Offene Modelle drücken auf Frontier-Preise"
    },
    {
     "ids": [
+     "Ghu6Od2nCuA",
      "-qR0XiuQCDo",
      "ppW1AyoUQao",
-     "RCHv_id4yJU",
-     "Ghu6Od2nCuA"
+     "5AC_gIAjrtg",
+     "RCHv_id4yJU"
     ],
-    "text": "Greptile und die Panelisten aus der Produktion sehen Validierung, Review und Evaluation als neue Bremse, Manifest setzt auf Evals als Wettbewerbsvorteil. Bei Anthropic ist laut Boris Cherny auch das Code-Review automatisiert, und mehrere Agenten bringen vor allem Tempo.",
-    "title": "Agenten: Prüfen wird zum Engpass"
+    "text": "Cherny, Gupta und das Produktionspanel sind sich einig, dass Code schnell entsteht und Validierung, Review oder Evals bremsen. Bei der Automatisierung gehen sie auseinander: Bei Claude Code ist auch das Review automatisiert, Cannon-Brookes hält vollautonome Abläufe für einen Irrweg.",
+    "title": "Agenten: Engpass ist jetzt Prüfung"
    }
   ],
   "watch": [
    {
     "id": "ak0hRffAS_0",
-    "why": "In 26 Minuten: Warnsignale für 2028, Gewinner und Verlierer unter den Neoclouds und eine Wette auf fallende H100/H200-Preise."
+    "why": "Liefert in 26 Minuten die Gegenthese zum Konsens: schwächere Signale für 2028, Kapital als Engpass, Preiswette auf H100/H200 und Prognosen zu Neoclouds."
    },
    {
     "id": "1MBBvIXVrUQ",
-    "why": "Argumente zu Nvidias Chipzuteilung, Neocloud-Risiken, der Bewertung von Nebius und CoreWeave und Inferenz auf Nicht-Nvidia-Chips."
+    "why": "Erklärt Nvidias Chipzuteilung, die Risiken kleiner Neoclouds, die Bewertung von CoreWeave und Nebius und die Zukunft der Inferenz-Chips."
    },
    {
     "id": "RW2ExRs1U3o",
-    "why": "Jensen Huang erklärt selbst das Mietmodell, bei dem Nvidia Eigentümer bleibt; die Folgen für Neoclouds bleiben allerdings offen."
-   },
-   {
-    "id": "d57L4TseGpw",
-    "why": "Konkrete Konditionen der Anthropic-Finanzierung: 5,25 Mrd. $ zu 10,25 %, Zinsbeteiligung und Mittelverwendung."
+    "why": "Huang selbst zum neuen Mietmodell, bei dem Nvidia Eigentümer der Hardware bleibt, was das Neocloud-Geschäft direkt berühren könnte."
    },
    {
     "id": "TjsCdOtPkcY",
-    "why": "Primärquelle zu Memory: Margenplateau, HBM 2027 ausverkauft, gebundene Volumina und die genannten Nachfragebremsen."
+    "why": "Primärquelle zu Microns Margen, Angebotslage bis 2028, ausverkauftem HBM und erstmals genannter schwächerer Neocloud-Nachfrage."
+   },
+   {
+    "id": "d57L4TseGpw",
+    "why": "Zeigt an konkreten Zinsen und Leases, wie Anthropic-Rechenzentren finanziert werden und wo Projekte scheitern könnten."
    }
   ]
  },
@@ -156,6 +155,19 @@
    "title": "למה להקים דאטה סנטרים בישראל? ראיון עם עידו בן דוד, Technology Partners Manager ב-Nebius",
    "url": "https://www.youtube.com/watch?v=6tGpRsGciwg",
    "views": 840
+  },
+  "7rAHBNSmzg8": {
+   "channel_category": "",
+   "channel_id": "UC_Ba9K0eQnkh-w-q2ebHynw",
+   "channel_name": "메리츠증권(meritz On)",
+   "found_by": "semiconductor supply chain analysis",
+   "id": "7rAHBNSmzg8",
+   "published": "2026-12-23T08:17:16Z",
+   "summary_snippet": "📈 2027년 글로벌 반도체 전공정 장비(WFE) 시장은 처음으로 2,000억 달러를 넘어 2년 연속 역대 최대 규모를 경신할 전망입니다. 메모리 업체들의 새 공장이 잇따라 예정돼 있어 장비 투자 규모는 2026년보다 2027년, 2028년, 2029년으로 갈수록 커질 것으로 예상됩니다. IT 소재장비를 맡고 있는 김동관 연구원이 2027년 반도체 소부장을 「장비」와 「소재·부품·후공정」, 두 갈래로 나눠 짚어 봅니다. 장비 ",
+   "thumb": "https://i.ytimg.com/vi/7rAHBNSmzg8/hqdefault.jpg",
+   "title": "IT소재장비, 새 팹이 장비를 부른다ㅣ2027 증시전망ㅣ김동관 연구원",
+   "url": "https://www.youtube.com/watch?v=7rAHBNSmzg8",
+   "views": 15429
   },
   "Ghu6Od2nCuA": {
    "channel_category": "",
@@ -221,6 +233,19 @@
    "title": "TeraWulf CFO on Anthropic's Interest Deal and 2027 Plans! Plus, NUAI Signs With Anthropic?",
    "url": "https://www.youtube.com/watch?v=d57L4TseGpw",
    "views": 710
+  },
+  "dPekxfSfGkA": {
+   "channel_category": "",
+   "channel_id": "UCcKrtbISR6RFjkMT8Hk4HxQ",
+   "channel_name": "Inside Deal Podcast",
+   "found_by": "AI data center compute interview",
+   "id": "dPekxfSfGkA",
+   "published": "2026-12-24T12:00:10Z",
+   "summary_snippet": "On this episode of Inside Deal, Sam Schneider sits down with Eanna Murphy, founder and CEO of Montera Infrastructure, to trace a career that runs from a bed and breakfast in County Mayo, Ireland, to the center of the data center industry. M",
+   "thumb": "https://i.ytimg.com/vi/dPekxfSfGkA/hqdefault.jpg",
+   "title": "From a Village of 900 to a $5.8 Billion Exit. Now He’s Doing It Again. | Eanna Murphy",
+   "url": "https://www.youtube.com/watch?v=dPekxfSfGkA",
+   "views": 336
   },
   "ppW1AyoUQao": {
    "channel_category": "",
@@ -518,7 +543,7 @@
     }
    ],
    "duration_sec": 6945,
-   "final": "skim",
+   "final": "skip",
    "importance": 42,
    "new": "Sinai berichtet, dass KI-Agenten bei einer privaten ML-Designaufgabe in wenigen Jahren vom Ende des menschlichen Bewerberfelds an dessen Spitze vorbeigezogen sind.",
    "points": [
@@ -695,7 +720,7 @@
     }
    ],
    "duration_sec": 3750,
-   "final": "skip",
+   "final": "skim",
    "importance": 48,
    "new": "Am ehesten neu ist die offene Kritik eines Top-VC an Tranchen-Runden, obwohl er einräumt, dass praktisch jeder Investor schon bei solchen Runden mitgemacht hat.",
    "points": [
@@ -859,6 +884,69 @@
     "ai-labs",
     "semiconductors",
     "nebius",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "7rAHBNSmzg8": {
+   "analyzed_utc": "2026-12-26T06:00:29Z",
+   "best_parts": [
+    {
+     "end": 536,
+     "label": "Teile-Engpass und erwartete Prognoseanhebungen",
+     "start": 372
+    },
+    {
+     "end": 1071,
+     "label": "Zeitverzug von Equipment-Verkauf bis Wafer-Output",
+     "start": 907
+    },
+    {
+     "end": 1529,
+     "label": "CoWoS-Alternative Intel EMIB und Yield",
+     "start": 1446
+    }
+   ],
+   "duration_sec": 1628,
+   "final": "skim",
+   "importance": 55,
+   "new": "Am ehesten neu: der Teile-Engpass bei Equipment-Herstellern als möglicher Auslöser für Prognoseanhebungen und die geschätzte EMIB-Ausbeute von unter 50%.",
+   "points": [
+    {
+     "t": 126,
+     "text": "Lam Research, Applied Materials und KLA erwarten laut Kim für 2027 einen Equipment-Markt von 200-210 Mrd. Dollar, rund 30% mehr. Beim Capex wächst DRAM am stärksten, NAND und Foundry je über 20%."
+    },
+    {
+     "t": 206,
+     "text": "Für Samsung und SK Hynix erwartet der Markt 134 Billionen Won Investitionen dieses Jahr und etwa 170 Billionen im nächsten. Auch Micron will laut Kim deutlich erhöhen."
+    },
+    {
+     "t": 372,
+     "text": "Equipment-Hersteller können die Nachfrage wegen fehlender Teile (Vakuum, Gas, Plasma, Ventile) nicht bedienen. Die Zulieferer bauen seit Q3 aus, daher erwartet Kim spätestens zu den April-Calls höhere Marktprognosen."
+    },
+    {
+     "t": 577,
+     "text": "TeraFab zielt bis 2032 auf 1 Mio. Wafer pro Monat (700K Memory, 300K Logik), Intel ist Partner. Kim schätzt 500-1.000 Billionen Won Kosten und bezweifelt die Umsetzbarkeit."
+    },
+    {
+     "t": 947,
+     "text": "Von etwa 70-80K verkauftem Equipment für Hynix' M15X sind erst 40K als Kapazität sichtbar. Zwischen fertigem Reinraum und Produktion liegen historisch zwei bis drei Quartale."
+    },
+    {
+     "t": 1196,
+     "text": "Kim erwartet 2027 einen Volumenzyklus bei stabilen Memory-Preisen: fest im ersten Halbjahr, kein großer Rückgang im zweiten. Er nennt Soulbrain, Hansol Chemical, Hana Materials und TCK."
+    },
+    {
+     "t": 1446,
+     "text": "Wegen knapper CoWoS-Kapazität werden laut Medienberichten Google- oder Amazon-Chips auf Intels EMIB geprüft. Der Yield liegt laut Meritz-Recherche unter 50%, Ziel ab nächstem Jahr sind 60% oder mehr."
+    }
+   ],
+   "published": "2026-12-23T08:17:16Z",
+   "reason": "Solide Branchenanalyse mit Zahlen zu Capex, Teile-Engpässen und TeraFab, aber stark auf koreanische Zulieferer ausgerichtet und teils bekannt.",
+   "tldr": "Dong-gwan Kim (Meritz Securities) erwartet 2027 einen Equipment-Markt von 200-210 Mrd. Dollar, rund 30% mehr, was laut ihm aber weitgehend eingepreist ist. Neue Impulse sieht er in Prognoseanhebungen der Equipment-Hersteller ab etwa April und in Elon Musks TeraFab. Am besten gefallen ihm Materialien, Teile und Back-End, weil neue Fabs nun die Wafer-Volumen erhöhen.",
+   "topics": [
+    "semiconductors",
+    "micron",
     "tech-investing"
    ],
    "verdict": "skim"
@@ -2205,6 +2293,51 @@
    ],
    "verdict": "skim"
   },
+  "dPekxfSfGkA": {
+   "analyzed_utc": "2026-12-26T06:00:43Z",
+   "best_parts": [],
+   "duration_sec": 3437,
+   "final": "skip",
+   "importance": 25,
+   "new": "Die Quote von etwa 23 brauchbaren aus 625 geprüften Standorten zeigt, wie viele Angebote laut Murphy nicht tragfähig sind.",
+   "points": [
+    {
+     "t": 1649,
+     "text": "DigitalBridge übernahm 2024 laut Murphy das Unternehmen, für das er als globaler COO den Exit vorbereitete, für 5,8 Mrd. Dollar."
+    },
+    {
+     "t": 1937,
+     "text": "Monterras These: Single-Tenant-Hyperscale in Nordamerika, Mieter mit Investment-Grade, anfangs Standorte im Umkreis von 100 km um 2 Millionen Menschen, wegen Latenz bei Inferenz."
+    },
+    {
+     "t": 2144,
+     "text": "Monterra hat laut Murphy in 19 Monaten 625 Standorte geprüft. Nur etwa 23 erfüllten die Kriterien."
+    },
+    {
+     "t": 2226,
+     "text": "Erster Ausschlussgrund ist der Strom: Viele Spekulanten haben nur ein Feld als Option und hoffen auf einen Netzanschluss."
+    },
+    {
+     "t": 2268,
+     "text": "Versorger verlangen jetzt Anzahlungen in zwei- bis dreistelliger Millionenhöhe. Das bereinigt laut Murphy die Warteschlangen und hilft kapitalstarken Entwicklern."
+    },
+    {
+     "t": 2729,
+     "text": "Wegen Lieferketten müssen Technikentscheidungen 12 bis 18 Monate im Voraus fallen. Monterra versucht, den von Technologiewechseln betroffenen Gebäudeteil klein zu halten."
+    },
+    {
+     "t": 2645,
+     "text": "Als COO entließ Murphy in den ersten sechs Wochen 93 Leute, weil die Verwaltungskosten nicht zum angestrebten Exit-Multiple passten."
+    }
+   ],
+   "published": "2026-12-24T12:00:10Z",
+   "reason": "Überwiegend Karrierebiografie und Führungsratschläge; zum Rechenzentrumsmarkt gibt es nur wenige konkrete, meist bekannte Aussagen.",
+   "tldr": "Eanna Murphy war zehn Jahre bei Google Data Centers, baute dann das US-Geschäft von Yondr auf und gründete Monterra Infrastructure mit Bezug zu Stonepeak. Monterra baut Single-Tenant-Rechenzentren für Hyperscaler in Nordamerika und prüft Standorte vor allem auf gesicherten Strom. Laut Murphy stehen Rechenzentren erst im zweiten oder dritten Inning.",
+   "topics": [
+    "tech-investing"
+   ],
+   "verdict": "skip"
+  },
   "mWmSEsssR9Y": {
    "analyzed_utc": "2026-12-23T17:34:38Z",
    "best_parts": [
@@ -2567,7 +2700,7 @@
     }
    ],
    "duration_sec": 3236,
-   "final": "skip",
+   "final": "skim",
    "importance": 44,
    "new": "Am ehesten überraschend ist Lemkins Praxisbericht, dass sein selbstgebauter Agent besser sei als fast alle gekauften B2B-Produkte.",
    "points": [
