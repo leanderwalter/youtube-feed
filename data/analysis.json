@@ -1,7 +1,7 @@
 {
  "briefing": {
-  "created_utc": "2026-12-26T06:00:54Z",
-  "overview": "Die Stimmung beim Compute-Ausbau kippt von der Nachfrage zur Finanzierung: SemiAnalysis sieht schwächere Frühindikatoren für 2028, und kleine Neoclouds gelten als gefährdet. Micron meldet Rekordzahlen mit rund 87 % Bruttomarge, die Aktie fiel trotzdem, und offen ist vor allem, was die neue Kapazität 2028 bewirkt. Nvidia will laut Jensen Huang bei zweifelhaften Abnehmern Hardware vermieten statt verkaufen, und offene Modelle gewinnen in Produkten an Gewicht.",
+  "created_utc": "2026-12-27T17:34:35Z",
+  "overview": "Der Engpass beim KI-Ausbau ist laut SemiAnalysis, TeraWulf und 20VC inzwischen das Geld: Kredite für Neoclouds sind teuer oder kaum zu haben, und Nvidia will laut Jensen Huang bei zweifelhaften Abnehmern vermieten statt verkaufen. Micron meldet Rekordzahlen (63,6 Mrd. $ Umsatz, 87 % Bruttomarge), nennt aber erstmals schwächere Nachfrage von Neoclouds, während die Zweifel an 2028 zunehmen.",
   "ranked": [
    "-qR0XiuQCDo",
    "15eJEb6oV1c",
@@ -15,6 +15,7 @@
    "7rAHBNSmzg8",
    "DOG2lmRNMdA",
    "Ghu6Od2nCuA",
+   "IJG4-QWRwEI",
    "JEXN5KyWSNk",
    "Jb9useQG_TE",
    "RCHv_id4yJU",
@@ -25,16 +26,17 @@
    "TFs4gFOglxE",
    "TjsCdOtPkcY",
    "YYp8i_GjTSA",
-   "YpNnUfXKhHI",
    "ZEheHVY89Iw",
    "ak0hRffAS_0",
    "c6005rsvdAg",
    "cvQpGNXe4kw",
    "d57L4TseGpw",
    "dPekxfSfGkA",
+   "ftEec0Ein6E",
    "mWmSEsssR9Y",
    "ppW1AyoUQao",
    "pxkCeRGgvqM",
+   "rfLgMnNM0JY",
    "s74HmD5gonE",
    "sRhRi9AKYbQ",
    "twwbpWMRvv8",
@@ -43,9 +45,10 @@
   "skip": [
    "RZ6x1p1HzoQ",
    "dPekxfSfGkA",
-   "RtpUypVOF_I",
    "DOG2lmRNMdA",
    "s74HmD5gonE",
+   "RtpUypVOF_I",
+   "IJG4-QWRwEI",
    "2AP6Cdi0Csk",
    "JEXN5KyWSNk",
    "c6005rsvdAg"
@@ -54,65 +57,69 @@
    {
     "ids": [
      "1MBBvIXVrUQ",
+     "rfLgMnNM0JY",
      "ak0hRffAS_0",
      "d57L4TseGpw",
-     "twwbpWMRvv8"
+     "twwbpWMRvv8",
+     "RW2ExRs1U3o"
     ],
-    "text": "Movva, SemiAnalysis, der TeraWulf-CFO und Rory O'Driscoll sehen Kapitalkosten als zentrales Risiko. Uneinig sind sie beim Preis: Movva sieht bei Neuverträgen noch keinen Rückgang und hält CoreWeave und Nebius für unterbewertet, ein SemiAnalysis-Sprecher wettet auf 20 % niedrigere H100/H200-Jahrespreise, nennt aber CoreWeave als Gewinner.",
-    "title": "Neoclouds: Finanzierung wird zum Engpass"
+    "text": "Einig sind sich die Sprecher, dass Kapitalkosten das Problem sind und vor allem kleine oder schwach finanzierte Anbieter treffen. Movva hält CoreWeave und Nebius für unterbewertet und SemiAnalysis sieht CoreWeave als Gewinner; laut Movva sind Neuvertragspreise noch nicht gefallen, ein SemiAnalysis-Sprecher wettet dagegen auf 20 % niedrigere Einjahrespreise für H100/H200.",
+    "title": "Finanzierung bremst Neoclouds"
    },
    {
     "ids": [
      "TjsCdOtPkcY",
      "TFs4gFOglxE",
-     "5MY_uE3aTmk",
-     "ak0hRffAS_0"
+     "rfLgMnNM0JY",
+     "ak0hRffAS_0",
+     "cvQpGNXe4kw",
+     "5MY_uE3aTmk"
     ],
-    "text": "Microns Management erwartet DRAM 2027 und 2028 knapper als 2026. The Circuit hält 2027 für stabil, 2028 aber wegen neuer Kapazität und möglicher Effizienzsprünge für offen, und Chamath stellt die Bewertungen wegen rekursiver Selbstverbesserung (RSI) grundsätzlich in Frage.",
-    "title": "Memory 2028: knapp oder Glut?"
+    "text": "Micron erwartet DRAM 2027 und 2028 knapper als 2026. The Circuit sieht 2028 wegen neuer Kapazität dagegen offen, und SemiAnalysis erwartet sogar deutlich weniger Accelerator-Capex, während Amazon für 2027 und 2028 mit 40 % AWS-Wachstum rechnet.",
+    "title": "2028 wird zur offenen Frage"
    },
    {
     "ids": [
      "22RCfIWi4-Y",
-     "-qR0XiuQCDo",
      "sRhRi9AKYbQ",
+     "-qR0XiuQCDo",
      "RW2ExRs1U3o"
     ],
-    "text": "Delangue sieht Open Source 2-5 Monate zurück und etwa 6x billiger, bei Greptile laufen rund 80 % der Review-Inferenz darauf. Palantir behauptet, nachtrainierte offene Modelle schlügen Frontier-Modelle in Kunden-Workflows, belegt das aber nicht.",
-    "title": "Offene Modelle drücken auf Frontier-Preise"
+    "text": "Delangue sieht Open Source 2-5 Monate zurück und etwa 6x billiger, Palantir behauptet ohne Zahlen, nachtrainierte offene Modelle schlügen in Workflows die Frontier. Greptile liefert ein Praxisbeispiel: rund 80 % der Inference pro Code-Review laufen auf offenen Modellen.",
+    "title": "Offene Modelle drücken Frontier-Preise"
    },
    {
     "ids": [
      "Ghu6Od2nCuA",
      "-qR0XiuQCDo",
-     "ppW1AyoUQao",
      "5AC_gIAjrtg",
-     "RCHv_id4yJU"
+     "RCHv_id4yJU",
+     "ppW1AyoUQao"
     ],
-    "text": "Cherny, Gupta und das Produktionspanel sind sich einig, dass Code schnell entsteht und Validierung, Review oder Evals bremsen. Bei der Automatisierung gehen sie auseinander: Bei Claude Code ist auch das Review automatisiert, Cannon-Brookes hält vollautonome Abläufe für einen Irrweg.",
+    "text": "Wenn Agenten den Code schreiben, verschiebt sich die Arbeit zu Validierung, Evals und Review. Cherny berichtet von automatisiertem Code-Review bei Anthropic, während Cannon-Brookes vollautonome Entwicklung für einen Irrweg hält, weil Menschen über den Review-Bedarf entscheiden müssen.",
     "title": "Agenten: Engpass ist jetzt Prüfung"
    }
   ],
   "watch": [
    {
-    "id": "ak0hRffAS_0",
-    "why": "Liefert in 26 Minuten die Gegenthese zum Konsens: schwächere Signale für 2028, Kapital als Engpass, Preiswette auf H100/H200 und Prognosen zu Neoclouds."
+    "id": "RW2ExRs1U3o",
+    "why": "Huang erklärt, warum Nvidia in Zweifelsfällen vermieten statt verkaufen will, was Geschäftsmodell und Finanzierung der Branche verschieben kann."
    },
    {
     "id": "1MBBvIXVrUQ",
-    "why": "Erklärt Nvidias Chipzuteilung, die Risiken kleiner Neoclouds, die Bewertung von CoreWeave und Nebius und die Zukunft der Inferenz-Chips."
+    "why": "Konkrete Argumente zu Nvidias Chipvergabe, Neocloud-Risiken, der Bewertung von Nebius und CoreWeave und Inferenz auf Nicht-Nvidia-Chips bis 2028."
    },
    {
-    "id": "RW2ExRs1U3o",
-    "why": "Huang selbst zum neuen Mietmodell, bei dem Nvidia Eigentümer der Hardware bleibt, was das Neocloud-Geschäft direkt berühren könnte."
+    "id": "rfLgMnNM0JY",
+    "why": "SemiAnalysis erklärt, wie die Neocloud-Kredite austrockneten, und prognostiziert Übernahmen sowie 2028 deutlich weniger Accelerator-Capex."
    },
    {
     "id": "TjsCdOtPkcY",
-    "why": "Primärquelle zu Microns Margen, Angebotslage bis 2028, ausverkauftem HBM und erstmals genannter schwächerer Neocloud-Nachfrage."
+    "why": "Primärzahlen zu Margen, HBM, Knappheit bis 2028 und den ersten Bremsspuren bei der Nachfrage."
    },
    {
     "id": "d57L4TseGpw",
-    "why": "Zeigt an konkreten Zinsen und Leases, wie Anthropic-Rechenzentren finanziert werden und wo Projekte scheitern könnten."
+    "why": "Zeigt an echten Deals, was Rechenzentrumsfinanzierung kostet und wie Anthropic einen Teil der Zinsen trägt."
    }
   ]
  },
@@ -181,6 +188,19 @@
    "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
    "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
    "views": 1236977
+  },
+  "IJG4-QWRwEI": {
+   "channel_category": "",
+   "channel_id": "UC3Sv1JuKpbOx3csUO8FAo5g",
+   "channel_name": "Zhang Xiaojun Podcast",
+   "found_by": "AI lab researcher interview",
+   "id": "IJG4-QWRwEI",
+   "published": "2026-12-22T08:02:40Z",
+   "summary_snippet": "Today's guest is Le Cong, a tenured professor at Stanford University School of Medicine and the founder of Acelegen, a Silicon Valley AI for Science startup. Following AI for Coding and AI for Math, the world's AI model companies are search",
+   "thumb": "https://i.ytimg.com/vi/IJG4-QWRwEI/hqdefault.jpg",
+   "title": "Le Cong / Stanford: AI4S, Decisive Moments in Science, Solitude, the Secrets of Genes & Education",
+   "url": "https://www.youtube.com/watch?v=IJG4-QWRwEI",
+   "views": 13688
   },
   "RZ6x1p1HzoQ": {
    "channel_category": "",
@@ -1151,6 +1171,63 @@
    ],
    "verdict": "skim"
   },
+  "IJG4-QWRwEI": {
+   "analyzed_utc": "2026-12-27T17:33:38Z",
+   "best_parts": [
+    {
+     "end": 13739,
+     "label": "Startup gegen Frontier Labs: Zeitfenster und Moat",
+     "start": 13147
+    },
+    {
+     "end": 16764,
+     "label": "Strategien von Anthropic, OpenAI und Google",
+     "start": 15755
+    },
+    {
+     "end": 1293,
+     "label": "GPT-6 steuert den Laborroboter",
+     "start": 1079
+    }
+   ],
+   "duration_sec": 22046,
+   "final": "skip",
+   "importance": 46,
+   "new": "Neu ist vor allem Congs Anspruch, mit Molekülerzeugung direkt in Immunzellen rund 10.000-mal mehr Trainingsdaten zu gewinnen; das ist noch nicht publiziert und nicht unabhängig geprüft.",
+   "points": [
+    {
+     "t": 1122,
+     "text": "Laut Cong steuerte GPT-6 in seinem Labor per Kamera und Sprache einen Roboterarm. Die Leistung sei kaum von nachtrainierten Spezialmodellen zu unterscheiden, aber langsam und sehr teuer."
+    },
+    {
+     "t": 6845,
+     "text": "In der Biologie sei Verifikation um Größenordnungen teurer als bei Mathe oder Code. Nicht Tokens oder Compute fehlten, sondern Zeit und Menschen, um Ergebnisse zu prüfen."
+    },
+    {
+     "t": 13190,
+     "text": "Die großen Labs steckten ihre Kraft noch in digitale Selbstverbesserung. Das öffne Startups ein Zeitfenster, das laut Cong aber nicht lange offen bleibt. Später drohe Konkurrenz oder Übernahme."
+    },
+    {
+     "t": 14077,
+     "text": "Sein unveröffentlichtes Verfahren lässt \"Nanofabriken\" in Immunzellen Moleküle erzeugen: aus 100 Ausgangskonstrukten rund eine Million Datenpunkte in etwa sieben Tagen. Das sei 10.000-mal effizienter als üblich (seine Schätzung)."
+    },
+    {
+     "t": 15795,
+     "text": "Anthropic sei bei AI for Science am entschlossensten und wolle Medikamente selbst bis Phase I entwickeln. OpenAI konzentriere sich eher auf Modelle, Google habe die Wirkstoffforschung in Isomorphic Labs ausgelagert."
+    },
+    {
+     "t": 17268,
+     "text": "Für den Start eines solchen Unternehmens reichten einige Dutzend Millionen Dollar, vor allem wegen der Datenkosten. Acelegen hat diese Größenordnung eingesammelt, noch ohne Bewertung."
+    }
+   ],
+   "published": "2026-12-22T08:02:40Z",
+   "reason": "Einige Insider-Einschätzungen zu AI for Science und zur Strategie der Labs, aber sechs Stunden mit viel Biografie, CRISPR-Grundlagen, Wissenschaftsphilosophie und Bildung.",
+   "tldr": "Le Cong (Stanford, CRISPR-Pionier, Gründer von Acelegen) hält Daten und Verifikation im physischen Labor für den Engpass von AI for Science, nicht Modelle oder Compute. Er sieht Anthropic dort am entschlossensten und will selbst Open-Source- und API-Modelle mit eigenen Zelldaten zu einem Modell für Immuntherapie und Immunalterung ausbauen.",
+   "topics": [
+    "ai-labs"
+   ],
+   "verdict": "skim"
+  },
   "IMz8Y8AfAt8": {
    "analyzed_utc": "2026-12-24T06:06:18Z",
    "best_parts": [
@@ -2060,7 +2137,7 @@
     }
    ],
    "duration_sec": 1617,
-   "final": "watch",
+   "final": "skim",
    "importance": 60,
    "new": "SemiAnalysis, früher mit hohen Prognosen über dem Konsens, warnt nun vor schwächeren Frühindikatoren für 2028 und sieht Kapital als neuen Engpass.",
    "points": [
@@ -2338,6 +2415,67 @@
    ],
    "verdict": "skip"
   },
+  "ftEec0Ein6E": {
+   "analyzed_utc": "2026-12-27T17:34:02Z",
+   "best_parts": [
+    {
+     "end": 1481,
+     "label": "Prüfung von Trainingsläufen mit Aktivierungen",
+     "start": 881
+    },
+    {
+     "end": 3870,
+     "label": "Prognosen und Grenzen von Chain-of-Thought-Monitoring",
+     "start": 3405
+    },
+    {
+     "end": 4371,
+     "label": "Looped Transformer: Risiko oder Vorteil",
+     "start": 4118
+    }
+   ],
+   "duration_sec": 5547,
+   "final": "skim",
+   "importance": 63,
+   "new": "Neu ist vor allem die über 100-fache Kompression, mit der Goodfire alle Aktivierungen eines Trainingslaufs speichern will, um Fehlverhalten auf seine Ursache zurückzuführen.",
+   "points": [
+    {
+     "t": 924,
+     "text": "Laut Balsam übersehen LLM-Judges beim Lesen von Transkripten vieles. Goodfire findet Fehlverhalten wie Reward Hacking oder seltsames Multi-Agent-Verhalten unüberwacht direkt in den Aktivierungen."
+    },
+    {
+     "t": 1053,
+     "text": "Ein neues, noch unveröffentlichtes Verfahren komprimiert Aktivierungen über 100-fach. Damit lassen sich erstmals alle Aktivierungen eines Trainingslaufs in Frontier-Größe speichern und abfragen."
+    },
+    {
+     "t": 1396,
+     "text": "Die Umgebung, in der ein Fehlverhalten am häufigsten auftritt, ist oft nicht die, die es verstärkt hat. Ein Problem bei Computer Use ließ sich etwa auf eine Coding-Umgebung zurückführen."
+    },
+    {
+     "t": 1903,
+     "text": "Goodfire will in den nächsten Monaten ein Modell mit rund 1 Mrd. Parametern vollständig durch lesbaren Python-Code ersetzen, basierend auf Parameter Decomposition."
+    },
+    {
+     "t": 3405,
+     "text": "Balsams Prognosen für ein Jahr: erstes vollständiges Reverse Engineering eines größeren Modells, mehr Alignment-Fortschritt als in fünf Jahren und Interpretability-Monitoring, das Chain-of-Thought-Monitoring ergänzt oder damit mithält."
+    },
+    {
+     "t": 4160,
+     "text": "Looped Transformer können laut Balsam sauberere interne Schaltkreise bilden. Sie steuern aber ihre Chain of Thought besser und könnten bei falschen Trainingsanreizen deutlich besser täuschen."
+    },
+    {
+     "t": 4582,
+     "text": "Für ein Pacing der Frontier-Labs hält er Perplexity, besser Bits per Byte, mit rotierendem Testset bei Dritten für einen brauchbaren Auslöser zusätzlicher Sicherheitsprüfungen."
+    }
+   ],
+   "published": "2026-12-26T23:22:00+00:00",
+   "reason": "Insiderwissen zu Trainingsüberwachung bei Frontier-Labs, aber lange Interpretability-Theorie, Eigenwerbung und kaum Geschäftszahlen.",
+   "tldr": "Goodfire-CTO Daniel Balsam sagt, Modelle repräsentieren Cheating klar in ihren Aktivierungen. Goodfire nutzt das, um im Auftrag von OpenAI Trainingsläufe zu prüfen, Fehlverhalten früh zu erkennen und auf die auslösende Trainingsumgebung zurückzuführen. Die Firma hat eine Series C zu 2,1 Mrd. $ Bewertung angekündigt und bisher fast 500 Mio. $ eingesammelt.",
+   "topics": [
+    "ai-labs"
+   ],
+   "verdict": "skim"
+  },
   "mWmSEsssR9Y": {
    "analyzed_utc": "2026-12-23T17:34:38Z",
    "best_parts": [
@@ -2517,6 +2655,70 @@
    "topics": [
     "semiconductors",
     "micron"
+   ],
+   "verdict": "skim"
+  },
+  "rfLgMnNM0JY": {
+   "analyzed_utc": "2026-12-27T17:34:09Z",
+   "best_parts": [
+    {
+     "end": 796,
+     "label": "Kreditmärkte für Neoclouds trocknen aus",
+     "start": 732
+    },
+    {
+     "end": 1703,
+     "label": "Prognose: Neocloud-Übernahmen und Finanzierungsdruck",
+     "start": 1537
+    },
+    {
+     "end": 2092,
+     "label": "CPU-Wachstum, Capex-Abschwung 2028, Compute-Effizienz",
+     "start": 1703
+    }
+   ],
+   "duration_sec": 2480,
+   "final": "watch",
+   "importance": 54,
+   "new": "Bemerkenswert ist, dass SemiAnalysis für 2028 einen deutlichen Rückgang beim Accelerator-Capex erwartet, während die CPU-Stückzahlen weiter wachsen sollen.",
+   "points": [
+    {
+     "t": 732,
+     "text": "Laut Abhilash wirkte Nvidia als „Zentralbank der AI“ für Neoclouds und Labs. Nach dem Jensen-News-Cycle und der IFR-Regel zum Fernzugriff stiegen die Zinsen, Kredite versiegten, und Neoclouds verhandeln Verträge neu."
+    },
+    {
+     "t": 903,
+     "text": "Die Runde sieht 2026 als Ende des CUDA-Burggrabens, zumindest bei Inference. Abhilash sagt, alternative Chips seien in Teilen der Durchsatz-Latenz-Kurve gut und erste relevante Deals entstünden."
+    },
+    {
+     "t": 946,
+     "text": "Nick sagt, die Investorenfragen seien Mitte 2026 von Angebotsengpässen zu Nachfrage gekippt: Ist der Umsatz der AI-Labs echt, wie hoch ist ihr ARR, und wer bezahlt das alles?"
+    },
+    {
+     "t": 1537,
+     "text": "Abhilash erwartet 2027 mehr als vier Neocloud-Übernahmen oder Liquidationen über 500 Mio. Dollar. Jordan hält Pleiten meist für unwahrscheinlich, weil profitable Fünfjahresverträge tragen, neue Bauten aber am Geld scheitern."
+    },
+    {
+     "t": 1703,
+     "text": "Nick erwartet, dass CPU-Stückzahlen 2027 ähnlich stark wachsen wie Nvidia-GPUs. 2028 sollen sie durch Agenten-Nachfrage weiter wachsen, obwohl SemiAnalysis einen deutlichen Rückgang beim Accelerator-Capex erwartet."
+    },
+    {
+     "t": 1923,
+     "text": "Clara erwartet, dass Investoren 2027 Compute-Effizienz quantifizieren. Effizientere, stärker austauschbare Hardware könne Wert in andere Schichten verschieben. Abhilash meint, Software-Gewinne könnten die Hardware-Gewinne übertreffen, was deflationär für den AI-Trade wäre."
+    },
+    {
+     "t": 2133,
+     "text": "Jordan sagt voraus, dass OpenAI 2027 in der Twitter-Stimmung wieder als bestes Modell gilt. Bei Aufgaben wie Quant-Trading oder Chipdesign liege Astra vorn, bei Instruktionstreue und Designgeschmack führe Claude."
+    }
+   ],
+   "published": "2026-12-26T12:00:01+00:00",
+   "reason": "Viel interner Rückblick und Plauderei, aber einige relevante Aussagen zu AI-Finanzierung, Neoclouds, CPUs und einem erwarteten Capex-Abschwung 2028.",
+   "tldr": "Das SemiAnalysis-Team sagt, der Engpass sei 2026 von Lieferketten-Komponenten zum Geld gewandert. Nach dem „Jensen News Cycle“ und der IFR-Regel seien die Kreditmärkte für Neoclouds binnen rund 15 Tagen weitgehend ausgetrocknet. Für 2027/28 prognostizieren sie Neocloud-Übernahmen, CPU-Wachstum trotz eines erwarteten Rückgangs beim Accelerator-Capex 2028 und eine mögliche Rückkehr von OpenAI in der Nutzergunst.",
+   "topics": [
+    "semiconductors",
+    "nebius",
+    "ai-labs",
+    "tech-investing"
    ],
    "verdict": "skim"
   },
