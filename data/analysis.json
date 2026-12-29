@@ -1,7 +1,7 @@
 {
  "briefing": {
-  "created_utc": "2026-12-27T17:34:35Z",
-  "overview": "Der Engpass beim KI-Ausbau ist laut SemiAnalysis, TeraWulf und 20VC inzwischen das Geld: Kredite für Neoclouds sind teuer oder kaum zu haben, und Nvidia will laut Jensen Huang bei zweifelhaften Abnehmern vermieten statt verkaufen. Micron meldet Rekordzahlen (63,6 Mrd. $ Umsatz, 87 % Bruttomarge), nennt aber erstmals schwächere Nachfrage von Neoclouds, während die Zweifel an 2028 zunehmen.",
+  "created_utc": "2026-12-29T16:40:51Z",
+  "overview": "Die wichtigste Verschiebung: Laut SemiAnalysis ist jetzt Geld statt Lieferkette der Engpass, und die Kreditmärkte für Neoclouds sind binnen rund 15 Tagen weitgehend ausgetrocknet. Nvidia will bei zweifelhaften Abnehmern Hardware vermieten statt verkaufen, während Micron Rekordzahlen meldet (63,6 Mrd. $ Umsatz, 87 % Bruttomarge), aber erstmals schwächere Nachfrage von Neoclouds nennt. Offen ist vor allem, ob der Boom 2028 noch trägt.",
   "ranked": [
    "-qR0XiuQCDo",
    "15eJEb6oV1c",
@@ -10,13 +10,13 @@
    "2AP6Cdi0Csk",
    "5AC_gIAjrtg",
    "5MY_uE3aTmk",
-   "6j05Rs-XxrA",
    "6tGpRsGciwg",
    "7rAHBNSmzg8",
    "DOG2lmRNMdA",
    "Ghu6Od2nCuA",
    "IJG4-QWRwEI",
    "JEXN5KyWSNk",
+   "JSD5krXma1Y",
    "Jb9useQG_TE",
    "RCHv_id4yJU",
    "RW2ExRs1U3o",
@@ -25,10 +25,8 @@
    "SX1e13JPYvA",
    "TFs4gFOglxE",
    "TjsCdOtPkcY",
-   "YYp8i_GjTSA",
    "ZEheHVY89Iw",
    "ak0hRffAS_0",
-   "c6005rsvdAg",
    "cvQpGNXe4kw",
    "d57L4TseGpw",
    "dPekxfSfGkA",
@@ -37,89 +35,88 @@
    "ppW1AyoUQao",
    "pxkCeRGgvqM",
    "rfLgMnNM0JY",
-   "s74HmD5gonE",
+   "rv0w5sCEPkI",
    "sRhRi9AKYbQ",
+   "so5AeaU7srU",
    "twwbpWMRvv8",
    "utTTa5vPlrw"
   ],
   "skip": [
    "RZ6x1p1HzoQ",
-   "dPekxfSfGkA",
+   "so5AeaU7srU",
    "DOG2lmRNMdA",
-   "s74HmD5gonE",
    "RtpUypVOF_I",
-   "IJG4-QWRwEI",
-   "2AP6Cdi0Csk",
+   "dPekxfSfGkA",
+   "utTTa5vPlrw",
    "JEXN5KyWSNk",
-   "c6005rsvdAg"
+   "IJG4-QWRwEI"
   ],
   "themes": [
    {
     "ids": [
-     "1MBBvIXVrUQ",
      "rfLgMnNM0JY",
      "ak0hRffAS_0",
      "d57L4TseGpw",
+     "1MBBvIXVrUQ",
      "twwbpWMRvv8",
-     "RW2ExRs1U3o"
+     "rv0w5sCEPkI"
     ],
-    "text": "Einig sind sich die Sprecher, dass Kapitalkosten das Problem sind und vor allem kleine oder schwach finanzierte Anbieter treffen. Movva hält CoreWeave und Nebius für unterbewertet und SemiAnalysis sieht CoreWeave als Gewinner; laut Movva sind Neuvertragspreise noch nicht gefallen, ein SemiAnalysis-Sprecher wettet dagegen auf 20 % niedrigere Einjahrespreise für H100/H200.",
-    "title": "Finanzierung bremst Neoclouds"
+    "text": "Einig sind sich die Sprecher, dass Kapitalkosten das Problem sind und schwächere Anbieter unter Druck oder in Übernahmen geraten. Beim Preis gehen die Erwartungen auseinander: Laut Sail-CEO Movva sind Neuvertragspreise noch nicht gefallen und CoreWeave und Nebius unterbewertet, ein SemiAnalysis-Sprecher wettet dagegen auf 20 % niedrigere Einjahrespreise für H100/H200.",
+    "title": "Finanzierung trifft die Neoclouds"
    },
    {
     "ids": [
      "TjsCdOtPkcY",
      "TFs4gFOglxE",
-     "rfLgMnNM0JY",
      "ak0hRffAS_0",
-     "cvQpGNXe4kw",
-     "5MY_uE3aTmk"
+     "rfLgMnNM0JY",
+     "cvQpGNXe4kw"
     ],
-    "text": "Micron erwartet DRAM 2027 und 2028 knapper als 2026. The Circuit sieht 2028 wegen neuer Kapazität dagegen offen, und SemiAnalysis erwartet sogar deutlich weniger Accelerator-Capex, während Amazon für 2027 und 2028 mit 40 % AWS-Wachstum rechnet.",
-    "title": "2028 wird zur offenen Frage"
+    "text": "Micron erwartet DRAM 2027 und 2028 knapper als 2026, The Circuit hält 2028 wegen neuer Kapazität für offen. SemiAnalysis sieht schwächere Frühindikatoren und einen deutlichen Rückgang beim Accelerator-Capex 2028, Amazon-Chef Jassy erwartet dagegen 40 % AWS-Wachstum auch in 2028.",
+    "title": "2028 ist der Streitpunkt"
    },
    {
     "ids": [
      "22RCfIWi4-Y",
-     "sRhRi9AKYbQ",
      "-qR0XiuQCDo",
+     "sRhRi9AKYbQ",
      "RW2ExRs1U3o"
     ],
-    "text": "Delangue sieht Open Source 2-5 Monate zurück und etwa 6x billiger, Palantir behauptet ohne Zahlen, nachtrainierte offene Modelle schlügen in Workflows die Frontier. Greptile liefert ein Praxisbeispiel: rund 80 % der Inference pro Code-Review laufen auf offenen Modellen.",
-    "title": "Offene Modelle drücken Frontier-Preise"
+    "text": "Hugging-Face-CEO Delangue sieht Open Source 2-5 Monate zurück und etwa 6x billiger, bei Greptile laufen rund 80 % der Inferenz pro Review auf offenen Modellen. Palantir behauptet sogar Überlegenheit nachtrainierter offener Modelle in Kunden-Workflows, nennt aber keine Zahlen.",
+    "title": "Offene Modelle drücken die Preise"
    },
    {
     "ids": [
      "Ghu6Od2nCuA",
      "-qR0XiuQCDo",
+     "ppW1AyoUQao",
      "5AC_gIAjrtg",
-     "RCHv_id4yJU",
-     "ppW1AyoUQao"
+     "RCHv_id4yJU"
     ],
-    "text": "Wenn Agenten den Code schreiben, verschiebt sich die Arbeit zu Validierung, Evals und Review. Cherny berichtet von automatisiertem Code-Review bei Anthropic, während Cannon-Brookes vollautonome Entwicklung für einen Irrweg hält, weil Menschen über den Review-Bedarf entscheiden müssen.",
-    "title": "Agenten: Engpass ist jetzt Prüfung"
+    "text": "Mehrere Sprecher sehen den Engpass nicht mehr beim Schreiben von Code, sondern bei Review und Evals. Uneinig sind sie beim Grad der Autonomie: Bei Claude Code ist laut Anthropic auch das Review automatisiert, Atlassian-CEO Cannon-Brookes hält vollautonome „Dark Factories“ für einen Irrweg.",
+    "title": "Agents: Prüfen wird zum Engpass"
    }
   ],
   "watch": [
    {
+    "id": "rfLgMnNM0JY",
+    "why": "Erklärt, warum Kredit für Neoclouds knapp wurde, und liefert prüfbare Prognosen zu Übernahmen, CPU-Wachstum und Accelerator-Capex 2028."
+   },
+   {
     "id": "RW2ExRs1U3o",
-    "why": "Huang erklärt, warum Nvidia in Zweifelsfällen vermieten statt verkaufen will, was Geschäftsmodell und Finanzierung der Branche verschieben kann."
+    "why": "Jensen Huang selbst zum neuen Mietmodell von Nvidia; die Folgen für Nebius und CoreWeave bleiben allerdings unbesprochen."
    },
    {
     "id": "1MBBvIXVrUQ",
-    "why": "Konkrete Argumente zu Nvidias Chipvergabe, Neocloud-Risiken, der Bewertung von Nebius und CoreWeave und Inferenz auf Nicht-Nvidia-Chips bis 2028."
-   },
-   {
-    "id": "rfLgMnNM0JY",
-    "why": "SemiAnalysis erklärt, wie die Neocloud-Kredite austrockneten, und prognostiziert Übernahmen sowie 2028 deutlich weniger Accelerator-Capex."
-   },
-   {
-    "id": "TjsCdOtPkcY",
-    "why": "Primärzahlen zu Margen, HBM, Knappheit bis 2028 und den ersten Bremsspuren bei der Nachfrage."
+    "why": "Argumente zu Nvidias Chipzuteilung, Neocloud-Risiken, der Bewertung von CoreWeave und Nebius und Inferenz auf Nicht-Nvidia-Chips."
    },
    {
     "id": "d57L4TseGpw",
-    "why": "Zeigt an echten Deals, was Rechenzentrumsfinanzierung kostet und wie Anthropic einen Teil der Zinsen trägt."
+    "why": "Konkrete Konditionen eines 5,25-Mrd.-Dollar-Kredits zeigen, wie Anthropic Zinsen mitträgt und woran Projekte für 2028 scheitern könnten."
+   },
+   {
+    "id": "TjsCdOtPkcY",
+    "why": "Primärquelle zu HBM-Ausverkauf, Margenplateau, gebundenem Volumen und den Faktoren, die die Nachfrage inzwischen bremsen."
    }
   ]
  },
@@ -176,6 +173,19 @@
    "url": "https://www.youtube.com/watch?v=7rAHBNSmzg8",
    "views": 15429
   },
+  "9Fx-esx3mAw": {
+   "channel_category": "",
+   "channel_id": "UClWTCPVi-AU9TeCN6FkGARg",
+   "channel_name": "EO",
+   "found_by": "AI lab researcher interview",
+   "id": "9Fx-esx3mAw",
+   "published": "2026-12-28T14:00:14Z",
+   "summary_snippet": "This video is sponsored by beehiiv, the newsletter platform to write, publish, and grow your audience, and monetize it with paid subscriptions and sponsorships. Get 30% off for 3 months: https://beehiiv.link/fall30 Four researchers left NVI",
+   "thumb": "https://i.ytimg.com/vi/9Fx-esx3mAw/hqdefault.jpg",
+   "title": "Inside the race to build the smartest robot brain | Dream Labs",
+   "url": "https://www.youtube.com/watch?v=9Fx-esx3mAw",
+   "views": 7970
+  },
   "Ghu6Od2nCuA": {
    "channel_category": "",
    "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
@@ -201,6 +211,19 @@
    "title": "Le Cong / Stanford: AI4S, Decisive Moments in Science, Solitude, the Secrets of Genes & Education",
    "url": "https://www.youtube.com/watch?v=IJG4-QWRwEI",
    "views": 13688
+  },
+  "JSD5krXma1Y": {
+   "channel_category": "",
+   "channel_id": "UC5mVFJf71Ax6TJZcbmTnilw",
+   "channel_name": "老石谈芯 Shilicon Talk",
+   "found_by": "AI data center compute interview",
+   "id": "JSD5krXma1Y",
+   "published": "2026-12-29T00:00:19Z",
+   "summary_snippet": "本期《造芯者说》，我对话了Cadence全球副总裁兼系统设计与分析部门总经理Michael Jackson。提到Cadence，大家最先想到的往往是芯片设计 EDA 软件，但这几年，他们正把业务从一颗芯片一路延伸到封装、板级、数据中心乃至汽车安全等更广阔的物理世界。所以我们究竟能在电脑里多大程度地还原现实？当 AI 已经能够自主完成越来越复杂的工程设计，人类工程师的价值又在哪里？ 其他来自「造芯者说」的深度访谈内容： 安克CEO阳萌：https://youtu.be/kMBj",
+   "thumb": "https://i.ytimg.com/vi/JSD5krXma1Y/hqdefault.jpg",
+   "title": "当EDA巨头造出超级智能体，人类工程师还能干什么？对话Cadence副总裁Michael Jackson【造芯者说】",
+   "url": "https://www.youtube.com/watch?v=JSD5krXma1Y",
+   "views": 3581
   },
   "RZ6x1p1HzoQ": {
    "channel_category": "",
@@ -563,7 +586,7 @@
     }
    ],
    "duration_sec": 6945,
-   "final": "skip",
+   "final": "skim",
    "importance": 42,
    "new": "Sinai berichtet, dass KI-Agenten bei einer privaten ML-Designaufgabe in wenigen Jahren vom Ende des menschlichen Bewerberfelds an dessen Spitze vorbeigezogen sind.",
    "points": [
@@ -1349,6 +1372,69 @@
    "reason": "Ehrliche Frühphasen-Lektionen mit einigen Zahlen aus über 1.000 Deals, aber viel Allgemeines und fast nichts zu AI-Labs, Chips, Memory oder Neoclouds.",
    "tldr": "Ed Lando (Pareto, über 1.100 Investments) rät, kluge Menschen aus dem eigenen Umfeld früh zu niedrigen Bewertungen zu finanzieren und bei Überzeugung nachzulegen. Laut ihm liegt seine Verlustquote bei etwa 20 %, Pre-Seed-Fonds lohnen sich ökonomisch nicht, und Glück ist wohl der größte Treiber. Verpasst hat er unter anderem Etched wegen des Preises und Hugging Face, weil er nur auf die erste Produktidee schaute.",
    "topics": [
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "JSD5krXma1Y": {
+   "analyzed_utc": "2026-12-29T09:27:26Z",
+   "best_parts": [
+    {
+     "end": 1106,
+     "label": "Rechenzentrum-Thermik und Optimierungs-KI mit Zahlen",
+     "start": 821
+    },
+    {
+     "end": 1311,
+     "label": "Super Agents und Aura Stack Beispiel",
+     "start": 1106
+    },
+    {
+     "end": 1558,
+     "label": "Cadence-Agentenfamilie und ihre Hierarchie",
+     "start": 1475
+    }
+   ],
+   "duration_sec": 2764,
+   "final": "skim",
+   "importance": 41,
+   "new": "Am konkretesten ist die Aufstellung eigener Super Agents je Designdomäne mit Beispielen zur Zeitersparnis, etwa beim Anlegen der PCB-Bibliothek.",
+   "points": [
+    {
+     "t": 821,
+     "text": "Jackson: Thermische Simulation mit dem Produkt Reality zeigte bei einem Kunden, dass etwa 20% mehr Computer ins Rechenzentrum passen, bei leicht reduzierter Leistung und eingehaltenem thermischem Limit."
+    },
+    {
+     "t": 984,
+     "text": "Optimierungs-KI verbesserte die Aerodynamik eines Fahrzeugs um 15% in etwa einer Stunde. Vorher waren rund 14 Stunden Datenerzeugung auf 8 A100-GPUs und 6 Stunden Modellbau nötig."
+    },
+    {
+     "t": 1230,
+     "text": "Aura Stack liest aus PDF-Datenblättern Symbole für die PCB-Bibliothek aus. Laut Jackson dauert das statt sechs bis acht Stunden etwa 30 Minuten."
+    },
+    {
+     "t": 1475,
+     "text": "Cadence setzt auf getrennte Super Agents: Chip Stack (Verifikation), Inno Stack (Digital), Vera Stack (Analog), Aura Stack (PCB und Packaging) und System Stack (mechanisch-physikalische Abläufe, interner Name)."
+    },
+    {
+     "t": 1761,
+     "text": "Die Agenten bauen auf etablierten Tools wie Allegro, Virtuoso und Innovus auf. Deren Bewährung in sehr vielen Designs ist laut Jackson der Wert gegenüber generischen Agenten."
+    },
+    {
+     "t": 2384,
+     "text": "Super Agents sind laut Jackson in einem sehr frühen Einsatzstadium. Finale Validierung und Spezifikation brauchen weiter Menschen. Kundendaten bleiben beim Kunden."
+    },
+    {
+     "t": 2508,
+     "text": "Intern nutzt Cadence KI für Softwareentwicklung. Jackson nennt gehörte Beispiele: Python-zu-C++-Konvertierung in drei statt 30 Tagen, Review von 300 Dateien in etwa 30 Minuten statt drei Tagen."
+    }
+   ],
+   "published": "2026-12-29T00:00:19Z",
+   "reason": "Ein Cadence-Manager liefert einige konkrete Zahlen zu EDA-Agenten und Simulation, bleibt aber oft produktnah und ohne Aussagen zu Geschäft, Preisen oder Wettbewerb.",
+   "tldr": "Michael Jackson von Cadence beschreibt den Ausbau vom Chip-EDA zur Simulation ganzer Systeme, von Package und PCB bis Rechenzentrum und Auto. Cadence baut je Domäne eigene „Super Agents“, die bestehende Tools orchestrieren. Laut Jackson steht deren Einsatz noch ganz am Anfang.",
+   "topics": [
+    "semiconductors",
+    "ai-labs",
     "tech-investing"
    ],
    "verdict": "skim"
@@ -2722,6 +2808,69 @@
    ],
    "verdict": "skim"
   },
+  "rv0w5sCEPkI": {
+   "analyzed_utc": "2026-12-29T08:26:23Z",
+   "best_parts": [
+    {
+     "end": 240,
+     "label": "Neocloud- und Inference-Risiken",
+     "start": 122
+    },
+    {
+     "end": 1596,
+     "label": "Agent-Infrastruktur-M&A und Neocloud-Konsolidierung",
+     "start": 1268
+    },
+    {
+     "end": 2350,
+     "label": "IPO-Fenster und Folgen für Venture",
+     "start": 2145
+    }
+   ],
+   "duration_sec": 3042,
+   "final": "skim",
+   "importance": 48,
+   "new": "Am ehesten neu ist die These, dass 12-20 Mrd. $ teure Zukäufe von Agent-Infrastruktur 2027 als normale Tuck-ins gelten werden.",
+   "points": [
+    {
+     "t": 122,
+     "text": "O'Driscoll: Neoclouds sind binäre Wetten. Ohne Finanzierung, Bau und Mieter droht Halbierung oder Null. N-Scale peilte angeblich 30 Mrd. $ beim IPO an und raist nun vielleicht um 15 Mrd. $."
+    },
+    {
+     "t": 204,
+     "text": "O'Driscoll: Weil Neoclouds Kapital brauchen, müssen Inference-Anbieter zunehmend Vorauszahlungen leisten. Das bringt auch diesen Asset-light-Firmen hohes finanzielles Risiko."
+    },
+    {
+     "t": 939,
+     "text": "Stebbings tippt auf einen CEO-Wechsel bei OpenAI. O'Driscoll argumentiert: OpenAI muss 2027 für Kapital an die Börse, Altman will aber offenbar keine börsennotierte Firma führen."
+    },
+    {
+     "t": 1268,
+     "text": "Lemkin erwartet Übernahmen von Supabase, Exa oder Aikido durch große Clouds. Die neue Größe für Tuck-ins sei 12-20 Mrd. $."
+    },
+    {
+     "t": 1513,
+     "text": "O'Driscoll erwartet in den nächsten Jahren viel Konsolidierung zwischen Neoclouds, Inference-Anbietern und Hyperscalern. Die Assets blieben wertvoll, die Schulden seien aber hoch."
+    },
+    {
+     "t": 2166,
+     "text": "O'Driscoll: Nach den drei Billionen-IPOs, zuletzt OpenAI 2027, folgt nichts Vergleichbares. Danach kommen wenige um 200 Mrd. $ und viele um 40-50 Mrd. $, sofern die Märkte mitspielen."
+    },
+    {
+     "t": 2946,
+     "text": "Lemkin und Stebbings: Tech-Firmen streichen 30% der Stellen, manche Funktionen mehr als 50%. 2027 werde das schlechteste VC-Fundraising-Jahr, Megafonds nähmen fast alles (Stebbings: 99%)."
+    }
+   ],
+   "published": "2026-12-28T15:00:02+00:00",
+   "reason": "Prognose-Runde mit einigen brauchbaren Thesen zu Neoclouds, Agent-Infrastruktur-M&A und IPO-Fenster, aber überwiegend Meinung mit wenig neuen Daten und viel Geplauder.",
+   "tldr": "Rory O'Driscoll, Jason Lemkin und Harry Stebbings geben Prognosen für 2027 ab. Sie erwarten Konsolidierung bei Neoclouds und Inference-Anbietern, Übernahmen von Agent-Infrastruktur für 12-20 Mrd. $ und nach OpenAI ein Ende der Billionen-IPOs. Lemkin rechnet zudem mit Entlassungen von rund 30% in Tech-Firmen.",
+   "topics": [
+    "ai-labs",
+    "nebius",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
   "s74HmD5gonE": {
    "analyzed_utc": "2026-12-22T21:10:48Z",
    "best_parts": [],
@@ -2823,6 +2972,41 @@
    ],
    "verdict": "skim"
   },
+  "so5AeaU7srU": {
+   "analyzed_utc": "2026-12-29T16:40:31Z",
+   "best_parts": [],
+   "duration_sec": 517,
+   "final": "skip",
+   "importance": 15,
+   "new": "",
+   "points": [
+    {
+     "t": 0,
+     "text": "Der Kanal hatte 2026 rund 30 Millionen Views, insgesamt über 163 Millionen. Die 1 Million Abonnenten erwartet er erst im nächsten Jahr."
+    },
+    {
+     "t": 84,
+     "text": "Laut ihm schlug die Begeisterung über LLMs im Jahresverlauf in wachsendes Entsetzen um. Die Haltung zu AI sei inzwischen politisch aufgeladen."
+    },
+    {
+     "t": 207,
+     "text": "Eine große Änderung des YouTube-Algorithmus zur Jahresmitte drängt ihn nach eigener Aussage zu kürzeren, aktuelleren Videos statt langer zeitloser Themen."
+    },
+    {
+     "t": 290,
+     "text": "Die von ihm getroffenen AI-Forscher erlebte er meist als besonnen, mit realistischem Blick auf die Grenzen von AI."
+    },
+    {
+     "t": 371,
+     "text": "Ein schwerer Bandscheibenvorfall mit Ischiasschmerzen schränkt seine Arbeit stark ein."
+    }
+   ],
+   "published": "2026-12-27T23:00:31+00:00",
+   "reason": "Persönlicher Jahresrückblick des Kanals, ohne neue Fakten oder Argumente zu AI, Chips, Speicher oder Investing.",
+   "tldr": "Der Macher von Asianometry blickt auf sein Kanaljahr 2026 zurück: rund 30 Millionen Views, Lieblingsvideos, ein geänderter YouTube-Algorithmus und ein schwerer Bandscheibenvorfall. Zu AI sagt er nur, sie bleibe für ihn eine Technologie wie andere, die Stimmung sei aber polarisierter und wütender geworden.",
+   "topics": [],
+   "verdict": "skip"
+  },
   "twwbpWMRvv8": {
    "analyzed_utc": "2026-12-23T06:09:21Z",
    "best_parts": [
@@ -2902,7 +3086,7 @@
     }
    ],
    "duration_sec": 3236,
-   "final": "skim",
+   "final": "skip",
    "importance": 44,
    "new": "Am ehesten überraschend ist Lemkins Praxisbericht, dass sein selbstgebauter Agent besser sei als fast alle gekauften B2B-Produkte.",
    "points": [
