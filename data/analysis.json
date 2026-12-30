@@ -1,10 +1,9 @@
 {
  "briefing": {
-  "created_utc": "2026-12-29T16:40:51Z",
-  "overview": "Die wichtigste Verschiebung: Laut SemiAnalysis ist jetzt Geld statt Lieferkette der Engpass, und die Kreditmärkte für Neoclouds sind binnen rund 15 Tagen weitgehend ausgetrocknet. Nvidia will bei zweifelhaften Abnehmern Hardware vermieten statt verkaufen, während Micron Rekordzahlen meldet (63,6 Mrd. $ Umsatz, 87 % Bruttomarge), aber erstmals schwächere Nachfrage von Neoclouds nennt. Offen ist vor allem, ob der Boom 2028 noch trägt.",
+  "created_utc": "2026-12-30T20:06:03Z",
+  "overview": "Der Engpass beim KI-Ausbau verschiebt sich laut SemiAnalysis zum Geld: Die Kreditmärkte für Neoclouds seien binnen rund 15 Tagen weitgehend ausgetrocknet, und Nvidia will bei zweifelhaften Abnehmern die Hardware behalten und vermieten. Micron meldet zugleich 87 % Bruttomarge und hält DRAM bis 2028 für knapper als 2026, andere sehen gerade 2028 als Risikojahr.",
   "ranked": [
    "-qR0XiuQCDo",
-   "15eJEb6oV1c",
    "1MBBvIXVrUQ",
    "22RCfIWi4-Y",
    "2AP6Cdi0Csk",
@@ -12,13 +11,13 @@
    "5MY_uE3aTmk",
    "6tGpRsGciwg",
    "7rAHBNSmzg8",
+   "9Fx-esx3mAw",
    "DOG2lmRNMdA",
    "Ghu6Od2nCuA",
    "IJG4-QWRwEI",
    "JEXN5KyWSNk",
    "JSD5krXma1Y",
    "Jb9useQG_TE",
-   "RCHv_id4yJU",
    "RW2ExRs1U3o",
    "RZ6x1p1HzoQ",
    "RtpUypVOF_I",
@@ -27,12 +26,10 @@
    "TjsCdOtPkcY",
    "ZEheHVY89Iw",
    "ak0hRffAS_0",
-   "cvQpGNXe4kw",
    "d57L4TseGpw",
    "dPekxfSfGkA",
    "ftEec0Ein6E",
    "mWmSEsssR9Y",
-   "ppW1AyoUQao",
    "pxkCeRGgvqM",
    "rfLgMnNM0JY",
    "rv0w5sCEPkI",
@@ -43,13 +40,12 @@
   ],
   "skip": [
    "RZ6x1p1HzoQ",
-   "so5AeaU7srU",
-   "DOG2lmRNMdA",
-   "RtpUypVOF_I",
    "dPekxfSfGkA",
-   "utTTa5vPlrw",
+   "so5AeaU7srU",
+   "RtpUypVOF_I",
+   "DOG2lmRNMdA",
    "JEXN5KyWSNk",
-   "IJG4-QWRwEI"
+   "JSD5krXma1Y"
   ],
   "themes": [
    {
@@ -57,22 +53,24 @@
      "rfLgMnNM0JY",
      "ak0hRffAS_0",
      "d57L4TseGpw",
-     "1MBBvIXVrUQ",
      "twwbpWMRvv8",
-     "rv0w5sCEPkI"
+     "1MBBvIXVrUQ",
+     "TjsCdOtPkcY",
+     "RW2ExRs1U3o"
     ],
-    "text": "Einig sind sich die Sprecher, dass Kapitalkosten das Problem sind und schwächere Anbieter unter Druck oder in Übernahmen geraten. Beim Preis gehen die Erwartungen auseinander: Laut Sail-CEO Movva sind Neuvertragspreise noch nicht gefallen und CoreWeave und Nebius unterbewertet, ein SemiAnalysis-Sprecher wettet dagegen auf 20 % niedrigere Einjahrespreise für H100/H200.",
-    "title": "Finanzierung trifft die Neoclouds"
+    "text": "SemiAnalysis, TeraWulfs CFO und Rory O'Driscoll sehen das Problem vor allem bei Kapital und Zinsen, Micron nennt aber auch eine eingetrübte Nachfrage von Neoclouds. Neil Movva sah am 17.12. noch keine fallenden Preise für neue Verträge und hält CoreWeave und Nebius für unterbewertet, während ein SemiAnalysis-Sprecher auf 20 % niedrigere Einjahrespreise für H100/H200 wettet.",
+    "title": "Neoclouds: Finanzierung wird zum Engpass"
    },
    {
     "ids": [
      "TjsCdOtPkcY",
      "TFs4gFOglxE",
-     "ak0hRffAS_0",
      "rfLgMnNM0JY",
-     "cvQpGNXe4kw"
+     "ak0hRffAS_0",
+     "d57L4TseGpw",
+     "5MY_uE3aTmk"
     ],
-    "text": "Micron erwartet DRAM 2027 und 2028 knapper als 2026, The Circuit hält 2028 wegen neuer Kapazität für offen. SemiAnalysis sieht schwächere Frühindikatoren und einen deutlichen Rückgang beim Accelerator-Capex 2028, Amazon-Chef Jassy erwartet dagegen 40 % AWS-Wachstum auch in 2028.",
+    "text": "Microns Management erwartet DRAM 2027 und 2028 knapper als 2026. The Circuit hält 2028 wegen neuer Kapazität für offen, SemiAnalysis erwartet dann deutlich weniger Accelerator-Capex, und TeraWulfs CFO sieht ohne günstigere Finanzierung die Chip-Prognosen für 2028 gefährdet.",
     "title": "2028 ist der Streitpunkt"
    },
    {
@@ -82,41 +80,40 @@
      "sRhRi9AKYbQ",
      "RW2ExRs1U3o"
     ],
-    "text": "Hugging-Face-CEO Delangue sieht Open Source 2-5 Monate zurück und etwa 6x billiger, bei Greptile laufen rund 80 % der Inferenz pro Review auf offenen Modellen. Palantir behauptet sogar Überlegenheit nachtrainierter offener Modelle in Kunden-Workflows, nennt aber keine Zahlen.",
-    "title": "Offene Modelle drücken die Preise"
+    "text": "Hugging Face sieht Open Source 2-5 Monate zurück und etwa 6x billiger, Greptile lässt rund 80 % der Inferenz pro Review darauf laufen. Palantir behauptet, nachtrainierte offene Modelle schlügen Frontier-Modelle in Kunden-Workflows, belegt das aber nicht mit Zahlen.",
+    "title": "Offene Modelle drücken auf Frontier-Labs"
    },
    {
     "ids": [
      "Ghu6Od2nCuA",
      "-qR0XiuQCDo",
-     "ppW1AyoUQao",
      "5AC_gIAjrtg",
-     "RCHv_id4yJU"
+     "SX1e13JPYvA"
     ],
-    "text": "Mehrere Sprecher sehen den Engpass nicht mehr beim Schreiben von Code, sondern bei Review und Evals. Uneinig sind sie beim Grad der Autonomie: Bei Claude Code ist laut Anthropic auch das Review automatisiert, Atlassian-CEO Cannon-Brookes hält vollautonome „Dark Factories“ für einen Irrweg.",
-    "title": "Agents: Prüfen wird zum Engpass"
+    "text": "Bei Anthropic schreibt Claude den Code von Claude Code und übernimmt auch Reviews, Multi-Agent-Systeme bringen dort aber vor allem Tempo. Greptile sieht die Validierung als neuen Engpass, und Atlassians CEO hält vollautonome Entwicklung für einen Irrweg, weil Menschen über den Review-Bedarf entscheiden müssen.",
+    "title": "Agenten: Prüfen wird zum Engpass"
    }
   ],
   "watch": [
    {
-    "id": "rfLgMnNM0JY",
-    "why": "Erklärt, warum Kredit für Neoclouds knapp wurde, und liefert prüfbare Prognosen zu Übernahmen, CPU-Wachstum und Accelerator-Capex 2028."
+    "id": "RW2ExRs1U3o",
+    "why": "Jensen Huang erklärt selbst, wann Nvidia Hardware vermietet statt verkauft, eine mögliche Verschiebung für das gesamte Neocloud-Geschäft."
    },
    {
-    "id": "RW2ExRs1U3o",
-    "why": "Jensen Huang selbst zum neuen Mietmodell von Nvidia; die Folgen für Nebius und CoreWeave bleiben allerdings unbesprochen."
+    "id": "rfLgMnNM0JY",
+    "why": "Die Argumente, warum Geld jetzt der Engpass ist, samt Prognosen zu Neocloud-Übernahmen, CPU-Wachstum und Accelerator-Capex 2028."
    },
    {
     "id": "1MBBvIXVrUQ",
-    "why": "Argumente zu Nvidias Chipzuteilung, Neocloud-Risiken, der Bewertung von CoreWeave und Nebius und Inferenz auf Nicht-Nvidia-Chips."
-   },
-   {
-    "id": "d57L4TseGpw",
-    "why": "Konkrete Konditionen eines 5,25-Mrd.-Dollar-Kredits zeigen, wie Anthropic Zinsen mitträgt und woran Projekte für 2028 scheitern könnten."
+    "why": "Wie Nvidia Chips an Neoclouds verteilt, warum kleine gefährdet sind und weshalb Inferenz bis 2028 mehrheitlich ohne Nvidia laufen könnte."
    },
    {
     "id": "TjsCdOtPkcY",
-    "why": "Primärquelle zu HBM-Ausverkauf, Margenplateau, gebundenem Volumen und den Faktoren, die die Nachfrage inzwischen bremsen."
+    "why": "Die Originalzahlen von Micron zu Margen, HBM-Ausverkauf, gebundenen Volumen und den Bremsfaktoren der Nachfrage."
+   },
+   {
+    "id": "d57L4TseGpw",
+    "why": "Konkrete Finanzierungskonditionen hinter einem Anthropic-Rechenzentrum: 10,25 % Zins, Anthropics Zinsanteil und die Verwendung der Mittel."
    }
   ]
  },
@@ -1033,6 +1030,68 @@
    "topics": [],
    "verdict": "skip"
   },
+  "9Fx-esx3mAw": {
+   "analyzed_utc": "2026-12-29T18:36:27Z",
+   "best_parts": [
+    {
+     "end": 660,
+     "label": "30-Minuten-Durchbruch und Bruch mit NVIDIA",
+     "start": 495
+    },
+    {
+     "end": 1060,
+     "label": "Traction, Preise, Kundenanwendungen",
+     "start": 896
+    },
+    {
+     "end": 1245,
+     "label": "Astra und agentische Robotik",
+     "start": 1122
+    }
+   ],
+   "duration_sec": 1413,
+   "final": "skim",
+   "importance": 48,
+   "new": "Ein Team aus NVIDIAs Robotikforschung verkauft eine öffentliche Robotik-API und behauptet, rund 30 Minuten hardwarespezifische Daten reichten für das Generalisieren auf neue Roboter.",
+   "points": [
+    {
+     "t": 299,
+     "text": "World Action Models sagen neben Aktionen auch das nächste Videobild voraus. Laut Dream Labs liefert Video-Pretraining viel stärkeres Vorwissen über die physische Welt als reine Sprachmodelle."
+    },
+    {
+     "t": 503,
+     "text": "Laut Joel Jang generalisierte das Modell nach nur 30 Minuten Daten einer neuen Roboter-Hardware. In der Literatur waren dafür Tausende Stunden nötig. Das machte für ihn das Geschäft möglich."
+    },
+    {
+     "t": 627,
+     "text": "Die Gründer wollten das Modell als Produkt verkaufen. NVIDIA hatte daran laut ihnen kein Interesse, weil es Chips an World-Model-Firmen verkauft. Jensen bat per Mail zu bleiben."
+    },
+    {
+     "t": 874,
+     "text": "Laut Firma: 90 Millionen Dollar Seed, Nutzer aus 72 Ländern und 900 Städten, über sechs Millionen Inference-Calls an einem Vormittag."
+    },
+    {
+     "t": 957,
+     "text": "Zwei Produkte: die Dream-1-API für 3 Dollar pro Stunde und Fine-Tuning as a Service mit eigenem API-Endpoint. Kunden testen unter anderem das Zerlegen von Server-Racks."
+    },
+    {
+     "t": 999,
+     "text": "In einer Sortieraufgabe erreicht das feinjustierte Modell laut Firma etwa 98 % Erfolg über vier Stunden Dauerlauf. Ein Deployment dauert jetzt unter einem Tag statt einer Woche."
+    },
+    {
+     "t": 1163,
+     "text": "Zu OpenAIs Astra: LLM-Agenten werden laut Team Planung und Orchestrierung übernehmen. Für schnelle, feinmotorische Bewegungen mit Kraftkontrolle brauche es weiter spezialisierte Robotermodelle."
+    }
+   ],
+   "published": "2026-12-28T14:00:14Z",
+   "reason": "Gründerstory mit Werbeton, aber mit einigen konkreten Angaben zu World Action Models, Preismodell und NVIDIA-Abspaltung.",
+   "tldr": "Ex-NVIDIA-Forscher haben Dream Labs gegründet und verkaufen ein Robotik-Foundation-Model per API für 3 Dollar pro Stunde. Laut Gründern nutzt es World Action Models, die neben Aktionen auch die nächsten Videoframes vorhersagen, und braucht nur etwa 30 Minuten Daten für neue Hardware. Die Firma meldet 90 Millionen Dollar Seed und Nutzer aus 72 Ländern.",
+   "topics": [
+    "ai-labs",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
   "BSh9_j5MtOA": {
    "analyzed_utc": "2026-12-24T06:06:04Z",
    "best_parts": [
@@ -1214,7 +1273,7 @@
     }
    ],
    "duration_sec": 22046,
-   "final": "skip",
+   "final": "skim",
    "importance": 46,
    "new": "Neu ist vor allem Congs Anspruch, mit Molekülerzeugung direkt in Immunzellen rund 10.000-mal mehr Trainingsdaten zu gewinnen; das ist noch nicht publiziert und nicht unabhängig geprüft.",
    "points": [
@@ -1396,7 +1455,7 @@
     }
    ],
    "duration_sec": 2764,
-   "final": "skim",
+   "final": "skip",
    "importance": 41,
    "new": "Am konkretesten ist die Aufstellung eigener Super Agents je Designdomäne mit Beispielen zur Zeitersparnis, etwa beim Anlegen der PCB-Bibliothek.",
    "points": [
@@ -3086,7 +3145,7 @@
     }
    ],
    "duration_sec": 3236,
-   "final": "skip",
+   "final": "skim",
    "importance": 44,
    "new": "Am ehesten überraschend ist Lemkins Praxisbericht, dass sein selbstgebauter Agent besser sei als fast alle gekauften B2B-Produkte.",
    "points": [
