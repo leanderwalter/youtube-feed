@@ -1,12 +1,10 @@
 {
  "briefing": {
-  "created_utc": "2026-12-30T20:06:03Z",
-  "overview": "Der Engpass beim KI-Ausbau verschiebt sich laut SemiAnalysis zum Geld: Die Kreditmärkte für Neoclouds seien binnen rund 15 Tagen weitgehend ausgetrocknet, und Nvidia will bei zweifelhaften Abnehmern die Hardware behalten und vermieten. Micron meldet zugleich 87 % Bruttomarge und hält DRAM bis 2028 für knapper als 2026, andere sehen gerade 2028 als Risikojahr.",
+  "created_utc": "2026-12-31T17:31:59Z",
+  "overview": "Geld wird zum Engpass des AI-Ausbaus: SemiAnalysis sieht die Kreditmärkte für Neoclouds weitgehend ausgetrocknet, und Nvidia will in Zweifelsfällen Hardware vermieten statt verkaufen. Micron meldet 63,6 Mrd. $ Quartalsumsatz bei 87 % Bruttomarge und sieht HBM für 2027 ausverkauft, offen ist vor allem 2028.",
   "ranked": [
    "-qR0XiuQCDo",
-   "1MBBvIXVrUQ",
    "22RCfIWi4-Y",
-   "2AP6Cdi0Csk",
    "5AC_gIAjrtg",
    "5MY_uE3aTmk",
    "6tGpRsGciwg",
@@ -18,34 +16,38 @@
    "JEXN5KyWSNk",
    "JSD5krXma1Y",
    "Jb9useQG_TE",
+   "Qsw8ZwEOick",
    "RW2ExRs1U3o",
    "RZ6x1p1HzoQ",
+   "RlczppXDDs8",
    "RtpUypVOF_I",
-   "SX1e13JPYvA",
    "TFs4gFOglxE",
    "TjsCdOtPkcY",
+   "U1whOxc2BEg",
+   "WWa8ItzqNO8",
    "ZEheHVY89Iw",
    "ak0hRffAS_0",
+   "bFprBgpdXiY",
    "d57L4TseGpw",
    "dPekxfSfGkA",
+   "evJ8QJek92g",
    "ftEec0Ein6E",
-   "mWmSEsssR9Y",
+   "jCzAQb0EQgE",
    "pxkCeRGgvqM",
    "rfLgMnNM0JY",
    "rv0w5sCEPkI",
    "sRhRi9AKYbQ",
    "so5AeaU7srU",
-   "twwbpWMRvv8",
-   "utTTa5vPlrw"
+   "utTTa5vPlrw",
+   "zTKaVulhRok"
   ],
   "skip": [
    "RZ6x1p1HzoQ",
    "dPekxfSfGkA",
    "so5AeaU7srU",
-   "RtpUypVOF_I",
    "DOG2lmRNMdA",
-   "JEXN5KyWSNk",
-   "JSD5krXma1Y"
+   "RtpUypVOF_I",
+   "jCzAQb0EQgE"
   ],
   "themes": [
    {
@@ -53,67 +55,63 @@
      "rfLgMnNM0JY",
      "ak0hRffAS_0",
      "d57L4TseGpw",
-     "twwbpWMRvv8",
-     "1MBBvIXVrUQ",
      "TjsCdOtPkcY",
-     "RW2ExRs1U3o"
+     "rv0w5sCEPkI"
     ],
-    "text": "SemiAnalysis, TeraWulfs CFO und Rory O'Driscoll sehen das Problem vor allem bei Kapital und Zinsen, Micron nennt aber auch eine eingetrübte Nachfrage von Neoclouds. Neil Movva sah am 17.12. noch keine fallenden Preise für neue Verträge und hält CoreWeave und Nebius für unterbewertet, während ein SemiAnalysis-Sprecher auf 20 % niedrigere Einjahrespreise für H100/H200 wettet.",
-    "title": "Neoclouds: Finanzierung wird zum Engpass"
+    "text": "SemiAnalysis, TeraWulfs CFO und Micron nennen Finanzierung übereinstimmend als Risiko; TeraWulf sieht ohne günstigeres Kapital auch die 2028-Prognosen der Chip-Anbieter gefährdet. SemiAnalysis erwartet 2027 Probleme und Übernahmen bei Neoclouds, mit CoreWeave als Gewinner, und auch 20VC rechnet mit Konsolidierung.",
+    "title": "Finanzierung bremst den Ausbau"
+   },
+   {
+    "ids": [
+     "U1whOxc2BEg",
+     "ak0hRffAS_0",
+     "rfLgMnNM0JY",
+     "TFs4gFOglxE",
+     "5MY_uE3aTmk"
+    ],
+    "text": "Nebius' CTO sieht den Markt weit von der Sättigung entfernt, während SemiAnalysis schwächere Frühindikatoren für 2028 meldet und ein Sprecher auf 20 % niedrigere Einjahrespreise für H100/H200 wettet. The Circuit sieht keine akute GPU-Glut, hält aber Effizienzsprünge für ein Risiko; Chamath nennt dafür rekursive Selbstverbesserung.",
+    "title": "2028: Glut oder weiter knapp?"
    },
    {
     "ids": [
      "TjsCdOtPkcY",
-     "TFs4gFOglxE",
-     "rfLgMnNM0JY",
-     "ak0hRffAS_0",
-     "d57L4TseGpw",
-     "5MY_uE3aTmk"
+     "WWa8ItzqNO8",
+     "TFs4gFOglxE"
     ],
-    "text": "Microns Management erwartet DRAM 2027 und 2028 knapper als 2026. The Circuit hält 2028 wegen neuer Kapazität für offen, SemiAnalysis erwartet dann deutlich weniger Accelerator-Capex, und TeraWulfs CFO sieht ohne günstigere Finanzierung die Chip-Prognosen für 2028 gefährdet.",
-    "title": "2028 ist der Streitpunkt"
+    "text": "Micron erwartet DRAM 2027 und 2028 knapper als 2026, SemiAnalysis sieht DRAM-Margen Ende 2027 über 85 %. The Circuit hält 2027 für stabil, 2028 wegen neuer Kapazität aber für die große offene Frage.",
+    "title": "Memory: 2027 stark, danach Streit"
    },
    {
     "ids": [
      "22RCfIWi4-Y",
      "-qR0XiuQCDo",
-     "sRhRi9AKYbQ",
-     "RW2ExRs1U3o"
+     "Qsw8ZwEOick",
+     "sRhRi9AKYbQ"
     ],
-    "text": "Hugging Face sieht Open Source 2-5 Monate zurück und etwa 6x billiger, Greptile lässt rund 80 % der Inferenz pro Review darauf laufen. Palantir behauptet, nachtrainierte offene Modelle schlügen Frontier-Modelle in Kunden-Workflows, belegt das aber nicht mit Zahlen.",
-    "title": "Offene Modelle drücken auf Frontier-Labs"
-   },
-   {
-    "ids": [
-     "Ghu6Od2nCuA",
-     "-qR0XiuQCDo",
-     "5AC_gIAjrtg",
-     "SX1e13JPYvA"
-    ],
-    "text": "Bei Anthropic schreibt Claude den Code von Claude Code und übernimmt auch Reviews, Multi-Agent-Systeme bringen dort aber vor allem Tempo. Greptile sieht die Validierung als neuen Engpass, und Atlassians CEO hält vollautonome Entwicklung für einen Irrweg, weil Menschen über den Review-Bedarf entscheiden müssen.",
-    "title": "Agenten: Prüfen wird zum Engpass"
+    "text": "Hugging Face, Greptile, Kramer und Palantir sehen offene oder nachtrainierte Modelle als ernste Alternative, etwa wegen Kosten, Latenz oder Eigentum an den Gewichten. Greptile lässt laut CEO rund 80 % der Inference je Review darauf laufen; Palantirs Behauptung, sie schlügen Frontier-Modelle, bleibt ohne Zahlen.",
+    "title": "Offene Modelle drängen in Produkte"
    }
   ],
   "watch": [
    {
     "id": "RW2ExRs1U3o",
-    "why": "Jensen Huang erklärt selbst, wann Nvidia Hardware vermietet statt verkauft, eine mögliche Verschiebung für das gesamte Neocloud-Geschäft."
+    "why": "Jensen Huang erklärt, wann Nvidia Hardware vermietet statt verkauft; die Folgen für Nebius und CoreWeave musst du selbst ableiten."
    },
    {
     "id": "rfLgMnNM0JY",
-    "why": "Die Argumente, warum Geld jetzt der Engpass ist, samt Prognosen zu Neocloud-Übernahmen, CPU-Wachstum und Accelerator-Capex 2028."
+    "why": "Wie die Kreditmärkte für Neoclouds austrockneten und warum SemiAnalysis Übernahmen und 2028 weniger Accelerator-Capex erwartet."
    },
    {
-    "id": "1MBBvIXVrUQ",
-    "why": "Wie Nvidia Chips an Neoclouds verteilt, warum kleine gefährdet sind und weshalb Inferenz bis 2028 mehrheitlich ohne Nvidia laufen könnte."
+    "id": "WWa8ItzqNO8",
+    "why": "Die These, dass Commodity-DRAM profitabler ist als HBM, plus Ausblick auf Lab-Umsätze, CPUs und Anthropics Bewertung."
    },
    {
     "id": "TjsCdOtPkcY",
-    "why": "Die Originalzahlen von Micron zu Margen, HBM-Ausverkauf, gebundenen Volumen und den Bremsfaktoren der Nachfrage."
+    "why": "Die Primärzahlen: Guidance, Margenplateau, gebundene Volumen und erstmals schwächere Nachfrage von Neoclouds."
    },
    {
     "id": "d57L4TseGpw",
-    "why": "Konkrete Finanzierungskonditionen hinter einem Anthropic-Rechenzentrum: 10,25 % Zins, Anthropics Zinsanteil und die Verwendung der Mittel."
+    "why": "Konkrete Konditionen zeigen, wie ein Anthropic-Rechenzentrum finanziert wird und wer welchen Teil der Zinsen trägt."
    }
   ]
  },
@@ -1433,7 +1431,7 @@
     }
    ],
    "duration_sec": 4678,
-   "final": "skip",
+   "final": "skim",
    "importance": 42,
    "new": "Am ehesten neu sind die offenen Anekdoten zu Etched und Hugging Face und die Verlustquote von rund 20 % trotz sehr frühem Einstieg.",
    "points": [
@@ -1494,7 +1492,7 @@
     }
    ],
    "duration_sec": 2764,
-   "final": "skip",
+   "final": "skim",
    "importance": 41,
    "new": "Am konkretesten ist die Aufstellung eigener Super Agents je Designdomäne mit Beispielen zur Zeitersparnis, etwa beim Anlegen der PCB-Bibliothek.",
    "points": [
@@ -1659,6 +1657,67 @@
    "topics": [
     "ai-labs",
     "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "Qsw8ZwEOick": {
+   "analyzed_utc": "2026-12-31T17:30:54Z",
+   "best_parts": [
+    {
+     "end": 1765,
+     "label": "GPT-4.1, Open Weights, Speech-to-Speech, Benchmarks",
+     "start": 1521
+    },
+    {
+     "end": 2300,
+     "label": "Modulare Architektur statt ein großes Modell",
+     "start": 2012
+    },
+    {
+     "end": 3733,
+     "label": "Warum Labs Voice vernachlässigen",
+     "start": 3447
+    }
+   ],
+   "duration_sec": 4574,
+   "final": "skim",
+   "importance": 58,
+   "new": "Überraschend ist, dass laut Kramer in der Voice-Produktion noch immer das ältere GPT-4.1 führt und Voice deshalb ungewöhnlich stark auf Open-Weight-Modelle setzt.",
+   "points": [
+    {
+     "t": 901,
+     "text": "Laut Kramer sehen VCs Voice für Enterprise als zweitschnellst wachsenden LLM-Anwendungsfall nach Coding Agents, vor allem im Kundensupport. AWS, Nvidia, ServiceNow, Cisco und Salesforce haben laut ihm auf Pipecat standardisiert."
+    },
+    {
+     "t": 1521,
+     "text": "GPT-4.1 führt in der Voice-Produktion als letztes Spitzenmodell ohne Reasoning. Neuere Modelle sind ohne Reasoning nur wenig besser und oft langsamer. Deshalb weichen Teams auf nachtrainierte Open-Weight-Modelle wie Nemotron 3 und Gemma aus."
+    },
+    {
+     "t": 1684,
+     "text": "Speech-to-Speech-Modelle sind laut Kramer heute bei Instruktionstreue, Tool Calling, Latenz, Kosten, Observability und Flexibilität schlechter als eine gebaute Pipeline aus mehreren Modellen."
+    },
+    {
+     "t": 2218,
+     "text": "Sein Architekturprinzip: Die schnelle Sprachschleife darf nie blockieren. Daneben laufen größere LLMs, kleine Classifier und Legacy-Systeme. Den Kontextaustausch dazwischen soll ein neuer offener Real-Time Context Standard regeln."
+    },
+    {
+     "t": 2465,
+     "text": "Deepgram übernimmt Daily. Pipecat bleibt offen und herstellerneutral, bekommt eine unabhängige Foundation, und Kramers Team nutzt Deepgrams Vertrieb mit rund 150 Leuten."
+    },
+    {
+     "t": 2831,
+     "text": "Seine fünf Bausteine künftiger Software: Voice als primäre Eingabe, viele parallele Sub-Agents, sehr langer Kontext, Continual Learning und generative UI."
+    },
+    {
+     "t": 3487,
+     "text": "Lange Multi-Turn-Gespräche mit Tool Calling bleiben laut Kramer schwach. Die Labs hätten zu wenig solche Trainingsdaten und priorisierten lange agentische Coding-Aufgaben."
+    }
+   ],
+   "published": "2026-12-29T21:56:58+00:00",
+   "reason": "Ein Praktiker erklärt konkret, wie Voice Agents heute gebaut werden und wo die Labs Lücken lassen; zu Chips, Neoclouds oder Bewertungen kommt fast nichts.",
+   "tldr": "Kwindla Kramer (Daily, Pipecat, jetzt Deepgram) sagt, GPT-4.1 sei noch immer das meistgenutzte Modell in produktiven Voice Agents, weil neuere Reasoning-Modelle zu langsam sind. Er setzt auf modulare Systeme mit schneller Sprachschleife, parallelen Modellen und nachtrainierten Open-Weight-Modellen statt auf ein einziges Speech-to-Speech-Modell. Den Labs fehlen laut ihm Trainingsdaten für lange Multi-Turn-Gespräche, weil Coding Agents alles dominieren.",
+   "topics": [
+    "ai-labs"
    ],
    "verdict": "skim"
   },
@@ -1828,6 +1887,63 @@
     "semiconductors"
    ],
    "verdict": "skip"
+  },
+  "RlczppXDDs8": {
+   "analyzed_utc": "2026-12-31T17:30:34Z",
+   "best_parts": [
+    {
+     "end": 3800,
+     "label": "Agents-Wettrüsten gegen Versicherer, Zahlen zur Automatisierung",
+     "start": 3566
+    },
+    {
+     "end": 5198,
+     "label": "Buying Cycles, Epic, Engineering mit AI, FDEs",
+     "start": 4669
+    }
+   ],
+   "duration_sec": 5200,
+   "final": "skim",
+   "importance": 42,
+   "new": "Die Automatisierungsquoten im Billing (70% der Appeals, etwa 90% der Portal-Abfragen per Agent) und dass Versicherer mit eigenen Agents und Bot-Verboten dagegenhalten.",
+   "points": [
+    {
+     "t": 3609,
+     "text": "Laut Parthasarathy erledigen Agents den Großteil der Billing-Arbeit: 70% der Appeals schreibt und verschickt ein Agent, etwa 90% der Portal-Abfragen zu Entscheidungen laufen automatisch."
+    },
+    {
+     "t": 3649,
+     "text": "Versicherer verbieten in Verträgen Bot-Anrufe, einige setzen das durch. Laut ihm liegt das Geld ohnehin darin, Claims beim ersten Einreichen sauber zu machen."
+    },
+    {
+     "t": 3730,
+     "text": "Große Kunden bauen Billing-Teams laut ihm weniger ab, sondern wachsen ohne neue Spezialisten und verschieben Personal. Die Gesamtausgaben für Billing sinken."
+    },
+    {
+     "t": 2789,
+     "text": "Ambient Scribing ist für neue Startups laut ihm verteilt: EHR-Anbieter und Plattformen bieten es inzwischen selbst an."
+    },
+    {
+     "t": 4669,
+     "text": "Prognose: Käufer kehren von Einzellösungen zur Plattform zurück. Commure sieht starke EHR-Nachfrage, Epic bediene vor allem große Kliniken, rund 50% des Marktes seien nicht auf Epic."
+    },
+    {
+     "t": 4789,
+     "text": "Im Engineering fließt mehr Zeit in Produkt- und technisches Design, weil AI auch falsche Richtungen beschleunigt. Prototypen entstehen in einem Tag, Rollen werden generalistischer."
+    },
+    {
+     "t": 4911,
+     "text": "Forward Deployed Engineers übersetzen vage AI-Vorgaben der Klinik-CEOs in Produkte. Laut ihm müssen sie Kundenlösungen in die Plattform zurückführen, sonst wird man eine Beratung."
+    }
+   ],
+   "published": "2026-12-30T18:47:58+00:00",
+   "reason": "Konkrete Zahlen und Praxiswissen zu AI Agents im Healthcare-Billing, aber lange Grundlagen zum US-Gesundheitssystem und viel Firmendarstellung.",
+   "tldr": "Dhruv Parthasarathy, CTO von Commure, will die ganze Software für Arztpraxen und Kliniken AI-nativ aus einer Hand liefern. Laut ihm schreiben Agents 70% der Widersprüche gegen Versicherer und erledigen rund 90% der Statusabfragen in Portalen, während die Versicherer selbst Agents einsetzen. Er erwartet, dass Käufer von Einzellösungen zur Plattform (EHR) zurückkehren.",
+   "topics": [
+    "ai-labs",
+    "tech-investing"
+   ],
+   "verdict": "skim"
   },
   "RtpUypVOF_I": {
    "analyzed_utc": "2026-12-23T06:06:44Z",
@@ -2054,6 +2170,134 @@
     "micron",
     "semiconductors",
     "nebius",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "U1whOxc2BEg": {
+   "analyzed_utc": "2026-12-31T17:31:27Z",
+   "best_parts": [
+    {
+     "end": 1130,
+     "label": "Nebius: GPU-Schwenk, Kundenstruktur, Gigawatt-Pläne",
+     "start": 861
+    },
+    {
+     "end": 4310,
+     "label": "Warum AI-Agenten Massen-Hacking billig machen",
+     "start": 3892
+    },
+    {
+     "end": 6620,
+     "label": "Abo-Subventionen und Wirtschaftlichkeit der AI-Labs",
+     "start": 6411
+    }
+   ],
+   "duration_sec": 9417,
+   "final": "skim",
+   "importance": 48,
+   "new": "Die Entstehungsgeschichte des GPU-Geschäfts aus Sicht des CTO: Es begann als Testcloud für ein geplantes Franchise-Modell.",
+   "points": [
+    {
+     "t": 842,
+     "text": "Nebius wollte ursprünglich Cloud-Franchises verkaufen, etwa an Telcos. Andrey Korolenko drängte auf GPUs. Aus rund 1.500 Nvidia-GPUs in Finnland für eigene Tests wurde das heutige Kerngeschäft."
+    },
+    {
+     "t": 1089,
+     "text": "Die Ausbaupläne werden in Gigawatt angeschlossener Leistung gemessen. Freier Strom ist laut Shtan eine der knappsten Ressourcen."
+    },
+    {
+     "t": 1337,
+     "text": "Shtan erwartet, dass alle Kapazität, die Nebius bauen kann, vermietet oder kontrahiert wird. Die Interviewerin nennt rund 560 % Umsatzwachstum im letzten Bericht."
+    },
+    {
+     "t": 4142,
+     "text": "Laut Shtan liegen chinesische Modelle bei Cyber-Fähigkeiten etwa ein halbes Jahr zurück. Agenten beginnen oft schon rund 7 Minuten nach dem Eindringen mit dem Datenabfluss."
+    },
+    {
+     "t": 5543,
+     "text": "Offene chinesische Modelle hält er eher für Zufall als Strategie. Neue Releases kommen zuerst als API. Wächst das Geschäft, werden die Anbieter Gewichte wohl zunehmend zurückhalten."
+    },
+    {
+     "t": 6455,
+     "text": "Shtan zitiert Schätzungen eines Tech-Bloggers: Ein 20-Dollar-Abo entspricht etwa 400 Dollar an API-Tokens, ein 200-Dollar-Abo rund 10.000 Dollar. Profitabel seien vor allem Firmenkunden."
+    },
+    {
+     "t": 7163,
+     "text": "Den Kursrückgang (laut Gespräch Nebius von rund 70 auf 25 Mrd. Dollar) sieht er als Volatilität und Korrektur, nicht als sicheren Abwärtstrend. Die AI-Monetarisierung sei noch ungeklärt."
+    }
+   ],
+   "published": "2026-12-29T09:00:03Z",
+   "reason": "Ein Nebius-CTO aus erster Hand, aber wenig neue Geschäftszahlen und viel allgemeines Gerede über AGI, Werbung und Persönliches.",
+   "tldr": "Nebius-CTO Danila Shtan sagt, alles, was Nebius bauen kann, finde wohl Abnehmer, und vom Sättigungspunkt sei der Markt weit entfernt. AI-Agenten machen Massen-Hacking billig, für 2027 erwartet er eine Verschärfung, hält große Banken aber für vergleichsweise gut geschützt. Niemand werde das AI-Rennen bremsen.",
+   "topics": [
+    "nebius",
+    "ai-labs",
+    "tech-investing",
+    "semiconductors"
+   ],
+   "verdict": "skim"
+  },
+  "WWa8ItzqNO8": {
+   "analyzed_utc": "2026-12-31T17:30:24Z",
+   "best_parts": [
+    {
+     "end": 2162,
+     "label": "CPU-Nachfrage, DRAM- und HBM-Margen 2027",
+     "start": 1745
+    },
+    {
+     "end": 1600,
+     "label": "Lab-ARR-Ausblick und Anthropic-Bewertung",
+     "start": 1295
+    },
+    {
+     "end": 345,
+     "label": "Cyber als nächste Nachfragestufe",
+     "start": 199
+    }
+   ],
+   "duration_sec": 2613,
+   "final": "watch",
+   "importance": 61,
+   "new": "Am interessantesten ist die These, dass Commodity-DRAM mit über 90% Marge deutlich profitabler ist als HBM und HBM-Preise deshalb bei einem Abschwung weniger unter Druck geraten dürften.",
+   "points": [
+    {
+     "t": 225,
+     "text": "Joey: Cyber-Deals mit Global-2000-Firmen erreichen 20 bis 50 Millionen Dollar, bei Finanzinstituten 100 bis 200 Millionen. Das Cyber-ARR der Labs liegt zum Jahresende im mittleren bis hohen einstelligen Milliardenbereich."
+    },
+    {
+     "t": 480,
+     "text": "Anthropic begann laut den Analysten Mitte August, Distillation zu blocken. Bei über 80% Inference-Marge werde das Trainings-Compute zum Burggraben, Open Source dürfte wieder zurückfallen."
+    },
+    {
+     "t": 1295,
+     "text": "Joey: Trotz Abwanderung einiger AI-Natives zu Open Source und Metas Eigenmodellen soll das neue Netto-ARR in Q1 2027 20 bis 30% über dem Rekord aus Q2 2026 liegen."
+    },
+    {
+     "t": 1578,
+     "text": "Enterprise-Adoption ist laut Joey noch schmal. Genannt werden 38 Millionen Microsoft-Copilot-Seats (laut The Information) bei über 460 Millionen kommerziellen 365-Seats."
+    },
+    {
+     "t": 1745,
+     "text": "Sagar: Accelerator-Wachstum könnte sich 2028 verlangsamen, CPUs nicht. AMD erwartet 2027 über 100% mehr Server-CPU-Umsatz, und Venice werde Nvidia Vera und Intel Diamond Rapids klar schlagen."
+    },
+    {
+     "t": 1870,
+     "text": "Sagar: Commodity-DRAM hat rund 92% Bruttomarge, der frühere Rekord der Memory-Branche lag bei 65%. Seine Prognose: Ende 2027 noch über 85%."
+    },
+    {
+     "t": 2125,
+     "text": "Sagar: Trotz teils 3- bis 4-fach höherer HBM-Preise für 2027 liegt die HBM-Marge höchstens um 80%. HBM müsste sich nochmals verdoppeln, um Commodity-DRAM einzuholen, und dürfte deshalb preislich robuster sein."
+    }
+   ],
+   "published": "2026-12-30T20:15:11+00:00",
+   "reason": "Gute Zahlen und Thesen zu Memory, CPU und Lab-ARR von SemiAnalysis, aber viel Geplauder über Memes, Videospiele und iPhones.",
+   "tldr": "Die SemiAnalysis-Analysten erwarten für Q1 2027 ein Rekordquartal beim neuen ARR der Labs, getrieben von Cyber und Enterprise. Sie sehen DRAM-Bruttomargen Ende 2027 über 85% und weiter starkes CPU-Wachstum, auch wenn sich Accelerators 2028 verlangsamen könnten. Anthropic liegt laut ihnen über 2 Billionen Dollar Börsenwert, und sie wetten auf eine weitere Verdopplung.",
+   "topics": [
+    "ai-labs",
+    "semiconductors",
+    "micron",
     "tech-investing"
    ],
    "verdict": "skim"
@@ -2365,6 +2609,68 @@
    ],
    "verdict": "skim"
   },
+  "bFprBgpdXiY": {
+   "analyzed_utc": "2026-12-31T17:31:42Z",
+   "best_parts": [
+    {
+     "end": 3096,
+     "label": "Auslastung, Lastspitzen, Batterien und Ramp-Limits",
+     "start": 2420
+    },
+    {
+     "end": 3575,
+     "label": "Wie viel Ausfallsicherheit braucht AI-Training?",
+     "start": 3308
+    },
+    {
+     "end": 4971,
+     "label": "Stromverluste, 2-MW-Rack und Netzflexibilität",
+     "start": 4650
+    }
+   ],
+   "duration_sec": 5444,
+   "final": "skim",
+   "importance": 55,
+   "new": "Am interessantesten ist, dass Kunden für Training teils nur eine Neun Verfügbarkeit anfragen und damit Generatoren weitgehend entfallen könnten.",
+   "points": [
+    {
+     "t": 89,
+     "text": "Rosenberg: GPU-Cluster laufen synchron, ihre Last schwankt stark. Racks liegen über 100 kW, diskutiert werden 600 kW bis 1 MW. Cloud-Racks galten mit 10-15 kW schon als hoch."
+    },
+    {
+     "t": 2420,
+     "text": "AEMO rechnet mit rund 50 % Auslastung des Netzanschlusses. Laut AI-Kunden sind es eher 70-80 % oder mehr, weil ein Trainingscluster mehrere Gebäude gleichzeitig hochfahren kann."
+    },
+    {
+     "t": 2963,
+     "text": "Das Netz erlaubt laut Rosenberg aus dem Gedächtnis etwa 20-30 MW Laständerung pro Minute, unabhängig von der Campusgröße. Große Batterien glätten das, meist in Höhe der Campusleistung."
+    },
+    {
+     "t": 3184,
+     "text": "Ein Netzanschluss für mehrere hundert MW dauert in New South Wales mindestens zwei Jahre, inklusive Batterie. Er wird zum längsten Engpass. Gigawatt-Campusse wachsen über fünf bis zehn Jahre."
+    },
+    {
+     "t": 3352,
+     "text": "Für Training fragen Kunden vier, drei oder sogar nur eine Neun Verfügbarkeit an, am häufigsten drei bis vier. Manche staffeln die Verfügbarkeit innerhalb eines Standorts."
+    },
+    {
+     "t": 4667,
+     "text": "Vom 132-kV-Eingang bis zum Rack gehen rund 10 % Energie verloren, noch ohne Kühlung. 800 V DC und Solid-State-Transformatoren sollen Wandlungsstufen sparen."
+    },
+    {
+     "t": 4884,
+     "text": "Laut Rosenberg gibt es heute schon Netzanschlüsse mit Flex-Pflicht: Ein 200-MW-Standort muss nach Vorwarnung auf 50 MW herunter."
+    }
+   ],
+   "published": "2026-12-24T04:44:01Z",
+   "reason": "Ein Praktiker liefert konkrete Zahlen zu Netzanschluss, Lastschwankungen und Ausfallsicherheit. Viel ist aber Grundlagenerklärung mit Australien-Fokus.",
+   "tldr": "Michael Rosenberg, Design-Lead bei AirTrunk, sagt: AI-Rechenzentren unterscheiden sich von Cloud vor allem durch Leistungsdichte (über 100 kW pro Rack statt 10-15 kW) und stark schwankende Last. Das erzwingt Liquid Cooling und Batteriespeicher gegenüber dem Netz. Für Training akzeptieren manche Kunden deutlich weniger als die klassischen 99,999 % Verfügbarkeit, teils ohne Notstromgeneratoren.",
+   "topics": [
+    "semiconductors",
+    "ai-labs"
+   ],
+   "verdict": "skim"
+  },
   "c6005rsvdAg": {
    "analyzed_utc": "2026-12-23T17:35:48Z",
    "best_parts": [
@@ -2599,6 +2905,67 @@
    ],
    "verdict": "skip"
   },
+  "evJ8QJek92g": {
+   "analyzed_utc": "2026-12-31T17:31:06Z",
+   "best_parts": [
+    {
+     "end": 453,
+     "label": "Warum Volumen TSMC uneinholbar macht",
+     "start": 331
+    },
+    {
+     "end": 903,
+     "label": "Kritische Masse und Kosten nationaler Lieferketten",
+     "start": 576
+    },
+    {
+     "end": 1401,
+     "label": "Wie Immersionslithografie entstand",
+     "start": 1193
+    }
+   ],
+   "duration_sec": 1491,
+   "final": "skim",
+   "importance": 48,
+   "new": "Lins Faustregel, dass man rund 50 % Weltmarktanteil als kritische Masse braucht, ist eine zugespitzte These, die er aber kaum mit Daten belegt.",
+   "points": [
+    {
+     "t": 372,
+     "text": "Lin: Eine Fab mit 50.000 Wafern pro Monat findet seltene Fehler in einem Monat. Eine kleinere braucht viel länger. Wer zuerst findet, löst und patentiert zuerst."
+    },
+    {
+     "t": 431,
+     "text": "Lin meint, ein in zwei Teile zerlegtes TSMC hätte womöglich nicht mehr die kritische Masse und würde langsamer wachsen."
+    },
+    {
+     "t": 618,
+     "text": "Laut Lin verdient Design nach Abzug der Kosten um ein Mehrfaches am meisten. Die USA seien töricht, zusätzlich in Fertigung, Material und Equipment zu drängen."
+    },
+    {
+     "t": 742,
+     "text": "Um in einem neuen Segment zu bestehen, brauche man etwa 50 % Weltmarktanteil. Taiwan könne schon das Personal für 7 % Jahreswachstum kaum stellen."
+    },
+    {
+     "t": 863,
+     "text": "Wenn alle sechs Regionen alles selbst bauen, drohen laut Lin Überangebot, Preisverfall und zersplittertes Talent ohne Verbundeffekt."
+    },
+    {
+     "t": 1193,
+     "text": "Für den Schritt von 65 auf 45 nm reichte trockenes 193-nm-DUV nicht. 157 nm hatte viele Probleme, EUV war unreif. Lin schlug vor rund 2.000 Zuhörern Immersion vor."
+    },
+    {
+     "t": 1318,
+     "text": "Kernproblem war das Wasser bei schnell bewegtem Wafer. Lins Lösung: ständig fließendes, gefiltertes, temperiertes Wasser ohne Blasen. Die Industrie nutzte später eine andere Methode."
+    }
+   ],
+   "published": "2026-12-29T12:00:07Z",
+   "reason": "Burn Lin liefert Primärwissen zu TSMCs Volumenvorteil und zur Immersionslithografie, aber wenig harte Zahlen und viel Allgemeines über Frieden.",
+   "tldr": "Burn Lin, Miterfinder der Immersionslithografie und Ex-TSMC, argumentiert: Hohes Fertigungsvolumen deckt Fehler früher auf und macht den Führenden schwer einholbar. Nationale Komplettlieferketten hält er für unmöglich und schädlich, weil Talent und Nachfrage fehlen. Außerdem erzählt er, wie er Immersion für 45 nm durchsetzte und das Wasser zwischen Linse und Wafer beherrschbar machte.",
+   "topics": [
+    "semiconductors"
+   ],
+   "verdict": "skim"
+  },
   "ftEec0Ein6E": {
    "analyzed_utc": "2026-12-27T17:34:02Z",
    "best_parts": [
@@ -2657,6 +3024,70 @@
    "tldr": "Goodfire-CTO Daniel Balsam sagt, Modelle repräsentieren Cheating klar in ihren Aktivierungen. Goodfire nutzt das, um im Auftrag von OpenAI Trainingsläufe zu prüfen, Fehlverhalten früh zu erkennen und auf die auslösende Trainingsumgebung zurückzuführen. Die Firma hat eine Series C zu 2,1 Mrd. $ Bewertung angekündigt und bisher fast 500 Mio. $ eingesammelt.",
    "topics": [
     "ai-labs"
+   ],
+   "verdict": "skim"
+  },
+  "jCzAQb0EQgE": {
+   "analyzed_utc": "2026-12-31T17:30:22Z",
+   "best_parts": [
+    {
+     "end": 830,
+     "label": "Private Credit und die Software-Krise",
+     "start": 745
+    },
+    {
+     "end": 1440,
+     "label": "Lokale Gremien bremsen Rechenzentren",
+     "start": 1356
+    },
+    {
+     "end": 3225,
+     "label": "Formale Verifikation als Software-Umbruch",
+     "start": 3142
+    }
+   ],
+   "duration_sec": 4835,
+   "final": "skip",
+   "importance": 38,
+   "new": "Am ehesten neu ist Chamaths These, dass wenige lokale Planungsgremien 2027 zu einem zentralen Engpass für den AI-Ausbau werden.",
+   "points": [
+    {
+     "t": 573,
+     "text": "Zu Anthropic werden 80 Mrd. Dollar Umsatz-Run-Rate (Stand 31. Oktober) und 200 Mrd. Dollar Cash genannt. Sacks sieht die Firma auf dem Weg zu einem Monopol bei Frontier-Modellen."
+    },
+    {
+     "t": 614,
+     "text": "Friedberg hält das Speicher-Oligopol aus SK Hynix, Samsung und Micron für den größten Gewinner. Dessen Aktionärsrenditen überträfen die gesamte Wertschöpfung von Anthropic."
+    },
+    {
+     "t": 757,
+     "text": "Chamath sieht Private Credit für Software als großen Verlierer, weil AI wiederkehrende Umsätze infrage stellt. Laut Morgan-Stanley-Stichprobe waren 14 % der Kredite bis Q2 um mindestens 20 % abgewertet."
+    },
+    {
+     "t": 1360,
+     "text": "Laut Chamath beschränkten etwa 53 von 56 lokalen Abstimmungen Rechenzentren. County Commissioners hätten 2027 enorme Macht über den AI-Ausbau und sollten mehr Gegenleistungen verlangen."
+    },
+    {
+     "t": 2899,
+     "text": "Chamath über Micron: Quartalsumsatz von 63,6 Mrd. Dollar nach 13,6 Mrd. im Vorjahr, 87 % Bruttomarge und fast 600 Mrd. Dollar Wertzuwachs für Aktionäre."
+    },
+    {
+     "t": 3142,
+     "text": "Chamath meint, AI mache formale Verifikation von Software erstmals wirtschaftlich. Damit könne jede bestehende Software ersetzt werden, was einen Wettlauf um neue Aufträge auslöse."
+    },
+    {
+     "t": 3762,
+     "text": "Friedberg verweist auf einen Bericht: Im Schnitt 11 Monate nach einem Frontier-Modell gibt es ein gleichwertiges Open-Weight-Modell. Modelle verlieren also extrem schnell an Wert."
+    }
+   ],
+   "published": "2026-12-30T20:26:52+00:00",
+   "reason": "Meist lockere Jahresend-Awards mit viel Geplänkel, aber einige verwertbare Punkte zu Micron, Private Credit, Rechenzentrums-Widerstand und formaler Verifikation.",
+   "tldr": "Die Besties vergeben ihre Awards für 2026: Anthropic und die Speicherhersteller gelten als große Gewinner, Private-Credit-Geber für Software-Firmen als Verlierer. Chamath nennt für Micron 63,6 Mrd. Dollar Quartalsumsatz bei 87 % Bruttomarge und sieht lokale Planungsgremien als Machtfaktor beim AI-Ausbau. Zum US-Schlag gegen Kuba gibt es kaum Analyse.",
+   "topics": [
+    "ai-labs",
+    "micron",
+    "tech-investing",
+    "semiconductors"
    ],
    "verdict": "skim"
   },
@@ -3220,6 +3651,63 @@
    "published": "2026-12-22T15:00:09+00:00",
    "reason": "Unterhaltsame Jahresrückblick-Show mit viel Meinung und Geplänkel; nützlich sind nur die Passagen zu Agenten, Anthropic-Investoren, Mag 7 und SaaS.",
    "tldr": "Jason Lemkin, Rory O'Driscoll und Harry Stebbings vergeben ihre Preise für 2026, unter anderem an Dario Amodei, Alex Karp und Spark für das frühe Anthropic-Investment. Am gehaltvollsten ist Lemkins These, dass autonome Agenten viel schneller gut wurden als erwartet und viele SaaS-Firmen „walking dead“ sind. Laut O'Driscoll lief unter den Mag 7 ausgerechnet Apple am besten und Nvidia am schlechtesten.",
+   "topics": [
+    "ai-labs",
+    "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "zTKaVulhRok": {
+   "analyzed_utc": "2026-12-31T17:30:17Z",
+   "best_parts": [
+    {
+     "end": 1795,
+     "label": "Modelltests und was Frontier-Modellen noch fehlt",
+     "start": 1479
+    },
+    {
+     "end": 3546,
+     "label": "ZT1: Prototyping-Team innerhalb von Affirm führen",
+     "start": 3213
+    }
+   ],
+   "duration_sec": 4304,
+   "final": "skim",
+   "importance": 42,
+   "new": "Am konkretesten ist seine Schätzung, dass Frontier-Modelle beim Umsetzen von Produktideen erst bei etwa 75 Prozent liegen, obwohl er sehr technikoptimistisch ist.",
+   "points": [
+    {
+     "t": 1489,
+     "text": "Levchin testet neue Modelle nicht über Benchmarks. Er baut in mehrstündigen Sessions etwas Neues und prüft, wie gut Modell und Harness seine Absicht erfassen und umsetzen."
+    },
+    {
+     "t": 1571,
+     "text": "Auf seiner Skala stehen Frontier-Modelle bei höchstens 75 von 100 als Kombination aus PM und Engineer. 100 sei erreichbar, sicher binnen fünf Jahren und damit nach seiner Logik wohl binnen zwei."
+    },
+    {
+     "t": 1734,
+     "text": "Was noch fehlt: ungefragt eigene Ideen einbringen und Lücken sehen, die der Mensch nicht sieht. Ob und wie KI dahin kommt, hält er für offen, aber nicht ausgeschlossen."
+    },
+    {
+     "t": 2186,
+     "text": "Bei seinem Startup nach PayPal vernachlässigte er die Kultur. Bei Affirm schrieb er Mission und Werte vor der ersten Codezeile ausführlich nieder und hält das für seine beste Entscheidung."
+    },
+    {
+     "t": 2598,
+     "text": "Affirm hat rund 200 Milliarden Dollar Kredite vergeben, nur mit einfachem, vorab berechnetem Zins und ohne Late Fees. Etwa die Hälfte der Kunden ist laut Levchin prime oder super prime."
+    },
+    {
+     "t": 3213,
+     "text": "Das Team ZT1 mit etwa einem Dutzend Leuten baut riskante Prototypen außerhalb der Roadmap, darunter die Affirm Card. Fehler sind zu viele Projekte parallel und fehlende Abstimmung mit dem Kernteam."
+    },
+    {
+     "t": 3589,
+     "text": "Levchin hat nur zwei Presidents als direkte Berichtslinie für das übrige Führungsteam. So gewinnt er ungestörte Zeitblöcke und arbeitet zunehmend in ZT1."
+    }
+   ],
+   "published": "2026-12-29T13:00:02+00:00",
+   "reason": "Max Levchin liefert brauchbare Praxisbeobachtungen zu Coding-Modellen und Affirm, aber wenig harte Fakten und nichts zu Chips, Neoclouds oder Memory.",
+   "tldr": "Levchin sieht Frontier-Modelle für Solo-Entwickler bei etwa 70 bis 75 von 100 Punkten: Sie erfassen Ideen und setzen sie um, bringen aber kaum eigene. Affirm hat laut ihm in 15 Jahren rund 200 Milliarden Dollar Kredite vergeben, ohne Late Fees und Zinseszins. Sein Prototyping-Team ZT1 mit etwa einem Dutzend Leuten hat die Affirm Card hervorgebracht.",
    "topics": [
     "ai-labs",
     "tech-investing"
