@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-31T16:28:30Z",
+  "updated_utc": "2026-12-31T17:32:23Z",
   "channel_count": 10,
   "video_count": 75,
   "skipped_short": 0,
@@ -108,12 +108,12 @@
       "channel_category": "Semiconductors & AI",
       "channel_weight": 1.4,
       "published": "2026-12-30T20:15:11+00:00",
-      "views": 5290,
+      "views": 5353,
       "thumb": "https://i.ytimg.com/vi/WWa8ItzqNO8/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 88,
-      "age_days": 0.84,
+      "age_days": 0.89,
       "topics": [
         "ai-labs",
         "micron",
@@ -148,7 +148,7 @@
         }
       ],
       "breakdown": {
-        "recency": 32.6,
+        "recency": 32.4,
         "topics": 36.0,
         "channel": 11.5,
         "depth": 4.0,
@@ -165,12 +165,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-30T18:47:58+00:00",
-      "views": 3696,
+      "views": 3753,
       "thumb": "https://i.ytimg.com/vi/RlczppXDDs8/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
-      "score": 75,
-      "age_days": 0.9,
+      "score": 74,
+      "age_days": 0.95,
       "topics": [
         "ai-labs",
         "tech-investing"
@@ -195,7 +195,7 @@
         }
       ],
       "breakdown": {
-        "recency": 32.4,
+        "recency": 32.2,
         "topics": 24.6,
         "channel": 9.5,
         "depth": 4.0,
@@ -212,12 +212,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-29T21:56:58+00:00",
-      "views": 11694,
+      "views": 11749,
       "thumb": "https://i.ytimg.com/vi/Qsw8ZwEOick/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 69,
-      "age_days": 1.77,
+      "age_days": 1.82,
       "topics": [
         "ai-labs",
         "tech-investing"
@@ -243,7 +243,7 @@
         }
       ],
       "breakdown": {
-        "recency": 29.2,
+        "recency": 29.1,
         "topics": 21.9,
         "channel": 9.5,
         "depth": 4.0,
@@ -265,7 +265,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 68,
-      "age_days": 5.19,
+      "age_days": 5.23,
       "topics": [
         "semiconductors",
         "nebius",
@@ -298,7 +298,7 @@
         }
       ],
       "breakdown": {
-        "recency": 19.6,
+        "recency": 19.5,
         "topics": 28.6,
         "channel": 11.5,
         "depth": 4.0,
@@ -320,7 +320,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 68,
-      "age_days": 6.83,
+      "age_days": 6.88,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -355,7 +355,7 @@
         }
       ],
       "breakdown": {
-        "recency": 16.1,
+        "recency": 16.0,
         "topics": 31.9,
         "channel": 11.5,
         "depth": 4.0,
@@ -372,12 +372,12 @@
       "channel_category": "Tech & Macro",
       "channel_weight": 1.1,
       "published": "2026-12-24T01:24:30+00:00",
-      "views": 193580,
+      "views": 193649,
       "thumb": "https://i.ytimg.com/vi/22RCfIWi4-Y/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 68,
-      "age_days": 7.63,
+      "age_days": 7.67,
       "topics": [
         "ai-labs",
         "semiconductors"
@@ -402,7 +402,7 @@
         }
       ],
       "breakdown": {
-        "recency": 14.7,
+        "recency": 14.6,
         "topics": 36.0,
         "channel": 7.6,
         "depth": 4.0,
@@ -419,12 +419,12 @@
       "channel_category": "Investing",
       "channel_weight": 1.25,
       "published": "2026-12-29T13:00:02+00:00",
-      "views": 47619,
+      "views": 47808,
       "thumb": "https://i.ytimg.com/vi/zTKaVulhRok/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 63,
-      "age_days": 2.14,
+      "age_days": 2.19,
       "topics": [
         "ai-labs",
         "tech-investing"
@@ -449,7 +449,7 @@
         }
       ],
       "breakdown": {
-        "recency": 28.0,
+        "recency": 27.8,
         "topics": 16.5,
         "channel": 9.5,
         "depth": 4.0,
@@ -466,12 +466,12 @@
       "channel_category": "AI & Deep Dives",
       "channel_weight": 1.35,
       "published": "2026-12-22T17:45:41+00:00",
-      "views": 563813,
+      "views": 564113,
       "thumb": "https://i.ytimg.com/vi/ZEheHVY89Iw/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 60,
-      "age_days": 8.95,
+      "age_days": 8.99,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -506,7 +506,7 @@
         }
       ],
       "breakdown": {
-        "recency": 12.6,
+        "recency": 12.5,
         "topics": 26.4,
         "channel": 10.8,
         "depth": 4.0,
@@ -528,7 +528,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 58,
-      "age_days": 14.6,
+      "age_days": 14.64,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -561,7 +561,7 @@
         }
       ],
       "breakdown": {
-        "recency": 6.5,
+        "recency": 6.4,
         "topics": 34.5,
         "channel": 9.5,
         "depth": 4.0,
@@ -583,7 +583,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 56,
-      "age_days": 21.14,
+      "age_days": 21.19,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -639,7 +639,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 56,
-      "age_days": 41.73,
+      "age_days": 41.77,
       "topics": [
         "semiconductors",
         "micron"
@@ -680,12 +680,12 @@
       "channel_category": "VC & Tech",
       "channel_weight": 1.15,
       "published": "2026-12-28T15:00:02+00:00",
-      "views": 20666,
+      "views": 20712,
       "thumb": "https://i.ytimg.com/vi/rv0w5sCEPkI/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 54,
-      "age_days": 3.06,
+      "age_days": 3.11,
       "topics": [
         "tech-investing"
       ],
@@ -703,7 +703,7 @@
         }
       ],
       "breakdown": {
-        "recency": 25.1,
+        "recency": 25.0,
         "topics": 12.0,
         "channel": 8.3,
         "depth": 4.0,
@@ -725,7 +725,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 54,
-      "age_days": 14.06,
+      "age_days": 14.11,
       "topics": [
         "ai-labs",
         "tech-investing"
@@ -754,7 +754,7 @@
         }
       ],
       "breakdown": {
-        "recency": 6.9,
+        "recency": 6.8,
         "topics": 30.0,
         "channel": 8.3,
         "depth": 4.0,
@@ -776,7 +776,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 54,
-      "age_days": 28.23,
+      "age_days": 28.27,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -827,12 +827,12 @@
       "channel_category": "VC & Tech",
       "channel_weight": 1.15,
       "published": "2026-11-26T15:00:29+00:00",
-      "views": 26417,
+      "views": 26418,
       "thumb": "https://i.ytimg.com/vi/UGSSg8vv8vg/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 54,
-      "age_days": 35.06,
+      "age_days": 35.11,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -891,7 +891,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 54,
-      "age_days": 40.04,
+      "age_days": 40.08,
       "topics": [
         "semiconductors",
         "nebius",
@@ -944,12 +944,12 @@
       "channel_category": "Tech & Macro",
       "channel_weight": 1.1,
       "published": "2026-11-20T22:28:55+00:00",
-      "views": 1065169,
+      "views": 1065181,
       "thumb": "https://i.ytimg.com/vi/G5w7EyF-aFQ/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 54,
-      "age_days": 40.75,
+      "age_days": 40.79,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -1004,7 +1004,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 54,
-      "age_days": 42.19,
+      "age_days": 42.23,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -1056,12 +1056,12 @@
       "channel_category": "Tech & Macro",
       "channel_weight": 1.1,
       "published": "2026-11-17T22:19:53+00:00",
-      "views": 135262,
+      "views": 135267,
       "thumb": "https://i.ytimg.com/vi/1bR0gtecoHU/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 54,
-      "age_days": 43.76,
+      "age_days": 43.8,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -1113,12 +1113,12 @@
       "channel_category": "Investing",
       "channel_weight": 1.25,
       "published": "2026-12-03T13:00:01+00:00",
-      "views": 263008,
+      "views": 263071,
       "thumb": "https://i.ytimg.com/vi/eRiXHKfFoM8/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 53,
-      "age_days": 28.14,
+      "age_days": 28.19,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -1172,12 +1172,12 @@
       "channel_category": "VC & Tech",
       "channel_weight": 1.15,
       "published": "2026-11-23T15:08:03+00:00",
-      "views": 34233,
+      "views": 34237,
       "thumb": "https://i.ytimg.com/vi/mg4yo5HUMuQ/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 52,
-      "age_days": 38.06,
+      "age_days": 38.1,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -1231,12 +1231,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-24T19:22:18+00:00",
-      "views": 14255,
+      "views": 14853,
       "thumb": "https://i.ytimg.com/vi/-qR0XiuQCDo/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 51,
-      "age_days": 6.88,
+      "age_days": 6.92,
       "topics": [
         "ai-labs",
         "tech-investing"
@@ -1260,7 +1260,7 @@
         }
       ],
       "breakdown": {
-        "recency": 16.0,
+        "recency": 15.9,
         "topics": 16.5,
         "channel": 9.5,
         "depth": 4.0,
@@ -1277,12 +1277,12 @@
       "channel_category": "Semiconductors & AI",
       "channel_weight": 1.4,
       "published": "2026-11-24T23:30:13+00:00",
-      "views": 26928,
+      "views": 26932,
       "thumb": "https://i.ytimg.com/vi/FBtUWwlaBoY/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 51,
-      "age_days": 36.71,
+      "age_days": 36.75,
       "topics": [
         "semiconductors",
         "micron"
@@ -1326,16 +1326,16 @@
       "channel_category": "Tech & Macro",
       "channel_weight": 1.1,
       "published": "2026-12-30T20:26:52+00:00",
-      "views": 215283,
+      "views": 221327,
       "thumb": "https://i.ytimg.com/vi/jCzAQb0EQgE/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 50,
-      "age_days": 0.83,
+      "age_days": 0.88,
       "topics": [],
       "topic_details": [],
       "breakdown": {
-        "recency": 32.6,
+        "recency": 32.5,
         "topics": 0.0,
         "channel": 7.6,
         "depth": 4.0,
@@ -1357,7 +1357,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 50,
-      "age_days": 33.06,
+      "age_days": 33.11,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -1411,12 +1411,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-26T23:22:00+00:00",
-      "views": 14255,
+      "views": 14295,
       "thumb": "https://i.ytimg.com/vi/ftEec0Ein6E/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 49,
-      "age_days": 4.71,
+      "age_days": 4.76,
       "topics": [
         "ai-labs"
       ],
@@ -1431,7 +1431,7 @@
         }
       ],
       "breakdown": {
-        "recency": 20.7,
+        "recency": 20.6,
         "topics": 9.9,
         "channel": 9.5,
         "depth": 4.0,
@@ -1453,7 +1453,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 49,
-      "age_days": 13.73,
+      "age_days": 13.77,
       "topics": [
         "micron"
       ],
@@ -1468,7 +1468,7 @@
         }
       ],
       "breakdown": {
-        "recency": 7.2,
+        "recency": 7.1,
         "topics": 22.0,
         "channel": 10.2,
         "depth": 4.0,
@@ -1490,7 +1490,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 49,
-      "age_days": 15.78,
+      "age_days": 15.82,
       "topics": [
         "ai-labs",
         "tech-investing"
@@ -1531,12 +1531,12 @@
       "channel_category": "Tech & Macro",
       "channel_weight": 1.1,
       "published": "2026-12-12T02:02:43+00:00",
-      "views": 826516,
+      "views": 826539,
       "thumb": "https://i.ytimg.com/vi/6wnC6cTiHW0/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 49,
-      "age_days": 19.6,
+      "age_days": 19.65,
       "topics": [
         "ai-labs",
         "semiconductors"
@@ -1580,12 +1580,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-10T21:50:44+00:00",
-      "views": 58964,
+      "views": 58972,
       "thumb": "https://i.ytimg.com/vi/BSh9_j5MtOA/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 49,
-      "age_days": 20.78,
+      "age_days": 20.82,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -1636,12 +1636,12 @@
       "channel_category": "Tech & Macro",
       "channel_weight": 1.1,
       "published": "2026-12-05T00:38:03+00:00",
-      "views": 913749,
+      "views": 913766,
       "thumb": "https://i.ytimg.com/vi/JxMjFeuXS3w/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 49,
-      "age_days": 26.66,
+      "age_days": 26.7,
       "topics": [
         "semiconductors",
         "tech-investing"
@@ -1684,12 +1684,12 @@
       "channel_category": "AI & Startups",
       "channel_weight": 1.2,
       "published": "2026-12-22T11:00:21+00:00",
-      "views": 434225,
+      "views": 434370,
       "thumb": "https://i.ytimg.com/vi/RW2ExRs1U3o/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 48,
-      "age_days": 9.23,
+      "age_days": 9.27,
       "topics": [
         "semiconductors",
         "tech-investing"
@@ -1716,7 +1716,7 @@
         }
       ],
       "breakdown": {
-        "recency": 12.2,
+        "recency": 12.1,
         "topics": 16.5,
         "channel": 8.9,
         "depth": 4.0,
@@ -1733,12 +1733,12 @@
       "channel_category": "Tech & Macro",
       "channel_weight": 1.1,
       "published": "2026-12-19T00:54:45+00:00",
-      "views": 743502,
+      "views": 743556,
       "thumb": "https://i.ytimg.com/vi/5MY_uE3aTmk/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 48,
-      "age_days": 12.65,
+      "age_days": 12.69,
       "topics": [
         "semiconductors",
         "tech-investing"
@@ -1781,12 +1781,12 @@
       "channel_category": "Tech & Macro",
       "channel_weight": 1.1,
       "published": "2026-12-16T17:00:35+00:00",
-      "views": 407830,
+      "views": 407882,
       "thumb": "https://i.ytimg.com/vi/cvQpGNXe4kw/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 48,
-      "age_days": 14.98,
+      "age_days": 15.02,
       "topics": [
         "semiconductors",
         "tech-investing"
@@ -1814,7 +1814,7 @@
         }
       ],
       "breakdown": {
-        "recency": 6.2,
+        "recency": 6.1,
         "topics": 24.6,
         "channel": 7.6,
         "depth": 4.0,
@@ -1831,12 +1831,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-13T22:14:15+00:00",
-      "views": 6210,
+      "views": 6216,
       "thumb": "https://i.ytimg.com/vi/c6005rsvdAg/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 47,
-      "age_days": 17.76,
+      "age_days": 17.8,
       "topics": [
         "semiconductors",
         "tech-investing"
@@ -1861,7 +1861,7 @@
         }
       ],
       "breakdown": {
-        "recency": 4.5,
+        "recency": 4.4,
         "topics": 24.6,
         "channel": 9.5,
         "depth": 4.0,
@@ -1878,12 +1878,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-21T16:00:18+00:00",
-      "views": 22902,
+      "views": 23158,
       "thumb": "https://i.ytimg.com/vi/Jb9useQG_TE/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 46,
-      "age_days": 10.02,
+      "age_days": 10.06,
       "topics": [
         "semiconductors",
         "tech-investing"
@@ -1910,7 +1910,7 @@
         }
       ],
       "breakdown": {
-        "recency": 11.1,
+        "recency": 11.0,
         "topics": 16.5,
         "channel": 9.5,
         "depth": 4.0,
@@ -1932,7 +1932,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 46,
-      "age_days": 19.6,
+      "age_days": 19.64,
       "topics": [
         "ai-labs",
         "tech-investing"
@@ -1975,12 +1975,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-04T18:58:54+00:00",
-      "views": 19553,
+      "views": 19554,
       "thumb": "https://i.ytimg.com/vi/fJ9ikum0zaA/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 46,
-      "age_days": 26.9,
+      "age_days": 26.94,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -2037,7 +2037,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 46,
-      "age_days": 37.12,
+      "age_days": 37.16,
       "topics": [
         "ai-labs",
         "semiconductors",
@@ -2094,7 +2094,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 45,
-      "age_days": 23.02,
+      "age_days": 23.06,
       "topics": [
         "ai-labs",
         "tech-investing"
@@ -2141,7 +2141,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 44,
-      "age_days": 14.1,
+      "age_days": 14.15,
       "topics": [
         "ai-labs"
       ],
@@ -2157,7 +2157,7 @@
         }
       ],
       "breakdown": {
-        "recency": 6.9,
+        "recency": 6.8,
         "topics": 18.0,
         "channel": 9.5,
         "depth": 4.0,
@@ -2179,7 +2179,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 44,
-      "age_days": 26.06,
+      "age_days": 26.11,
       "topics": [
         "semiconductors",
         "tech-investing"
@@ -2225,16 +2225,16 @@
       "channel_category": "Semiconductors & Tech",
       "channel_weight": 1.3,
       "published": "2026-12-27T23:00:31+00:00",
-      "views": 88773,
+      "views": 88919,
       "thumb": "https://i.ytimg.com/vi/so5AeaU7srU/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 43,
-      "age_days": 3.73,
+      "age_days": 3.77,
       "topics": [],
       "topic_details": [],
       "breakdown": {
-        "recency": 23.2,
+        "recency": 23.1,
         "topics": 0.0,
         "channel": 10.2,
         "depth": 4.0,
@@ -2251,12 +2251,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-18T15:00:26+00:00",
-      "views": 47053,
+      "views": 47571,
       "thumb": "https://i.ytimg.com/vi/5AC_gIAjrtg/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 43,
-      "age_days": 13.06,
+      "age_days": 13.11,
       "topics": [
         "ai-labs",
         "tech-investing"
@@ -2299,12 +2299,12 @@
       "channel_category": "VC & Tech",
       "channel_weight": 1.15,
       "published": "2026-12-22T15:00:09+00:00",
-      "views": 23134,
+      "views": 23136,
       "thumb": "https://i.ytimg.com/vi/utTTa5vPlrw/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 42,
-      "age_days": 9.06,
+      "age_days": 9.11,
       "topics": [
         "tech-investing"
       ],
@@ -2322,7 +2322,7 @@
         }
       ],
       "breakdown": {
-        "recency": 12.4,
+        "recency": 12.3,
         "topics": 12.0,
         "channel": 8.3,
         "depth": 4.0,
@@ -2339,12 +2339,12 @@
       "channel_category": "AI & Deep Dives",
       "channel_weight": 1.35,
       "published": "2026-12-02T19:25:15+00:00",
-      "views": 323335,
+      "views": 323351,
       "thumb": "https://i.ytimg.com/vi/f-D4266zN_U/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 42,
-      "age_days": 28.88,
+      "age_days": 28.92,
       "topics": [
         "ai-labs",
         "semiconductors"
@@ -2390,7 +2390,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 41,
-      "age_days": 30.19,
+      "age_days": 30.23,
       "topics": [
         "ai-labs",
         "semiconductors"
@@ -2433,12 +2433,12 @@
       "channel_category": "AI & Deep Dives",
       "channel_weight": 1.35,
       "published": "2026-11-16T18:08:23+00:00",
-      "views": 743258,
+      "views": 743297,
       "thumb": "https://i.ytimg.com/vi/SyHM5hNPAEo/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 41,
-      "age_days": 44.93,
+      "age_days": 44.98,
       "topics": [
         "ai-labs",
         "semiconductors"
@@ -2486,7 +2486,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 40,
-      "age_days": 22.91,
+      "age_days": 22.96,
       "topics": [
         "semiconductors"
       ],
@@ -2520,12 +2520,12 @@
       "channel_category": "Semiconductors & AI",
       "channel_weight": 1.4,
       "published": "2026-11-20T12:00:05+00:00",
-      "views": 145905,
+      "views": 145911,
       "thumb": "https://i.ytimg.com/vi/P3ZaQEhnxvg/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 40,
-      "age_days": 41.19,
+      "age_days": 41.23,
       "topics": [
         "semiconductors"
       ],
@@ -2559,12 +2559,12 @@
       "channel_category": "VC & Tech",
       "channel_weight": 1.15,
       "published": "2026-12-12T15:00:20+00:00",
-      "views": 20858,
+      "views": 20867,
       "thumb": "https://i.ytimg.com/vi/YpNnUfXKhHI/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 38,
-      "age_days": 19.06,
+      "age_days": 19.11,
       "topics": [
         "ai-labs",
         "tech-investing"
@@ -2606,12 +2606,12 @@
       "channel_category": "Investing",
       "channel_weight": 1.25,
       "published": "2026-12-15T13:00:08+00:00",
-      "views": 295931,
+      "views": 296073,
       "thumb": "https://i.ytimg.com/vi/YYp8i_GjTSA/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 37,
-      "age_days": 16.14,
+      "age_days": 16.19,
       "topics": [
         "tech-investing"
       ],
@@ -2650,7 +2650,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 37,
-      "age_days": 21.06,
+      "age_days": 21.11,
       "topics": [
         "semiconductors",
         "tech-investing"
@@ -2692,12 +2692,12 @@
       "channel_category": "VC & Tech",
       "channel_weight": 1.15,
       "published": "2026-12-07T14:59:21+00:00",
-      "views": 103077,
+      "views": 103110,
       "thumb": "https://i.ytimg.com/vi/PJl4T1vZ-nI/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 37,
-      "age_days": 24.06,
+      "age_days": 24.11,
       "topics": [
         "ai-labs",
         "tech-investing"
@@ -2739,12 +2739,12 @@
       "channel_category": "AI & Startups",
       "channel_weight": 1.2,
       "published": "2026-12-17T11:00:15+00:00",
-      "views": 51915,
+      "views": 51950,
       "thumb": "https://i.ytimg.com/vi/mWmSEsssR9Y/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 35,
-      "age_days": 14.23,
+      "age_days": 14.27,
       "topics": [
         "ai-labs"
       ],
@@ -2759,7 +2759,7 @@
         }
       ],
       "breakdown": {
-        "recency": 6.8,
+        "recency": 6.7,
         "topics": 9.9,
         "channel": 8.9,
         "depth": 4.0,
@@ -2781,7 +2781,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 35,
-      "age_days": 28.06,
+      "age_days": 28.11,
       "topics": [
         "ai-labs",
         "tech-investing"
@@ -2828,7 +2828,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 32,
-      "age_days": 12.06,
+      "age_days": 12.11,
       "topics": [
         "tech-investing"
       ],
@@ -2867,11 +2867,11 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 31,
-      "age_days": 9.14,
+      "age_days": 9.19,
       "topics": [],
       "topic_details": [],
       "breakdown": {
-        "recency": 12.3,
+        "recency": 12.2,
         "topics": 0.0,
         "channel": 9.5,
         "depth": 4.0,
@@ -2888,12 +2888,12 @@
       "channel_category": "AI & Deep Dives",
       "channel_weight": 1.35,
       "published": "2026-11-27T18:33:23+00:00",
-      "views": 1121570,
+      "views": 1121675,
       "thumb": "https://i.ytimg.com/vi/TbKkN1cesTo/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 31,
-      "age_days": 33.91,
+      "age_days": 33.96,
       "topics": [
         "semiconductors"
       ],
@@ -2930,7 +2930,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 31,
-      "age_days": 36.78,
+      "age_days": 36.83,
       "topics": [
         "ai-labs"
       ],
@@ -2963,16 +2963,16 @@
       "channel_category": "Semiconductors & Tech",
       "channel_weight": 1.3,
       "published": "2026-12-20T23:00:39+00:00",
-      "views": 202799,
+      "views": 202878,
       "thumb": "https://i.ytimg.com/vi/DOG2lmRNMdA/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 30,
-      "age_days": 10.73,
+      "age_days": 10.77,
       "topics": [],
       "topic_details": [],
       "breakdown": {
-        "recency": 10.2,
+        "recency": 10.1,
         "topics": 0.0,
         "channel": 10.2,
         "depth": 4.0,
@@ -2994,7 +2994,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 30,
-      "age_days": 31.06,
+      "age_days": 31.11,
       "topics": [
         "tech-investing"
       ],
@@ -3033,7 +3033,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 28,
-      "age_days": 17.06,
+      "age_days": 17.1,
       "topics": [
         "tech-investing"
       ],
@@ -3073,7 +3073,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 27,
-      "age_days": 23.73,
+      "age_days": 23.77,
       "topics": [
         "tech-investing"
       ],
@@ -3105,16 +3105,16 @@
       "channel_category": "Semiconductors & Tech",
       "channel_weight": 1.3,
       "published": "2026-12-13T23:00:10+00:00",
-      "views": 138713,
+      "views": 138746,
       "thumb": "https://i.ytimg.com/vi/s74HmD5gonE/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 25,
-      "age_days": 17.73,
+      "age_days": 17.77,
       "topics": [],
       "topic_details": [],
       "breakdown": {
-        "recency": 4.5,
+        "recency": 4.4,
         "topics": 0.0,
         "channel": 10.2,
         "depth": 4.0,
@@ -3136,7 +3136,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 25,
-      "age_days": 37.18,
+      "age_days": 37.22,
       "topics": [
         "tech-investing"
       ],
@@ -3174,7 +3174,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 25,
-      "age_days": 44.14,
+      "age_days": 44.19,
       "topics": [
         "tech-investing"
       ],
@@ -3207,12 +3207,12 @@
       "channel_category": "Semiconductors & Tech",
       "channel_weight": 1.3,
       "published": "2026-12-10T23:00:06+00:00",
-      "views": 216274,
+      "views": 216280,
       "thumb": "https://i.ytimg.com/vi/82bDdAJ_UnI/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 23,
-      "age_days": 20.73,
+      "age_days": 20.77,
       "topics": [],
       "topic_details": [],
       "breakdown": {
@@ -3238,7 +3238,7 @@
       "source": "uulf",
       "duration_sec": null,
       "score": 22,
-      "age_days": 24.43,
+      "age_days": 24.47,
       "topics": [],
       "topic_details": [],
       "breakdown": {
@@ -3259,12 +3259,12 @@
       "channel_category": "Semiconductors & Tech",
       "channel_weight": 1.3,
       "published": "2026-12-06T23:00:08+00:00",
-      "views": 983757,
+      "views": 983882,
       "thumb": "https://i.ytimg.com/vi/fqZ9olqIEwM/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 22,
-      "age_days": 24.73,
+      "age_days": 24.77,
       "topics": [],
       "topic_details": [],
       "breakdown": {
@@ -3285,12 +3285,12 @@
       "channel_category": "Semiconductors & Tech",
       "channel_weight": 1.3,
       "published": "2026-12-03T23:00:31+00:00",
-      "views": 327280,
+      "views": 327342,
       "thumb": "https://i.ytimg.com/vi/6TW3BTOsS3U/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 22,
-      "age_days": 27.73,
+      "age_days": 27.77,
       "topics": [],
       "topic_details": [],
       "breakdown": {
@@ -3311,12 +3311,12 @@
       "channel_category": "Semiconductors & Tech",
       "channel_weight": 1.3,
       "published": "2026-11-29T23:00:24+00:00",
-      "views": 1010879,
+      "views": 1010908,
       "thumb": "https://i.ytimg.com/vi/g6mOO3D9Mkc/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 21,
-      "age_days": 31.73,
+      "age_days": 31.77,
       "topics": [],
       "topic_details": [],
       "breakdown": {
@@ -3337,12 +3337,12 @@
       "channel_category": "Semiconductors & Tech",
       "channel_weight": 1.3,
       "published": "2026-11-22T23:00:22+00:00",
-      "views": 432968,
+      "views": 432970,
       "thumb": "https://i.ytimg.com/vi/CIFWlxQrl88/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 21,
-      "age_days": 38.73,
+      "age_days": 38.77,
       "topics": [],
       "topic_details": [],
       "breakdown": {
@@ -3363,12 +3363,12 @@
       "channel_category": "AI Engineering",
       "channel_weight": 1.25,
       "published": "2026-12-06T17:19:47+00:00",
-      "views": 22812,
+      "views": 22821,
       "thumb": "https://i.ytimg.com/vi/w-qJVSKI0zk/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 20,
-      "age_days": 24.96,
+      "age_days": 25.01,
       "topics": [],
       "topic_details": [],
       "breakdown": {
@@ -3389,12 +3389,12 @@
       "channel_category": "Tech & Macro",
       "channel_weight": 1.1,
       "published": "2026-11-26T19:21:16+00:00",
-      "views": 360341,
+      "views": 360342,
       "thumb": "https://i.ytimg.com/vi/APTd0tHbtuU/hqdefault.jpg",
       "source": "uulf",
       "duration_sec": null,
       "score": 18,
-      "age_days": 34.88,
+      "age_days": 34.92,
       "topics": [],
       "topic_details": [],
       "breakdown": {
