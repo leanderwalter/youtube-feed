@@ -1,7 +1,7 @@
 {
  "briefing": {
-  "created_utc": "2026-12-31T17:31:59Z",
-  "overview": "Geld wird zum Engpass des AI-Ausbaus: SemiAnalysis sieht die Kreditmärkte für Neoclouds weitgehend ausgetrocknet, und Nvidia will in Zweifelsfällen Hardware vermieten statt verkaufen. Micron meldet 63,6 Mrd. $ Quartalsumsatz bei 87 % Bruttomarge und sieht HBM für 2027 ausverkauft, offen ist vor allem 2028.",
+  "created_utc": "2027-01-01T06:00:36Z",
+  "overview": "Der Engpass beim AI-Ausbau ist laut mehreren Quellen zum Geld gewandert: teure Kredite, ausgetrocknete Neocloud-Finanzierung und schwächere Frühindikatoren für 2028. Nvidia will bei zweifelhaften Abnehmern Eigentümer der Hardware bleiben und sie vermieten. Bei Memory reicht die Spanne von sehr hohen Margenprognosen bis Ende 2027 bis zur offenen Frage, was neue Kapazität 2028 anrichtet.",
   "ranked": [
    "-qR0XiuQCDo",
    "22RCfIWi4-Y",
@@ -22,7 +22,6 @@
    "RlczppXDDs8",
    "RtpUypVOF_I",
    "TFs4gFOglxE",
-   "TjsCdOtPkcY",
    "U1whOxc2BEg",
    "WWa8ItzqNO8",
    "ZEheHVY89Iw",
@@ -33,20 +32,21 @@
    "evJ8QJek92g",
    "ftEec0Ein6E",
    "jCzAQb0EQgE",
-   "pxkCeRGgvqM",
    "rfLgMnNM0JY",
    "rv0w5sCEPkI",
    "sRhRi9AKYbQ",
    "so5AeaU7srU",
    "utTTa5vPlrw",
+   "yqnEXp6Zsi0",
    "zTKaVulhRok"
   ],
   "skip": [
    "RZ6x1p1HzoQ",
-   "dPekxfSfGkA",
    "so5AeaU7srU",
    "DOG2lmRNMdA",
    "RtpUypVOF_I",
+   "dPekxfSfGkA",
+   "yqnEXp6Zsi0",
    "jCzAQb0EQgE"
   ],
   "themes": [
@@ -55,31 +55,21 @@
      "rfLgMnNM0JY",
      "ak0hRffAS_0",
      "d57L4TseGpw",
-     "TjsCdOtPkcY",
-     "rv0w5sCEPkI"
+     "U1whOxc2BEg"
     ],
-    "text": "SemiAnalysis, TeraWulfs CFO und Micron nennen Finanzierung übereinstimmend als Risiko; TeraWulf sieht ohne günstigeres Kapital auch die 2028-Prognosen der Chip-Anbieter gefährdet. SemiAnalysis erwartet 2027 Probleme und Übernahmen bei Neoclouds, mit CoreWeave als Gewinner, und auch 20VC rechnet mit Konsolidierung.",
-    "title": "Finanzierung bremst den Ausbau"
+    "text": "SemiAnalysis sieht die Kreditmärkte für Neoclouds weitgehend ausgetrocknet, und der TeraWulf-CFO hält ohne günstigere Finanzierung viele Projekte und Chip-Prognosen für 2028 für gefährdet. Nebius-CTO Shtan sieht dagegen den Markt weit von der Sättigung entfernt.",
+    "title": "Geld wird zum Engpass"
    },
    {
     "ids": [
-     "U1whOxc2BEg",
-     "ak0hRffAS_0",
      "rfLgMnNM0JY",
+     "ak0hRffAS_0",
+     "WWa8ItzqNO8",
      "TFs4gFOglxE",
      "5MY_uE3aTmk"
     ],
-    "text": "Nebius' CTO sieht den Markt weit von der Sättigung entfernt, während SemiAnalysis schwächere Frühindikatoren für 2028 meldet und ein Sprecher auf 20 % niedrigere Einjahrespreise für H100/H200 wettet. The Circuit sieht keine akute GPU-Glut, hält aber Effizienzsprünge für ein Risiko; Chamath nennt dafür rekursive Selbstverbesserung.",
-    "title": "2028: Glut oder weiter knapp?"
-   },
-   {
-    "ids": [
-     "TjsCdOtPkcY",
-     "WWa8ItzqNO8",
-     "TFs4gFOglxE"
-    ],
-    "text": "Micron erwartet DRAM 2027 und 2028 knapper als 2026, SemiAnalysis sieht DRAM-Margen Ende 2027 über 85 %. The Circuit hält 2027 für stabil, 2028 wegen neuer Kapazität aber für die große offene Frage.",
-    "title": "Memory: 2027 stark, danach Streit"
+    "text": "SemiAnalysis erwartet 2028 weniger Accelerator-Capex, aber weiter wachsende CPU-Stückzahlen. The Circuit hält Memory 2027 für stabil und 2028 für offen. Als Risiko nennen The Circuit und All-In Effizienzsprünge oder rekursive Selbstverbesserung, die den Hardwarebedarf bzw. die Chip-Bewertungen drücken könnten.",
+    "title": "2028 als Kipppunkt"
    },
    {
     "ids": [
@@ -88,30 +78,39 @@
      "Qsw8ZwEOick",
      "sRhRi9AKYbQ"
     ],
-    "text": "Hugging Face, Greptile, Kramer und Palantir sehen offene oder nachtrainierte Modelle als ernste Alternative, etwa wegen Kosten, Latenz oder Eigentum an den Gewichten. Greptile lässt laut CEO rund 80 % der Inference je Review darauf laufen; Palantirs Behauptung, sie schlügen Frontier-Modelle, bleibt ohne Zahlen.",
-    "title": "Offene Modelle drängen in Produkte"
+    "text": "Hugging Face, Greptile, Kramer und Palantir beschreiben offene oder nachtrainierte Modelle als billiger oder in speziellen Abläufen stark. Greptile lässt rund 80 % der Review-Inference darauf laufen, Palantir belegt seine Überlegenheit über Frontier-Modelle aber nicht mit Zahlen.",
+    "title": "Offene Modelle gewinnen in Produktion"
+   },
+   {
+    "ids": [
+     "Ghu6Od2nCuA",
+     "-qR0XiuQCDo",
+     "5AC_gIAjrtg"
+    ],
+    "text": "Bei Anthropic schreibt Claude den gesamten Code von Claude Code, auch das Review ist automatisiert. Greptile sieht die Validierung als neuen Engpass, und Atlassian hält vollautonome „Dark Factories“ für einen Irrweg.",
+    "title": "Agenten: Wo bleibt der Mensch?"
    }
   ],
   "watch": [
    {
     "id": "RW2ExRs1U3o",
-    "why": "Jensen Huang erklärt, wann Nvidia Hardware vermietet statt verkauft; die Folgen für Nebius und CoreWeave musst du selbst ableiten."
+    "why": "Jensen Huang erklärt, wann Nvidia Hardware vermietet statt verkauft, was das Geschäftsmodell und vermutlich den Neocloud-Markt verändert."
    },
    {
     "id": "rfLgMnNM0JY",
-    "why": "Wie die Kreditmärkte für Neoclouds austrockneten und warum SemiAnalysis Übernahmen und 2028 weniger Accelerator-Capex erwartet."
+    "why": "Zeigt, wie die Neocloud-Finanzierung austrocknete, und liefert Prognosen zu Übernahmen, CPU-Wachstum und Accelerator-Capex 2028."
    },
    {
     "id": "WWa8ItzqNO8",
-    "why": "Die These, dass Commodity-DRAM profitabler ist als HBM, plus Ausblick auf Lab-Umsätze, CPUs und Anthropics Bewertung."
+    "why": "Argumente und Zahlen zu Lab-ARR, DRAM-Margen über 85 % und warum Commodity-DRAM profitabler als HBM sein soll."
    },
    {
-    "id": "TjsCdOtPkcY",
-    "why": "Die Primärzahlen: Guidance, Margenplateau, gebundene Volumen und erstmals schwächere Nachfrage von Neoclouds."
+    "id": "ak0hRffAS_0",
+    "why": "Begründet in 26 Minuten schwächere Signale für 2028, sinkende GPU-Mietpreise als Wette und CoreWeave als Gewinner."
    },
    {
     "id": "d57L4TseGpw",
-    "why": "Konkrete Konditionen zeigen, wie ein Anthropic-Rechenzentrum finanziert wird und wer welchen Teil der Zinsen trägt."
+    "why": "Konkrete Konditionen des 5,25-Milliarden-Kredits für Anthropics Rechenzentrum und wie Finanzierungskosten auf die Miete umgelegt werden."
    }
   ]
  },
@@ -2565,7 +2564,7 @@
     }
    ],
    "duration_sec": 1617,
-   "final": "skim",
+   "final": "watch",
    "importance": 60,
    "new": "SemiAnalysis, früher mit hohen Prognosen über dem Konsens, warnt nun vor schwächeren Frühindikatoren für 2028 und sieht Kapital als neuen Engpass.",
    "points": [
@@ -3654,6 +3653,62 @@
    "topics": [
     "ai-labs",
     "tech-investing"
+   ],
+   "verdict": "skim"
+  },
+  "yqnEXp6Zsi0": {
+   "analyzed_utc": "2027-01-01T06:00:26Z",
+   "best_parts": [
+    {
+     "end": 787,
+     "label": "Warum swyx auf AI Engineer setzte",
+     "start": 494
+    },
+    {
+     "end": 3003,
+     "label": "Content-Überlastung und Plan für 2027",
+     "start": 2882
+    }
+   ],
+   "duration_sec": 3351,
+   "final": "skip",
+   "importance": 35,
+   "new": "Neu sind vor allem Interna: die 40.000 Dollar für die Domain, Alessios Ausstieg als Co-Host und die geplante agentenfähige Wissensbasis.",
+   "points": [
+    {
+     "t": 286,
+     "text": "swyx nennt vier Arten von Glück: blindes Glück, größere Angriffsfläche durch mehr Aktivität, gezielte Vorbereitung und Anziehung durch eine eigene Marke."
+    },
+    {
+     "t": 494,
+     "text": "Für den Essay „Rise of the AI Engineer“ brauchte er zwei Monate. Die Domain ai.engineer kaufte er für 40.000 Dollar und organisierte die Konferenz schon vorab."
+    },
+    {
+     "t": 702,
+     "text": "Laut swyx lässt sich klassische ML-Erfahrung, etwa Fraud Detection oder Empfehlungssysteme, schlecht auf Transformer und Agents übertragen. Daher sei AI Engineer eine eigene Rolle."
+    },
+    {
+     "t": 953,
+     "text": "Er will, dass Labs Wissen teilen statt nur eigene Events zu machen. Vorbild ist die Game Developers Conference, wo Studios teilen, um zu rekrutieren und sich zu zeigen."
+    },
+    {
+     "t": 2251,
+     "text": "Science-Benchmarks wie Terminal-Bench Science machen laut swyx inzwischen 25 % des Frontier-Benchmarkings bei Artificial Analysis aus, weil Coding weitgehend gesättigt sei."
+    },
+    {
+     "t": 2463,
+     "text": "Forward Deployed Engineering ist laut swyx die einzige Jobkategorie, die schneller wächst als AI Engineering."
+    },
+    {
+     "t": 2922,
+     "text": "Gegen die Überlastung durch Inhalte will er Lernen „just in time“ ermöglichen: eine Wissensbasis aus Transkripten, eventuell per MCP und Agent abrufbar."
+    }
+   ],
+   "published": "2026-12-31T23:48:56+00:00",
+   "reason": "Vor allem Jahresrückblick, Eigenwerbung und Karrieretipps; nützlich sind nur die Herleitung des Begriffs AI Engineer und die Strategie für Latent Space.",
+   "tldr": "swyx erklärt im Interview mit Gergely Orosz, wie man Glück gezielt herbeiführt und warum er früh auf die Rolle AI Engineer gesetzt hat. Danach blickt er auf Latent Space 2026 zurück: 134 Episoden, 565.000 YouTube-Abonnenten, neue Science- und FDE-Formate. Für 2027 will er Inhalte stärker als abrufbare Wissensbasis für Menschen und Agents anbieten.",
+   "topics": [
+    "ai-labs"
    ],
    "verdict": "skim"
   },
