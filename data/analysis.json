@@ -1,12 +1,11 @@
 {
  "briefing": {
-  "created_utc": "2027-01-01T06:00:36Z",
-  "overview": "Der Engpass beim AI-Ausbau ist laut mehreren Quellen zum Geld gewandert: teure Kredite, ausgetrocknete Neocloud-Finanzierung und schwächere Frühindikatoren für 2028. Nvidia will bei zweifelhaften Abnehmern Eigentümer der Hardware bleiben und sie vermieten. Bei Memory reicht die Spanne von sehr hohen Margenprognosen bis Ende 2027 bis zur offenen Frage, was neue Kapazität 2028 anrichtet.",
+  "created_utc": "2027-01-02T06:00:46Z",
+  "overview": "Der Engpass beim AI-Ausbau verschiebt sich zum Geld: Laut SemiAnalysis sind die Kreditmärkte für Neoclouds binnen rund 15 Tagen weitgehend ausgetrocknet, und die Frühindikatoren für 2028 werden schwächer. Nvidia will in Zweifelsfällen Eigentümer der Hardware bleiben und sie vermieten. Bei Memory rechnen die Sprecher für 2027 weiter mit Stärke, streiten aber über die Zeit danach oder lassen sie offen.",
   "ranked": [
    "-qR0XiuQCDo",
+   "07J-vltrWZk",
    "22RCfIWi4-Y",
-   "5AC_gIAjrtg",
-   "5MY_uE3aTmk",
    "6tGpRsGciwg",
    "7rAHBNSmzg8",
    "9Fx-esx3mAw",
@@ -34,7 +33,6 @@
    "jCzAQb0EQgE",
    "rfLgMnNM0JY",
    "rv0w5sCEPkI",
-   "sRhRi9AKYbQ",
    "so5AeaU7srU",
    "utTTa5vPlrw",
    "yqnEXp6Zsi0",
@@ -42,12 +40,13 @@
   ],
   "skip": [
    "RZ6x1p1HzoQ",
-   "so5AeaU7srU",
-   "DOG2lmRNMdA",
-   "RtpUypVOF_I",
    "dPekxfSfGkA",
+   "so5AeaU7srU",
+   "RtpUypVOF_I",
+   "DOG2lmRNMdA",
+   "07J-vltrWZk",
    "yqnEXp6Zsi0",
-   "jCzAQb0EQgE"
+   "JEXN5KyWSNk"
   ],
   "themes": [
    {
@@ -55,66 +54,78 @@
      "rfLgMnNM0JY",
      "ak0hRffAS_0",
      "d57L4TseGpw",
-     "U1whOxc2BEg"
+     "U1whOxc2BEg",
+     "rv0w5sCEPkI"
     ],
-    "text": "SemiAnalysis sieht die Kreditmärkte für Neoclouds weitgehend ausgetrocknet, und der TeraWulf-CFO hält ohne günstigere Finanzierung viele Projekte und Chip-Prognosen für 2028 für gefährdet. Nebius-CTO Shtan sieht dagegen den Markt weit von der Sättigung entfernt.",
-    "title": "Geld wird zum Engpass"
+    "text": "SemiAnalysis sieht Kapital als neuen Engpass und erwartet Probleme, Übernahmen und Asset-Verkäufe bei Neoclouds, CoreWeave aber als Gewinner. Der TeraWulf-CFO warnt, dass ohne günstigere Finanzierung viele Projekte und Chip-Prognosen für 2028 wackeln. Der Nebius-CTO hält den Markt dagegen für weit von der Sättigung entfernt.",
+    "title": "Finanzierung bremst Neoclouds"
    },
    {
     "ids": [
-     "rfLgMnNM0JY",
-     "ak0hRffAS_0",
      "WWa8ItzqNO8",
      "TFs4gFOglxE",
-     "5MY_uE3aTmk"
+     "rfLgMnNM0JY"
     ],
-    "text": "SemiAnalysis erwartet 2028 weniger Accelerator-Capex, aber weiter wachsende CPU-Stückzahlen. The Circuit hält Memory 2027 für stabil und 2028 für offen. Als Risiko nennen The Circuit und All-In Effizienzsprünge oder rekursive Selbstverbesserung, die den Hardwarebedarf bzw. die Chip-Bewertungen drücken könnten.",
-    "title": "2028 als Kipppunkt"
+    "text": "SemiAnalysis erwartet Ende 2027 DRAM-Bruttomargen über 85% und hält HBM-Preise im Abschwung für weniger gefährdet als Commodity-DRAM. The Circuit sieht 2027 stabil, 2028 wegen neuer Kapazität aber als große offene Frage. Dazu passt, dass SemiAnalysis für 2028 sinkendes Accelerator-Capex prognostiziert.",
+    "title": "Memory stark, 2028 offen"
    },
    {
     "ids": [
      "22RCfIWi4-Y",
      "-qR0XiuQCDo",
      "Qsw8ZwEOick",
-     "sRhRi9AKYbQ"
+     "RW2ExRs1U3o"
     ],
-    "text": "Hugging Face, Greptile, Kramer und Palantir beschreiben offene oder nachtrainierte Modelle als billiger oder in speziellen Abläufen stark. Greptile lässt rund 80 % der Review-Inference darauf laufen, Palantir belegt seine Überlegenheit über Frontier-Modelle aber nicht mit Zahlen.",
-    "title": "Offene Modelle gewinnen in Produktion"
+    "text": "Delangue sieht Open Source 2-5 Monate hinter der Frontier, etwa 6x billiger und als Grenze für die Preismacht der Labs. Greptile lässt rund 80% der Review-Inference auf offenen Modellen laufen, Voice-Systeme setzen laut Kramer ebenfalls stark darauf, allerdings führt dort noch GPT-4.1. Jensen Huang sagt zu, mit Nemotron bei offenen Modellen nah an der Frontier zu bleiben.",
+    "title": "Offene Modelle in der Produktion"
    },
    {
     "ids": [
      "Ghu6Od2nCuA",
      "-qR0XiuQCDo",
-     "5AC_gIAjrtg"
+     "Jb9useQG_TE"
     ],
-    "text": "Bei Anthropic schreibt Claude den gesamten Code von Claude Code, auch das Review ist automatisiert. Greptile sieht die Validierung als neuen Engpass, und Atlassian hält vollautonome „Dark Factories“ für einen Irrweg.",
-    "title": "Agenten: Wo bleibt der Mensch?"
+    "text": "Bei Claude Code schreibt Claude laut Anthropic den gesamten Code, das Volumen hat sich etwa verzehnfacht. Greptile sieht deshalb die Code-Validierung als neuen Engpass, während Anthropic auch das Review automatisiert hat. Auch bei Y Combinator ist die Codemenge seit Jahresbeginn sprunghaft gestiegen.",
+    "title": "Agenten schreiben den Code"
    }
   ],
   "watch": [
    {
     "id": "RW2ExRs1U3o",
-    "why": "Jensen Huang erklärt, wann Nvidia Hardware vermietet statt verkauft, was das Geschäftsmodell und vermutlich den Neocloud-Markt verändert."
+    "why": "Huang erklärt selbst, wann Nvidia vermietet statt verkauft; die Folgen für Nebius und CoreWeave musst du allerdings selbst ableiten."
    },
    {
     "id": "rfLgMnNM0JY",
-    "why": "Zeigt, wie die Neocloud-Finanzierung austrocknete, und liefert Prognosen zu Übernahmen, CPU-Wachstum und Accelerator-Capex 2028."
+    "why": "Wer AI noch bezahlen kann: ausgetrocknete Neocloud-Kredite, erwartete Übernahmen und der prognostizierte Rückgang beim Accelerator-Capex 2028."
    },
    {
     "id": "WWa8ItzqNO8",
-    "why": "Argumente und Zahlen zu Lab-ARR, DRAM-Margen über 85 % und warum Commodity-DRAM profitabler als HBM sein soll."
+    "why": "Argumente zu DRAM- gegenüber HBM-Margen, zum erwarteten ARR-Rekord der Labs und zur Wette auf Anthropics Verdopplung."
    },
    {
     "id": "ak0hRffAS_0",
-    "why": "Begründet in 26 Minuten schwächere Signale für 2028, sinkende GPU-Mietpreise als Wette und CoreWeave als Gewinner."
+    "why": "Warum 2028 schwächer aussieht: Nachfrage, China, SpaceX-Angebot, CoreWeave und eine Wette auf 20% niedrigere H100/H200-Jahrespreise."
    },
    {
     "id": "d57L4TseGpw",
-    "why": "Konkrete Konditionen des 5,25-Milliarden-Kredits für Anthropics Rechenzentrum und wie Finanzierungskosten auf die Miete umgelegt werden."
+    "why": "Harte Zahlen zur Finanzierung: 5,25 Mrd. Dollar zu 10,25% für das Anthropic-Rechenzentrum, samt Anthropics Zinsanteil und Mittelverwendung."
    }
   ]
  },
  "found": {
+  "07J-vltrWZk": {
+   "channel_category": "",
+   "channel_id": "UC1VLY6DxAKbInMu-gppD-lw",
+   "channel_name": "Political Climate",
+   "found_by": "AI data center compute interview",
+   "id": "07J-vltrWZk",
+   "published": "2026-12-27T17:30:46Z",
+   "summary_snippet": "AI is reshaping the economy — and now it’s reshaping the electric grid. The growth of AI data centers is fueling an unprecedented spike in power needs — and policymakers are scrambling for creative ways to meet it. In this episode of Politi",
+   "thumb": "https://i.ytimg.com/vi/07J-vltrWZk/hqdefault.jpg",
+   "title": "How FERC and Your Home Could Fast-Track AI Power",
+   "url": "https://www.youtube.com/watch?v=07J-vltrWZk",
+   "views": 0
+  },
   "15eJEb6oV1c": {
    "channel_category": "",
    "channel_id": "UCJlL9eLc58XPdjKpniHQSAQ",
@@ -411,6 +422,63 @@
     "ai-labs",
     "tech-investing",
     "nebius"
+   ],
+   "verdict": "skim"
+  },
+  "07J-vltrWZk": {
+   "analyzed_utc": "2027-01-02T06:00:28Z",
+   "best_parts": [
+    {
+     "end": 1481,
+     "label": "FERC-Vorschlag, Lastflexibilität und Machtverhältnis zu Versorgern",
+     "start": 904
+    },
+    {
+     "end": 2220,
+     "label": "Matusiak: Haushalte als Kraftwerke für Hyperscaler",
+     "start": 1894
+    }
+   ],
+   "duration_sec": 3352,
+   "final": "skip",
+   "importance": 42,
+   "new": "Die These, dass Investitionen in Haushalte rechnerisch das gesamte Lastwachstum der Hyperscaler decken könnten, wobei Matusiak selbst nur einen Teilbeitrag erwartet.",
+   "points": [
+    {
+     "t": 945,
+     "text": "Laut Grid Strategies steigt die US-Last in fünf Jahren um 128 GW, davon mindestens 93 GW durch Hyperscaler. Die heutige Erzeugungskapazität liegt bei rund 1.200 GW."
+    },
+    {
+     "t": 986,
+     "text": "DOE will, dass FERC erstmals den Anschluss großer Lasten regelt, mit gemeinsamen Anträgen für Last und Erzeugung und Frist bis 30. April. Das könnte Streit mit den Bundesstaaten über Zuständigkeiten auslösen."
+    },
+    {
+     "t": 1191,
+     "text": "Chatterjee erwartet Widerstand von Versorgern und Bundesstaaten, sagt aber eine finale FERC-Regel mit 5 zu 0 Stimmen voraus."
+    },
+    {
+     "t": 1355,
+     "text": "Eine Duke-Studie schätzt, dass das heutige Netz rund 100 GW zusätzliche Last aufnehmen kann, wenn diese kurzzeitig und moderat abregelbar ist."
+    },
+    {
+     "t": 1397,
+     "text": "Chatterjee meint, Hyperscaler müssten flexibler werden. Versorger könnten im Gegenzug nicht mehr die gewohnte garantierte Rendite auf Netzausbauten bekommen."
+    },
+    {
+     "t": 1975,
+     "text": "Matusiak: Rund 15 Millionen Einfamilienhäuser heizen ineffizient elektrisch. Effiziente Wärmepumpen allein könnten 33 % des erwarteten Hyperscaler-Lastwachstums decken. Mit Solar und Speichern seien 100 % theoretisch möglich."
+    },
+    {
+     "t": 2343,
+     "text": "Matusiaks Modell: Hyperscaler bezahlen Haushaltsupgrades, Versorger bestätigen die gewonnene Kapazität, ein Programm bündelt die Haushalte. Bisher gibt es Pilotprojekte und Gespräche mit Hyperscalern, keine genannte Zusage."
+    }
+   ],
+   "published": "2026-12-27T17:30:46Z",
+   "reason": "Nützlicher Überblick zu Netzanschluss und Flexibilität großer AI-Lasten, aber viel US-Innenpolitik, ein werblicher Gastteil und ein Stand von Ende 2025.",
+   "tldr": "Energieminister Chris Wright hat FERC angewiesen, den Netzanschluss großer Lasten wie Rechenzentren zu beschleunigen, mit Vorrang für abregelbare oder mit Erzeugung kombinierte Anlagen. Ex-FERC-Chef Neil Chatterjee erwartet eine einstimmige Endregel. Ari Matusiak (Rewiring America) argumentiert, Hyperscaler könnten ihr Lastwachstum durch Investitionen in Wärmepumpen, Solar und Batterien in Haushalten decken. Die Aufnahme stammt vom 3. November, vermutlich 2025.",
+   "topics": [
+    "semiconductors",
+    "ai-labs"
    ],
    "verdict": "skim"
   },
@@ -1430,7 +1498,7 @@
     }
    ],
    "duration_sec": 4678,
-   "final": "skim",
+   "final": "skip",
    "importance": 42,
    "new": "Am ehesten neu sind die offenen Anekdoten zu Etched und Hugging Face und die Verlustquote von rund 20 % trotz sehr frühem Einstieg.",
    "points": [
@@ -3046,7 +3114,7 @@
     }
    ],
    "duration_sec": 4835,
-   "final": "skip",
+   "final": "skim",
    "importance": 38,
    "new": "Am ehesten neu ist Chamaths These, dass wenige lokale Planungsgremien 2027 zu einem zentralen Engpass für den AI-Ausbau werden.",
    "points": [
