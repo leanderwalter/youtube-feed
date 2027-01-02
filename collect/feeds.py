@@ -25,8 +25,8 @@ HEADERS = {
     "Accept-Language": "en-US,en;q=0.9",
 }
 
-# YouTube's feeds often answer 503 for a while in the early morning (about 06:00-06:45 UTC),
-# at random per request, so failed channels are asked again after these waits (seconds).
+# YouTube's feeds often answer 503 in the morning (seen 06:00-07:55 UTC), for some or all
+# channels, so failed channels are asked again after these waits (seconds).
 RETRY_WAITS = (15, 30, 60, 90)
 # A complete outage only counts as a failure (GitHub sends a mail) once the feed is this old.
 MAX_FEED_AGE_HOURS = 24
