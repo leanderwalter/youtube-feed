@@ -9,6 +9,7 @@ import json
 import math
 import os
 import re
+import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -23,6 +24,12 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
     "Accept-Language": "en-US,en;q=0.9",
 }
+
+# YouTube's feeds often answer 503 for a while in the early morning (about 06:00-06:45 UTC),
+# at random per request, so failed channels are asked again after these waits (seconds).
+RETRY_WAITS = (15, 30, 60, 90)
+# A complete outage only counts as a failure (GitHub sends a mail) once the feed is this old.
+MAX_FEED_AGE_HOURS = 24
 
 NS = {
     "atom": "http://www.w3.org/2005/Atom",
@@ -248,20 +255,37 @@ def collect(write=True):
 
     now_utc = datetime.datetime.now(datetime.timezone.utc)
     raw_videos = []
-    errors = []
-    failed = set()
-
-    with ThreadPoolExecutor(max_workers=8) as ex:
-        futs = {ex.submit(fetch_channel_rss, ch, max_per_ch): ch for ch in channels}
-        for fut in as_completed(futs):
-            items, err = fut.result()
-            if err:
-                errors.append(err)
-                failed.add(futs[fut]["id"])
-            raw_videos.extend(items)
+    todo = channels
+    for wait in (0, *RETRY_WAITS):
+        if wait:
+            print(f"{len(todo)} of {len(channels)} channels failed, trying them again in {wait} s", flush=True)
+            time.sleep(wait)
+        errors = []
+        failed = set()
+        with ThreadPoolExecutor(max_workers=8) as ex:
+            futs = {ex.submit(fetch_channel_rss, ch, max_per_ch): ch for ch in todo}
+            for fut in as_completed(futs):
+                items, err = fut.result()
+                if err:
+                    errors.append(err)
+                    failed.add(futs[fut]["id"])
+                raw_videos.extend(items)
+        todo = [c for c in todo if c["id"] in failed]
+        if not todo:
+            break
 
     if write and channels and len(failed) == len(channels):
-        raise SystemExit("every channel failed, keeping the old feed: " + "; ".join(errors)[:500])
+        msg = "every channel failed, keeping the old feed: " + "; ".join(errors)[:500]
+        try:
+            with open(FEED_PATH, encoding="utf-8") as f:
+                old = json.load(f)
+            age_h = (now_utc - _parse_iso(old["updated_utc"])).total_seconds() / 3600
+        except (OSError, ValueError, KeyError, TypeError):
+            raise SystemExit(msg)
+        if age_h > MAX_FEED_AGE_HOURS:
+            raise SystemExit(f"feed is {age_h:.0f} h old; {msg}")
+        print(f"::warning::{msg}")   # the page is still rebuilt, so new summaries get through
+        return old
     # A channel that did not answer keeps its videos from the last run
     if failed and os.path.exists(FEED_PATH):
         with open(FEED_PATH, encoding="utf-8") as f:
