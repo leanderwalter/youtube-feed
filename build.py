@@ -192,6 +192,7 @@ def add_analysis(feed):
         v["ai"] = {k: a[k] for k in ("importance", "reason", "tldr", "points", "best_parts", "new")}
         v["ai"]["verdict"] = final(v["id"])
         v["ai"]["redo"] = a.get("redo", False)
+        v["ai"]["checked"] = bool(a.get("checked_utc"))
         v["duration_sec"] = a["duration_sec"]
         v["topics"] = a["topics"]
         v["topic_details"] = [{"id": t, "label": labels[t], "hits": [], "in_title": True} for t in a["topics"] if t in labels]

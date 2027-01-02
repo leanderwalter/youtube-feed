@@ -192,6 +192,7 @@ html[data-theme="dark"] .verdict.watch{color:#0e0e10}
 .more h4:first-child{margin-top:0}
 .pt{display:grid;grid-template-columns:3.7rem minmax(0,1fr);gap:.4rem;padding:.24rem 0;line-height:1.38}
 .pt a{color:var(--accent);text-decoration:underline;text-decoration-color:transparent}
+.unsure{font-style:normal;font-size:.85em;color:var(--muted);white-space:nowrap}
 .pt a:hover{text-decoration-color:currentColor}
 .card.skip{grid-template-columns:120px minmax(0,1fr)}
 .card.skip .title{font-size:1rem}
@@ -721,9 +722,9 @@ function cardHtml(v) {
         ${a ? `
           ${verdict === 'skip' ? `<h4>Summary</h4><p>${esc(a.tldr)}</p>` : ''}
           ${a.best_parts.length ? `<h4>Best parts</h4>${a.best_parts.map(p => `<div class="pt">${at(p.start, fmtDur(p.start) || '0:00')}<span>${esc(p.label)} (${Math.max(1, Math.round((p.end - p.start) / 60))} min)</span></div>`).join('')}` : ''}
-          <h4>Key points</h4>${a.points.map(p => `<div class="pt">${at(p.t, fmtDur(p.t) || '0:00')}<span>${esc(p.text)}</span></div>`).join('')}
+          <h4>Key points</h4>${a.points.map(p => `<div class="pt">${at(p.t, fmtDur(p.t) || '0:00')}<span>${esc(p.text)}${(p.more || []).map(t => ' ' + at(t, '+' + fmtDur(t))).join('')}${p.unsure ? ' <em class="unsure">not confirmed</em>' : ''}</span></div>`).join('')}
           ${a.new ? `<h4>What is new</h4><p>${esc(a.new)}</p>` : ''}` : ''}
-        <h4>Score</h4><p>${a ? `Importance ${a.importance}/100 by Claude, from the transcript.${a.redo ? ' Provisional: read from a machine-translated track, will be redone from the original.' : ''}` : ''}
+        <h4>Score</h4><p>${a ? `Importance ${a.importance}/100 by Claude, from the transcript. ${a.checked ? 'Every statement was checked against the transcript a second time. A + time is where another part of the point is said.' : 'Not checked a second time yet.'}${a.points.some(p => p.unsure) ? ' "Not confirmed" means no matching passage was found: listen before you rely on it.' : ''}${a.redo ? ' Provisional: read from a machine-translated track, will be redone from the original.' : ''}` : ''}
           ${!a && bd ? `${v.score}/100 = Recency ${bd.recency} + Topics ${bd.topics} + Channel ${bd.channel} + Depth ${bd.depth} + Views ${bd.signal}` : ''}</p>
         ${tags ? `<h4>Topics</h4><div class="tags">${tags}</div>` : ''}
         <h4>Ask Gemini</h4>

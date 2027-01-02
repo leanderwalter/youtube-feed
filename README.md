@@ -18,6 +18,8 @@ An app for phone and laptop that has already watched the new videos: every new l
 
 The analysis runs on the Mac because YouTube tends to block transcripts for data centres, and because Claude runs on the subscription there: no API key, no API costs. Transcripts stay on the Mac. YouTube also blocks a home connection that asks too fast, so requests are 15 seconds apart; blocked videos wait for the next run.
 
+Every summary gets a second, independent reading against the transcript: wrong statements are corrected, unfounded ones removed, and each remaining point needs a real quote (it also sets the time link) or is marked "not confirmed". Corrections are listed in `data/mac.log`. `settings.check_model` picks another model for this step. Not covered: what the automatic transcript itself misheard.
+
 ## Settings: `channels.json`
 
 `channels` (with weights), `topics`, `searches`, and under `settings`: `interests` (what counts as important, the most effective knob), `summary_language`, `max_watch`, `model`.
